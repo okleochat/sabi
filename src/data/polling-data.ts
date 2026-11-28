@@ -1,4 +1,4 @@
-export type PollCategory = "party-preference" | "candidate-vote-intention" | "turnout-confidence" | "election-confidence" | "government-approval";
+export type PollCategory = "party-preference" | "candidate-vote-intention" | "candidate-favourability" | "turnout-confidence" | "election-confidence" | "government-approval" | "economic-perception" | "election-risk-perception" | "issue-priorities" | "candidate-choice-stability" | "candidate-choice-criteria";
 export type PollResult = {label:string; value:number; unit:"percent"; note?:string};
 export type CandidateSentimentResult = {candidate:string; measure:"net-favourability"; value:number; unit:"points"; note?:string};
 export type PollRecord = {
@@ -34,7 +34,7 @@ export const pollingCatalogueSource = {
   title:"Nigeria 2027 opinion-poll catalogue",
   lastUpdated:"2026-11-15",
   url:"https://openpolls.africa/polls",
-  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. Every underlying survey is linked separately and displayed with its stated limitations.",
+  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. It was last updated 15 November 2026; no newer qualifying national candidate-vote-intention poll was located by the 28 November review.",
 };
 
 export const polls:PollRecord[] = [
@@ -59,13 +59,9 @@ export const polls:PollRecord[] = [
       {label:"Undecided",value:11.3,unit:"percent"},
       {label:"Other / unreported categories",value:9.7,unit:"percent",note:"The pollster's free summary does not disaggregate this remainder."},
     ],
-    candidateSentiment:[
-      {candidate:"Bola Ahmed Tinubu",measure:"net-favourability",value:-58.5,unit:"points",note:"SBM reports a net favourability score, not a vote share."},
-      {candidate:"Peter Obi",measure:"net-favourability",value:58.3,unit:"points",note:"SBM reports a net favourability score, not a vote share."},
-    ],
     sourceUrl:"https://vst.sbmintel.com/2026/06/11/the-sbm-voter-sentiment-tracker-how-nigeria-may-vote/",
     limitations:[
-      "The published NDC/APC/ADC/undecided figures are party preference, while the separate candidate measurements are net favourability. Neither is a final-ballot national vote-intention average.",
+      "This record contains party-preference figures only. Candidate net favourability is stored in separate records; neither measure is candidate vote intention.",
       "The sample is not designed to represent all eligible voters because respondents were approached in public places.",
       "No margin of error is published.",
       "The fieldwork predates the final INEC presidential candidate list.",
@@ -95,15 +91,9 @@ export const polls:PollRecord[] = [
       {label:"APC",value:25.5,unit:"percent"},
       {label:"Other / unreported categories",value:32.3,unit:"percent",note:"The free summary publishes only the two leading party shares; the remainder is not broken down."},
     ],
-    candidateSentiment:[
-      {candidate:"Bola Ahmed Tinubu",measure:"net-favourability",value:-3.3,unit:"points"},
-      {candidate:"Peter Obi",measure:"net-favourability",value:52.8,unit:"points"},
-      {candidate:"Rabiu Kwankwaso",measure:"net-favourability",value:1.6,unit:"points"},
-      {candidate:"Rotimi Amaechi",measure:"net-favourability",value:-27.7,unit:"points"},
-    ],
     sourceUrl:"https://www.sbmintel.com/2026/09/the-sbm-voter-sentiment-tracker-a-narrower-race/",
     limitations:[
-      "This measures party preference and separately reports candidate net favourability. Neither measure is a final-ballot national vote-intention average.",
+      "This record contains party-preference figures only. Candidate net favourability is stored in separate records; neither measure is candidate vote intention.",
       "The sampling method, mode and margin of error are not stated in the published summary.",
       "The free summary reports only the two leading parties; the remaining 32.3% is not disaggregated.",
       "It predates the final INEC presidential candidate list.",
@@ -115,10 +105,76 @@ export const polls:PollRecord[] = [
     eligibleForCandidateAverage:false,
   },
   {
-    id:"yiaga-nvis-round-3",
-    title:"National Voting Intentions Survey — Round 3 (NVIS 3.0)",
+    id:"sbm-candidate-favourability-wave-1",
+    title:"SBM Voter Sentiment Tracker — Wave 1: candidate net favourability",
+    pollster:"SBM Intelligence",
+    category:"candidate-favourability",
+    fieldwork:"Third week of May 2026",
+    publishedAt:"2026-06-11",
+    sampleSize:829,
+    population:"Same respondents as SBM Wave 1; eligible voters approached in public places",
+    geography:"8 states and the FCT; all six geopolitical zones represented",
+    mode:"Face-to-face",
+    samplingMethod:"Same non-probability public-place interview sample described for Wave 1; no probability sampling frame is published.",
+    marginOfError:"Not published",
+    sponsor:"Not stated in the catalogue entry",
+    question:"Net favourability is the share with favourable views minus the share with unfavourable views; the free summary does not reproduce the exact question wording or response scale.",
+    results:[],
+    candidateSentiment:[
+      {candidate:"Bola Ahmed Tinubu",measure:"net-favourability",value:-58.5,unit:"points",note:"Net favourability points; not vote share or vote intention."},
+      {candidate:"Peter Obi",measure:"net-favourability",value:58.3,unit:"points",note:"Net favourability points; not vote share or vote intention."}
+    ],
+    sourceUrl:"https://vst.sbmintel.com/2026/06/11/the-sbm-voter-sentiment-tracker-how-nigeria-may-vote/",
+    limitations:[
+      "This is a candidate-attitude measure, not candidate vote intention, party preference or vote share.",
+      "The sample is not designed to represent all eligible voters because respondents were approached in public places.",
+      "No margin of error is published.",
+      "The fieldwork predates the final INEC presidential candidate list."
+    ],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"sbm-candidate-favourability-wave-2",
+    title:"SBM Voter Sentiment Tracker — Wave 2: candidate net favourability",
+    pollster:"SBM Intelligence",
+    category:"candidate-favourability",
+    fieldwork:"September 2026",
+    publishedAt:"2026-09-21",
+    sampleSize:1103,
+    population:"Same respondents as SBM Wave 2; survey respondents in 12 states and the FCT",
+    geography:"12 states and the FCT; all six geopolitical zones represented",
+    mode:"Not stated",
+    samplingMethod:"Same as Wave 2; the published summary does not state the sampling method.",
+    marginOfError:"Not published",
+    sponsor:"Not stated in the catalogue entry",
+    question:"Net favourability is the share with favourable views minus the share with unfavourable views; the free summary does not reproduce the exact question wording or response scale.",
+    results:[],
+    candidateSentiment:[
+      {candidate:"Bola Ahmed Tinubu",measure:"net-favourability",value:-3.3,unit:"points",note:"Net favourability points; not vote share or vote intention."},
+      {candidate:"Peter Obi",measure:"net-favourability",value:52.8,unit:"points",note:"Net favourability points; not vote share or vote intention."},
+      {candidate:"Rabiu Kwankwaso",measure:"net-favourability",value:1.6,unit:"points",note:"Net favourability points; not vote share or vote intention."},
+      {candidate:"Rotimi Amaechi",measure:"net-favourability",value:-27.7,unit:"points",note:"Net favourability points; not vote share or vote intention."}
+    ],
+    sourceUrl:"https://www.sbmintel.com/2026/09/the-sbm-voter-sentiment-tracker-a-narrower-race/",
+    limitations:[
+      "This is a candidate-attitude measure, not candidate vote intention, party preference or vote share.",
+      "The sampling method, mode and margin of error are not stated in the published summary.",
+      "The fieldwork predates the final INEC presidential candidate list."
+    ],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"yiaga-nvis-round-3-turnout",
+    title:"NVIS 3.0 — turnout intention",
     pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
-    category:"turnout-confidence",
     fieldwork:"September 2026",
     publishedAt:"2026-10-07",
     sampleSize:2470,
@@ -128,119 +184,475 @@ export const polls:PollRecord[] = [
     samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
     marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
     sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
-    results:[
-      {
-            "label": "Likely or very likely to vote",
-            "value": 84,
-            "unit": "percent",
-            "note": "Main survey story and contemporaneous reporting; not candidate vote intention."
-      },
-      {
-            "label": "Very likely to vote (within the 84%)",
-            "value": 47,
-            "unit": "percent"
-      },
-      {
-            "label": "Likely to vote and very certain of candidate choice",
-            "value": 41,
-            "unit": "percent",
-            "note": "Choice certainty is not a candidate vote share."
-      },
-      {
-            "label": "Fear of violence could prevent voting",
-            "value": 61,
-            "unit": "percent"
-      },
-      {
-            "label": "Confident in INEC to conduct credible elections",
-            "value": 34,
-            "unit": "percent",
-            "note": "Detailed story and contemporaneous reports; landing-page overview shows a conflicting 29%."
-      },
-      {
-            "label": "Disapprove of the President's performance",
-            "value": 54,
-            "unit": "percent",
-            "note": "Government approval measure, not candidate favourability."
-      },
-      {
-            "label": "Rate the economy poor or very poor",
-            "value": 71,
-            "unit": "percent",
-            "note": "Economic sentiment, not vote intention."
-      },
-      {
-            "label": "Want a change in national leadership",
-            "value": 49,
-            "unit": "percent"
-      },
-      {
-            "label": "Identify the economy and jobs as a leading issue",
-            "value": 38,
-            "unit": "percent"
-      },
-      {
-            "label": "Identify security as a leading issue",
-            "value": 36,
-            "unit": "percent"
-      }
-],
     sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
     methodologyUrl:"https://nvis.yiaga.org/",
-    limitations:[
-      "Yiaga's landing page is internally inconsistent: its main interactive story and contemporaneous reporting show 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC, while the landing-page Big Picture callouts show 71%, 52%, and 29% respectively. Sabi records the detailed-story figures and flags the conflict.",
-      "The OpenPolls catalogue also lists 29% undecided on candidate choice and 44% not settled on a choice, but the original question wording and denominator were not located in the visible primary summary; those secondary-only figures are excluded from verified results pending the full report.",
-      "The combined margin of error is a nominal guide because the 404 rural face-to-face interviews were not randomly selected.",
-      "This survey contains no candidate vote-share estimate and must not be used as one."
-],
     finalBallotMatched:false,
     probabilitySample:false,
     methodologyPublished:true,
     nationalScope:true,
     eligibleForCandidateAverage:false,
+    category:"turnout-confidence",
+    question:"The survey asks how likely respondents are to vote in the 2027 general election.",
+    results:[
+  {
+    "label": "Likely or very likely to vote",
+    "value": 84,
+    "unit": "percent",
+    "note": "Detailed story and contemporaneous reporting; not candidate vote intention."
   },
   {
-    id:"afrobarometer-nigeria-2024-election-expectations",
-    title:"Afrobarometer Nigeria release on 2027 election expectations — fieldwork date unresolved",
-    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
+    "label": "Very likely to vote",
+    "value": 47,
+    "unit": "percent",
+    "note": "A subset of the 84% likely/very likely."
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "The 71% Big Picture callout conflicts with the 84% detailed-story and press-release figure; obtain the downloadable report and clarification from Yiaga before treating the headline as settled."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-election-risk",
+    title:"NVIS 3.0 — election-security deterrents",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"election-risk-perception",
+    question:"The report summarises perceived barriers to voting; exact questionnaire wording is not reproduced in the public summary.",
+    results:[
+  {
+    "label": "Fear of violence could prevent voting",
+    "value": 61,
+    "unit": "percent"
+  },
+  {
+    "label": "Fear of violence could prevent voting in the North-East",
+    "value": 78,
+    "unit": "percent",
+    "note": "Regional subgroup; sample size and uncertainty should be checked in the full report."
+  },
+  {
+    "label": "Improved security would make respondents more likely to vote",
+    "value": 83,
+    "unit": "percent"
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "The Big Picture callout shows 52% for fear of violence, while the detailed story and contemporaneous reports state 61%; do not combine the two figures."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-election-confidence",
+    title:"NVIS 3.0 — institutional and technology confidence",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
     category:"election-confidence",
-    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; the date conflicts with its Round 11 framing. The official Round 10 Nigeria summary confirms June–July 2024 as Round 10 fieldwork.)",
+    question:"The report summarises confidence in INEC, BVAS/IReV and the judiciary; full questionnaire wording is not reproduced in the public summary.",
+    results:[
+  {
+    "label": "Confident INEC will conduct credible elections",
+    "value": 34,
+    "unit": "percent",
+    "note": "The Big Picture callout shows a conflicting 29%; detailed story and contemporaneous reports state 34%."
+  },
+  {
+    "label": "Not confident INEC will conduct credible elections",
+    "value": 39,
+    "unit": "percent"
+  },
+  {
+    "label": "Trust BVAS accreditation and IReV result transmission",
+    "value": 49,
+    "unit": "percent"
+  },
+  {
+    "label": "Have little or no confidence in the judiciary to resolve election disputes fairly",
+    "value": 63,
+    "unit": "percent"
+  },
+  {
+    "label": "South-South respondents with little or no confidence in the judiciary",
+    "value": 81,
+    "unit": "percent",
+    "note": "Regional subgroup; consult the full report for denominator and uncertainty."
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "The 29% Big Picture INEC-confidence callout conflicts with the 34% detailed finding. Regional subgroup values must not be treated as precise state-level estimates."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-government-approval",
+    title:"NVIS 3.0 — presidential performance approval",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"government-approval",
+    question:"The public report summarises respondents' assessment of the President's performance; exact question wording is not reproduced in the summary.",
+    results:[
+  {
+    "label": "Disapprove of the President's performance",
+    "value": 54,
+    "unit": "percent",
+    "note": "Government-performance approval, not candidate favourability."
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "This is an approval measure of the incumbent's performance, not a measure of support for any 2027 candidate."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-economic-perception",
+    title:"NVIS 3.0 — economic perception",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"economic-perception",
+    question:"The public report summarises respondents' rating of the economy; exact question wording is not reproduced in the summary.",
+    results:[
+  {
+    "label": "Rate the economy poor or very poor",
+    "value": 71,
+    "unit": "percent"
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "This is a perception measure, not an official inflation, GDP, poverty or employment statistic."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-issue-priorities",
+    title:"NVIS 3.0 — voter motivations and issue priorities",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"issue-priorities",
+    question:"The report summarises leading motivations and policy priorities for voting in 2027; full question wording is not reproduced in the public summary.",
+    results:[
+  {
+    "label": "Desire for change in national leadership",
+    "value": 49,
+    "unit": "percent"
+  },
+  {
+    "label": "Economy and jobs identified as a leading issue",
+    "value": 38,
+    "unit": "percent"
+  },
+  {
+    "label": "Security identified as a leading issue",
+    "value": 36,
+    "unit": "percent"
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "These are stated motivations and issue priorities, not candidate preference or vote share."
+]
+  },
+  {
+    id:"yiaga-nvis-round-3-choice-stability",
+    title:"NVIS 3.0 — candidate-choice stability",
+    pollster:"Yiaga Africa; fieldwork by Insights & Strategy Consulting with Africa Polling Institute",
+    fieldwork:"September 2026",
+    publishedAt:"2026-10-07",
+    sampleSize:2470,
+    population:"Nigerians aged 18 and above",
+    geography:"All 36 states and the FCT",
+    mode:"2,066 telephone interviews and 404 face-to-face rural interviews",
+    samplingMethod:"Telephone sample stratified by zone and state in proportion to NPC 2024 adult projections; random dialling and validated contact lists. Rural face-to-face interviews used one convenience-selected site per zone; weighted by sex within geopolitical zone.",
+    marginOfError:"±2.1 percentage points at 95% confidence is described by the report as a nominal guide for the combined sample; the rural component was not randomly selected.",
+    sponsor:"Commissioned by Yiaga Africa with support from the European Union (EU-SDGN II)",
+    sourceUrl:"https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions",
+    methodologyUrl:"https://nvis.yiaga.org/",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"candidate-choice-stability",
+    question:"The report's composite indicator: likely to vote and very certain of candidate choice.",
+    results:[
+  {
+    "label": "Likely to vote and very certain of candidate choice",
+    "value": 41,
+    "unit": "percent",
+    "note": "Choice certainty is not candidate vote share."
+  }
+],
+    limitations:[
+  "The survey combines a stratified telephone sample with a rural face-to-face convenience component; the combined ±2.1-point margin is a nominal guide, not a conventional probability-sample margin for every subgroup.",
+  "Yiaga's landing page is internally inconsistent: the main interactive story and contemporaneous release report 84% likely/very likely to vote, 61% fearing violence could deter them, and 34% confident in INEC; the page's Big Picture callouts instead show 71%, 52%, and 29%. Sabi retains the detailed-story figures and flags the discrepancy.",
+  "This is not a candidate vote-share survey and must not be used to infer support for any named candidate.",
+  "The OpenPolls catalogue also lists 29% undecided and 44% not settled on a choice, but the original wording and denominators were not located in the primary summary; those secondary-only figures are not included."
+]
+  },
+  {
+    id:"afrobarometer-nigeria-2024-turnout",
+    title:"Afrobarometer Nigeria release — turnout intention (fieldwork date unresolved)",
+    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
+    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; this matches the official Round 10 Nigeria fieldwork summary and conflicts with the release's Round 11/2026 framing)",
     publishedAt:"2026-11-11",
     sampleSize:1600,
     population:"Adult Nigerians",
     geography:"Nigeria; described by the release as nationally representative",
-    mode:"Not stated in the 11 November 2026 release. The Round 10 Nigeria report describes face-to-face household interviews, but that mode cannot be assumed for the release's Round 11 figures.",
-    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, its printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located in this review; the design and weighting for these figures therefore remain unverified.",
-    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's Round 11/2026 figures is unverified.",
+    mode:"Not stated in the 11 November 2026 release. The official Round 10 summary describes face-to-face household interviews, but that mode cannot be assumed for the later release's figures.",
+    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, the printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located.",
+    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's figures cannot be independently confirmed until fieldwork and sample documentation are clarified.",
     sponsor:"Afrobarometer; Nigeria network led by NOIPolls. No specific sponsor for this wave is identified in the release.",
-    question:"Turnout: “Thinking about the forthcoming elections in 2027, how likely is it that you will vote for a candidate in the presidential election?” Election confidence: “How free and fair do you expect the 2027 presidential and legislative elections to be?”",
-    results:[
-      {label:"Likely to vote in 2027",value:64,unit:"percent",note:"Turnout intention, not candidate vote intention."},
-      {label:"Very likely to vote",value:48,unit:"percent"},
-      {label:"Expect the 2027 election to be largely free and fair",value:37,unit:"percent"},
-      {label:"Expect the 2027 election not to be free and fair or to have major problems",value:48,unit:"percent"},
-      {label:"Say vote-buying is likely in the 2027 election",value:89,unit:"percent"},
-      {label:"Expect valid votes may not be counted accurately",value:79,unit:"percent"},
-      {label:"Expect political violence during the election",value:79,unit:"percent"},
-      {label:"Expect electoral laws may be disregarded",value:78,unit:"percent"},
-      {label:"Expect incorrect results may be announced",value:78,unit:"percent"},
-      {label:"Say candidate policy positions influence their vote",value:92,unit:"percent",note:"Voting motivation, not candidate preference."}
-    ],
     sourceUrl:"https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
     methodologyUrl:"https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
-    limitations:[
-      "The 11 November 2026 release describes a new Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as the fieldwork period. Afrobarometer's official Nigeria Round 10 summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or a source-attribution problem; Sabi has requested clarification in the research notes and does not treat the figures as confirmed 2026 opinion.",
-      "The 2026 release does not state the survey mode or provide a separate Round 11 Nigeria technical information form or microdata in the material located. Round 10's face-to-face mode cannot be carried over by assumption.",
-      "The reported measures concern turnout intention and election confidence, not candidate vote intention, party preference or candidate favourability.",
-      "The stated ±2.5-point margin of error is reproduced as printed; its applicability to the Round 11 figures cannot be independently confirmed until the fieldwork and sample documentation are clarified."
-    ],
     finalBallotMatched:false,
     probabilitySample:false,
     methodologyPublished:false,
     nationalScope:true,
     eligibleForCandidateAverage:false,
+    category:"turnout-confidence",
+    question:"“Thinking about the forthcoming elections in 2027, how likely is it that you will vote for a candidate in the presidential election?”",
+    results:[
+  {
+    "label": "Likely to vote in 2027",
+    "value": 64,
+    "unit": "percent",
+    "note": "Turnout intention, not candidate vote intention."
   },
-{
+  {
+    "label": "Very likely to vote",
+    "value": 48,
+    "unit": "percent",
+    "note": "Subset of those likely to vote."
+  }
+],
+    limitations:[
+  "The 11 November 2026 release describes a Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as fieldwork. Afrobarometer's official Round 10 Nigeria summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or source-attribution problem; Sabi does not treat the figures as confirmed 2026 opinion.",
+  "The 2026 release does not provide a separate Round 11 Nigeria technical information form or microdata in the material located. The Round 10 face-to-face mode cannot be carried over by assumption.",
+  "These results are not candidate vote shares, and the release's fieldwork chronology must be clarified before any current-poll interpretation.",
+  "The reported ±2.5-point margin is reproduced as printed; its applicability cannot be confirmed until the fieldwork and sample documentation are clarified."
+]
+  },
+  {
+    id:"afrobarometer-nigeria-2024-election-confidence",
+    title:"Afrobarometer Nigeria release — expected election fairness (fieldwork date unresolved)",
+    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
+    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; this matches the official Round 10 Nigeria fieldwork summary and conflicts with the release's Round 11/2026 framing)",
+    publishedAt:"2026-11-11",
+    sampleSize:1600,
+    population:"Adult Nigerians",
+    geography:"Nigeria; described by the release as nationally representative",
+    mode:"Not stated in the 11 November 2026 release. The official Round 10 summary describes face-to-face household interviews, but that mode cannot be assumed for the later release's figures.",
+    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, the printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located.",
+    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's figures cannot be independently confirmed until fieldwork and sample documentation are clarified.",
+    sponsor:"Afrobarometer; Nigeria network led by NOIPolls. No specific sponsor for this wave is identified in the release.",
+    sourceUrl:"https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    methodologyUrl:"https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"election-confidence",
+    question:"“How free and fair do you expect the 2027 presidential and legislative elections to be?”",
+    results:[
+  {
+    "label": "Expect the 2027 election to be largely free and fair",
+    "value": 37,
+    "unit": "percent"
+  },
+  {
+    "label": "Expect the 2027 election not to be free and fair or to have major problems",
+    "value": 48,
+    "unit": "percent"
+  }
+],
+    limitations:[
+  "The 11 November 2026 release describes a Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as fieldwork. Afrobarometer's official Round 10 Nigeria summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or source-attribution problem; Sabi does not treat the figures as confirmed 2026 opinion.",
+  "The 2026 release does not provide a separate Round 11 Nigeria technical information form or microdata in the material located. The Round 10 face-to-face mode cannot be carried over by assumption.",
+  "These results are not candidate vote shares, and the release's fieldwork chronology must be clarified before any current-poll interpretation.",
+  "These are expectations about a future election, not observed evidence of the 2027 election's conduct."
+]
+  },
+  {
+    id:"afrobarometer-nigeria-2024-choice-criteria",
+    title:"Afrobarometer Nigeria release — candidate choice criteria (fieldwork date unresolved)",
+    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
+    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; this matches the official Round 10 Nigeria fieldwork summary and conflicts with the release's Round 11/2026 framing)",
+    publishedAt:"2026-11-11",
+    sampleSize:1600,
+    population:"Adult Nigerians",
+    geography:"Nigeria; described by the release as nationally representative",
+    mode:"Not stated in the 11 November 2026 release. The official Round 10 summary describes face-to-face household interviews, but that mode cannot be assumed for the later release's figures.",
+    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, the printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located.",
+    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's figures cannot be independently confirmed until fieldwork and sample documentation are clarified.",
+    sponsor:"Afrobarometer; Nigeria network led by NOIPolls. No specific sponsor for this wave is identified in the release.",
+    sourceUrl:"https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    methodologyUrl:"https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"candidate-choice-criteria",
+    question:"The release summarises whether voters say candidate policy positions influence their choice; exact questionnaire wording is not reproduced in the news release.",
+    results:[
+  {
+    "label": "Say candidate policy positions influence their vote",
+    "value": 92,
+    "unit": "percent",
+    "note": "Attitude/criterion, not a vote for a named candidate."
+  }
+],
+    limitations:[
+  "The 11 November 2026 release describes a Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as fieldwork. Afrobarometer's official Round 10 Nigeria summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or source-attribution problem; Sabi does not treat the figures as confirmed 2026 opinion.",
+  "The 2026 release does not provide a separate Round 11 Nigeria technical information form or microdata in the material located. The Round 10 face-to-face mode cannot be carried over by assumption.",
+  "These results are not candidate vote shares, and the release's fieldwork chronology must be clarified before any current-poll interpretation.",
+  "This is a reported criterion for choosing a candidate, not party preference, candidate favourability or candidate vote intention."
+]
+  },
+  {
+    id:"afrobarometer-nigeria-2024-election-risk",
+    title:"Afrobarometer Nigeria release — perceived election risks (fieldwork date unresolved)",
+    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
+    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; this matches the official Round 10 Nigeria fieldwork summary and conflicts with the release's Round 11/2026 framing)",
+    publishedAt:"2026-11-11",
+    sampleSize:1600,
+    population:"Adult Nigerians",
+    geography:"Nigeria; described by the release as nationally representative",
+    mode:"Not stated in the 11 November 2026 release. The official Round 10 summary describes face-to-face household interviews, but that mode cannot be assumed for the later release's figures.",
+    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, the printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located.",
+    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's figures cannot be independently confirmed until fieldwork and sample documentation are clarified.",
+    sponsor:"Afrobarometer; Nigeria network led by NOIPolls. No specific sponsor for this wave is identified in the release.",
+    sourceUrl:"https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    methodologyUrl:"https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:true,
+    eligibleForCandidateAverage:false,
+    category:"election-risk-perception",
+    question:"The release asks about expected election problems; exact question wording is not reproduced in the news release.",
+    results:[
+  {
+    "label": "Say vote-buying is likely in the 2027 election",
+    "value": 89,
+    "unit": "percent"
+  },
+  {
+    "label": "Expect valid votes may not be counted accurately",
+    "value": 79,
+    "unit": "percent"
+  },
+  {
+    "label": "Expect political violence during the election",
+    "value": 79,
+    "unit": "percent"
+  },
+  {
+    "label": "Expect electoral laws may be disregarded",
+    "value": 78,
+    "unit": "percent"
+  },
+  {
+    "label": "Expect incorrect results may be announced",
+    "value": 78,
+    "unit": "percent"
+  }
+],
+    limitations:[
+  "The 11 November 2026 release describes a Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as fieldwork. Afrobarometer's official Round 10 Nigeria summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or source-attribution problem; Sabi does not treat the figures as confirmed 2026 opinion.",
+  "The 2026 release does not provide a separate Round 11 Nigeria technical information form or microdata in the material located. The Round 10 face-to-face mode cannot be carried over by assumption.",
+  "These results are not candidate vote shares, and the release's fieldwork chronology must be clarified before any current-poll interpretation.",
+  "These are perceptions/expectations, not counts of actual incidents or proof that any named candidate or party intends to commit electoral offences."
+]
+  },
+  {
   "id": "noi-polls-october-2026-government-approval",
   "title": "NOIPolls October 2026 federal-government performance approval",
   "pollster": "NOIPolls",
@@ -284,8 +696,7 @@ export const polls:PollRecord[] = [
   "nationalScope": true,
   "eligibleForCandidateAverage": false
 },
-
-{
+  {
  id:"oxford-metro-national-trust-poll-2026-09",
  title:"Oxford-Metro Analytics National Trust Poll",
  pollster:"Oxford-Metro Analytics",
@@ -323,7 +734,7 @@ export const polls:PollRecord[] = [
  sourceUrl:"https://www.newsfilecorp.com/release/313361",
  methodologyUrl:"https://openpolls.africa/polls"
 },
-{
+  {
  id:"tinubu-must-go-movement-online-ticket-poll-2026-09",
  title:"Tinubu Must Go movement online ticket poll",
  pollster:"Tinubu Must Go movement",
@@ -360,6 +771,7 @@ export const polls:PollRecord[] = [
  sourceUrl:"https://www.vanguardngr.com/2026/09/tinubu-must-go-poll-puts-atiku-ahead-of-obi-others-for-2027/",
  methodologyUrl:"https://openpolls.africa/polls"
 }
+
 ];
 
 export type CandidateVotePoll = PollRecord & {
@@ -387,7 +799,7 @@ export type PollingAverage = {
  */
 export function calculatePollingAverage(
   sourcePolls:PollRecord[] = polls,
-  asOf = new Date("2026-11-27T00:00:00Z"),
+  asOf = new Date("2026-11-28T00:00:00Z"),
 ):PollingAverage|null {
   const eligible=sourcePolls.filter((poll):poll is CandidateVotePoll =>
     poll.category==="candidate-vote-intention" &&
