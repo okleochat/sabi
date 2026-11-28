@@ -1,14 +1,14 @@
 # Sabi polling desk and estimator methodology
 
 Version: 1.0.0
-Research cut-off: 27 November 2026
+Research cut-off: 28 November 2026
 Election: Nigeria's 2027 presidential election
 
 ## Purpose
 
 Sabi's polling desk records public opinion surveys with enough methodological detail for readers to judge what each survey can and cannot tell them. It reports dated measurements, not electoral outcomes. It does not issue candidate endorsements, candidate ratings, a predicted winner or an individual's probability of winning.
 
-The poll tracker keeps these question types separate: presidential candidate vote intention; political-party preference; government approval; turnout intention; and election confidence/integrity expectations. These questions are related but measure different things. They are not interchangeable and must not be averaged together.
+The poll tracker keeps these question types separate: presidential candidate vote intention; political-party preference; party affinity/identification; candidate favourability; government approval; turnout intention; election confidence/integrity expectations; and candidate-choice criteria. These questions are related but measure different things. They are not interchangeable and must not be averaged together.
 
 ## Current published evidence
 
@@ -46,10 +46,12 @@ Original reports:
 - Published results include 84% likely/very likely to vote, 47% very likely (within the 84%), 34% confident in INEC, 29% undecided on a presidential candidate, and 44% saying they intend to vote but have not settled on a choice (a separate question).
 - Limitation: the 404 rural face-to-face interviews were not randomly selected. The published ±2.1-point margin of error is described as a nominal guide for the combined sample. No national party or candidate vote shares are published.
 
-### Afrobarometer Round 11 — expectations of the 2027 election
-- News release published 11 November 2026; sample 1,600 adult Nigerians; ±2.5 points at 95% confidence.
-- The release reports 37% expecting the election to be largely free and fair, 48% expecting it not to be free/fair or to have major problems, 64% saying they are likely to vote and 92% of potential voters saying candidate policies will guide their vote.
-- Limitation: it does not measure candidate vote intention. The OpenPolls catalogue notes that the release prints June–July 2024 as its fieldwork period despite describing Round 11 / 2026 and launching Round 11 in May 2026. Sabi preserves this unresolved date discrepancy and does not treat the data as a current November 2026 vote-intention poll.
+### Afrobarometer Nigeria Round 10 data — published in 2026, not a new 2026 poll
+- News release published 11 November 2026; Nigeria sample 1,600 adult citizens; official Round 10 technical form gives fieldwork as 19 June–17 July 2024.
+- The official Nigeria Round 10 summary confirms a nationally representative, random, clustered, stratified, multi-stage area probability sample; face-to-face household interviews; and weighting for individual selection probabilities. The release's Round 11 framing is inconsistent with the 2024 Nigeria fieldwork and no separate 2026 Nigeria Round 11 technical form or microdata was located.
+- The release reports 37% expecting the 2027 election to be largely free/fair, 48% expecting it not to be free/fair or to have major problems, 64% likely to vote (48% very likely), 33% feeling close to a political party, and 92% of likely voters saying candidate policies will guide their choice.
+- The release/technical form gives a ±2.5-point margin at 95% confidence, but a note on page 4 of the Round 10 summary separately says ±2.0 points. Sabi preserves this internal discrepancy.
+- Limitation: these are historical 2024 attitudes published in 2026, not current November 2026 opinion, party preference or candidate vote intention. Party affinity, turnout intention, election confidence and candidate-choice criteria are stored as separate measures.
 
 ## Entry rules for the national candidate-support average
 
