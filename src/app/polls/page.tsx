@@ -12,6 +12,12 @@ const categoryLabel:Record<string,string>={
  "turnout-confidence":"TURNOUT INTENTION",
  "election-confidence":"ELECTION CONFIDENCE",
  "government-approval":"GOVERNMENT APPROVAL",
+ "candidate-favourability":"CANDIDATE NET FAVOURABILITY",
+ "candidate-choice-stability":"CANDIDATE CHOICE STABILITY",
+ "economic-perception":"ECONOMIC PERCEPTION",
+ "election-risk-perception":"ELECTION-RISK PERCEPTION",
+ "issue-priorities":"VOTER ISSUE PRIORITIES",
+ "candidate-choice-criteria":"CANDIDATE CHOICE CRITERIA",
 };
 
 export default function PollingDeskPage(){
@@ -35,7 +41,7 @@ export default function PollingDeskPage(){
     <div>
      <div className="eyebrow">NATIONAL CANDIDATE VOTE-INTENTION ESTIMATE</div>
      <div className="poll-status-value">{average?"POLLING AVERAGE AVAILABLE":"NOT YET CALCULATED"}</div>
-     <p>{average?average.note:"As of 28 November 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Two self-selected online ticket exercises are shown separately as context only; neither meets the sampling, question-transparency and final-ballot requirements. Party-preference, turnout-intention and election-confidence measures remain separate from candidate vote intention."}</p>
+     <p>{average?average.note:"As of 28 November 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Two self-selected online ticket exercises are shown separately as context only; neither meets the sampling, question-transparency and final-ballot requirements. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
     </div>
     <div className="poll-status-meta">
      <div className="eyebrow">WHEN THE AVERAGE CAN APPEAR</div>
@@ -116,9 +122,9 @@ export default function PollingDeskPage(){
    </article>)}</div>
   </section>:null}
   <section className="profile-research">
-   <div className="eyebrow"><span/>VOTER READINESS & ELECTION CONFIDENCE</div>
-   <h2>HOW VOTERS VIEW<br/>THE PROCESS.</h2>
-   <p className="notice">These surveys ask different questions from candidate vote intention. Results stay attached to their original subject and are not converted into support for any candidate or party.</p>
+   <div className="eyebrow"><span/>PUBLIC OPINION / SEPARATE MEASURES</div>
+   <h2>TURNOUT, TRUST<br/>AND PUBLIC MOOD.</h2>
+   <p className="notice">Turnout intention, candidate favourability, government approval, economic perception, issue priorities and election confidence are separate measures. None is a candidate vote share or a forecast.</p>
    <div className="poll-record-grid">
     {publicMood.map(poll=><article className="poll-record-card" key={poll.id}>
      <div className="eyebrow">{categoryLabel[poll.category]} / {poll.pollster}</div><h3>{poll.title}</h3>
@@ -127,9 +133,10 @@ export default function PollingDeskPage(){
       <div><span>SAMPLE</span><strong>{poll.sampleSize?.toLocaleString("en-NG")||"Not published"}</strong></div><div><span>GEOGRAPHY</span><strong>{poll.geography}</strong></div>
       <div><span>MODE</span><strong>{poll.mode}</strong></div><div><span>SPONSOR</span><strong>{poll.sponsor}</strong></div><div><span>QUESTION</span><strong>{poll.question||"Not published in the source located"}</strong></div><div><span>MARGIN OF ERROR</span><strong>{poll.marginOfError}</strong></div>
      </div>
-     <div className="poll-results-list">{poll.results.map(result=><div className="poll-result" key={result.label}>
+     {poll.results.length>0?<div className="poll-results-list">{poll.results.map(result=><div className="poll-result" key={result.label}>
       <div className="poll-result-head"><strong>{result.label}</strong><b>{result.value.toFixed(1)}%</b></div><div className="poll-track"><span style={{width:Math.min(100,Math.max(0,result.value))+"%"}}/></div>{result.note?<small>{result.note}</small>:null}
-     </div>)}</div>
+     </div>)}</div>:null}
+     {poll.candidateSentiment?.length?<div className="poll-sentiment-panel"><strong>CANDIDATE NET FAVOURABILITY — NOT VOTE SHARE</strong>{poll.candidateSentiment.map(item=><div className="poll-result" key={item.candidate}><div className="poll-result-head"><span>{item.candidate}</span><b>{item.value>0?"+":""}{item.value.toFixed(1)} points</b></div>{item.note?<small>{item.note}</small>:null}</div>)}</div>:null}
      <p className="poll-method"><b>Who was asked:</b> {poll.population}</p><p className="poll-method"><b>Sampling:</b> {poll.samplingMethod}</p>
      <div className="poll-limitations"><strong>LIMITATIONS</strong><ul>{poll.limitations.map(x=><li key={x}>{x}</li>)}</ul></div>
      <div className="poll-source-links"><a href={poll.sourceUrl} target="_blank" rel="noreferrer">OPEN PRIMARY RELEASE ↗</a>{poll.methodologyUrl?<a href={poll.methodologyUrl} target="_blank" rel="noreferrer">METHODOLOGY / CROSS-CHECK ↗</a>:null}</div>
