@@ -1,4 +1,4 @@
-export type PollCategory = "party-preference" | "candidate-vote-intention" | "candidate-favourability" | "turnout-confidence" | "election-confidence" | "government-approval" | "economic-perception" | "election-risk-perception" | "issue-priorities" | "candidate-choice-stability" | "candidate-choice-criteria";
+export type PollCategory = "party-preference" | "party-affinity" | "candidate-vote-intention" | "candidate-favourability" | "turnout-confidence" | "election-confidence" | "government-approval" | "economic-perception" | "election-risk-perception" | "issue-priorities" | "candidate-choice-stability" | "candidate-choice-criteria";
 export type PollResult = {label:string; value:number; unit:"percent"; note?:string};
 export type CandidateSentimentResult = {candidate:string; measure:"net-favourability"; value:number; unit:"points"; note?:string};
 export type PollRecord = {
@@ -597,60 +597,264 @@ export const polls:PollRecord[] = [
 ]
   },
   {
-    id:"afrobarometer-nigeria-2024-election-risk",
-    title:"Afrobarometer Nigeria release — perceived election risks (fieldwork date unresolved)",
-    pollster:"Afrobarometer; Nigeria network led by NOIPolls",
-    fieldwork:"June–July 2024 (as printed in the 11 November 2026 release; this matches the official Round 10 Nigeria fieldwork summary and conflicts with the release's Round 11/2026 framing)",
-    publishedAt:"2026-11-11",
-    sampleSize:1600,
-    population:"Adult Nigerians",
-    geography:"Nigeria; described by the release as nationally representative",
-    mode:"Not stated in the 11 November 2026 release. The official Round 10 summary describes face-to-face household interviews, but that mode cannot be assumed for the later release's figures.",
-    samplingMethod:"The release describes a nationally representative, random, stratified probability sample of 1,600 adults. However, the printed June–July 2024 fieldwork period matches the official Round 10 Nigeria summary, while the release describes Round 11 as launched in May 2026. No separate Round 11 Nigeria technical information form or microdata was located.",
-    marginOfError:"±2.5 percentage points at 95% confidence, as stated in the release; applicability to the release's figures cannot be independently confirmed until fieldwork and sample documentation are clarified.",
-    sponsor:"Afrobarometer; Nigeria network led by NOIPolls. No specific sponsor for this wave is identified in the release.",
-    sourceUrl:"https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
-    methodologyUrl:"https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
-    finalBallotMatched:false,
-    probabilitySample:false,
-    methodologyPublished:false,
-    nationalScope:true,
-    eligibleForCandidateAverage:false,
-    category:"election-risk-perception",
-    question:"The release asks about expected election problems; exact question wording is not reproduced in the news release.",
-    results:[
-  {
-    "label": "Say vote-buying is likely in the 2027 election",
-    "value": 89,
-    "unit": "percent"
+    "id": "afrobarometer-nigeria-2024-election-risk",
+    "title": "Afrobarometer Nigeria Round 10 — perceived 2027 election risks (published 11 Nov 2026)",
+    "pollster": "Afrobarometer; Nigeria national partner NOIPolls",
+    "fieldwork": "19 June–17 July 2024 (Nigeria Round 10; exact dates in official technical information form)",
+    "publishedAt": "2026-11-11",
+    "sampleSize": 1600,
+    "population": "Nigerian citizens aged 18 and above",
+    "geography": "Nigeria; nationally representative sample",
+    "mode": "Face-to-face household interviews in English, Hausa, Igbo, Pidgin and Yoruba (Round 10 Nigeria summary)",
+    "samplingMethod": "Nationally representative, random, clustered, stratified, multi-stage area probability sample; stratified by geopolitical region and urban/rural location; primary sampling units selected probability-proportionate-to-size; eight households per PSU; respondents selected randomly; weighted for individual selection probabilities.",
+    "marginOfError": "±2.5 percentage points at 95% confidence in the technical information form; page 4 of the same Round 10 summary separately says ±2.0 points.",
+    "sponsor": "Afrobarometer; NOIPolls as Nigeria national partner; CDD-Ghana provided technical backstopping. No wave-specific funder is identified in the news release.",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    "methodologyUrl": "https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    "finalBallotMatched": false,
+    "probabilitySample": true,
+    "methodologyPublished": true,
+    "nationalScope": true,
+    "eligibleForCandidateAverage": false,
+    "category": "election-risk-perception",
+    "question": "Thinking about the upcoming 2027 presidential and legislative elections, how likely do you think the following will occur: political parties and candidates will ignore electoral laws; political parties or candidates will engage in vote buying; supporters of political parties or candidates will engage in violence; some valid votes will not be counted; an incorrect result will be announced after the counting of ballots?",
+    "results": [
+      {
+        "label": "Say vote-buying is likely",
+        "value": 89,
+        "unit": "percent"
+      },
+      {
+        "label": "Expect valid votes may not be counted",
+        "value": 79,
+        "unit": "percent"
+      },
+      {
+        "label": "Expect political violence",
+        "value": 79,
+        "unit": "percent"
+      },
+      {
+        "label": "Expect parties/candidates to disregard electoral laws",
+        "value": 78,
+        "unit": "percent"
+      },
+      {
+        "label": "Expect incorrect results to be announced",
+        "value": 78,
+        "unit": "percent"
+      }
+    ],
+    "limitations": [
+      "The news release was published on 11 November 2026 and uses 2026 chart labels, but its Nigeria methodology paragraph prints June–July 2024. The official Nigeria Round 10 technical information form identifies 19 June–17 July 2024 as Round 10 fieldwork. Treat these as historical 2024 observations published in 2026, not a new November 2026 survey.",
+      "The release also mentions Round 11 surveys launched in May 2026, creating a Round 11/2024 fieldwork framing conflict. The Nigeria sample details match Round 10; no separate 2026 Nigeria Round 11 technical form or microdata was located.",
+      "The release and Round 10 technical information form state ±2.5 percentage points at 95% confidence, while a note on page 4 of the Round 10 summary separately says ±2.0 points. Preserve this internal margin-of-error discrepancy.",
+      "These results measure attitudes, expectations or voting intentions, not candidate vote shares, actual turnout or counts of electoral offences.",
+      "These are respondents' expectations, not evidence that any named candidate or party intends to commit an offence."
+    ]
   },
   {
-    "label": "Expect valid votes may not be counted accurately",
-    "value": 79,
-    "unit": "percent"
+    "id": "afrobarometer-nigeria-2024-turnout-intention",
+    "title": "Afrobarometer Nigeria Round 10 — stated likelihood of voting in 2027",
+    "pollster": "Afrobarometer; Nigeria national partner NOIPolls",
+    "fieldwork": "19 June–17 July 2024 (Nigeria Round 10; exact dates in official technical information form)",
+    "publishedAt": "2026-11-11",
+    "sampleSize": 1600,
+    "population": "Nigerian citizens aged 18 and above",
+    "geography": "Nigeria; nationally representative sample",
+    "mode": "Face-to-face household interviews in English, Hausa, Igbo, Pidgin and Yoruba (Round 10 Nigeria summary)",
+    "samplingMethod": "Nationally representative, random, clustered, stratified, multi-stage area probability sample; stratified by geopolitical region and urban/rural location; primary sampling units selected probability-proportionate-to-size; eight households per PSU; respondents selected randomly; weighted for individual selection probabilities.",
+    "marginOfError": "±2.5 percentage points at 95% confidence in the technical information form; page 4 of the same Round 10 summary separately says ±2.0 points.",
+    "sponsor": "Afrobarometer; NOIPolls as Nigeria national partner; CDD-Ghana provided technical backstopping. No wave-specific funder is identified in the news release.",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    "methodologyUrl": "https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    "finalBallotMatched": false,
+    "probabilitySample": true,
+    "methodologyPublished": true,
+    "nationalScope": true,
+    "eligibleForCandidateAverage": false,
+    "category": "turnout-confidence",
+    "question": "Thinking about the forthcoming elections in 2027, how likely is it that you will vote for a candidate in the presidential election?",
+    "results": [
+      {
+        "label": "Likely or very likely to vote",
+        "value": 64,
+        "unit": "percent"
+      },
+      {
+        "label": "Very likely to vote",
+        "value": 48,
+        "unit": "percent"
+      },
+      {
+        "label": "Somewhat likely to vote",
+        "value": 16,
+        "unit": "percent"
+      },
+      {
+        "label": "Not very likely or not at all likely",
+        "value": 32,
+        "unit": "percent"
+      }
+    ],
+    "limitations": [
+      "The news release was published on 11 November 2026 and uses 2026 chart labels, but its Nigeria methodology paragraph prints June–July 2024. The official Nigeria Round 10 technical information form identifies 19 June–17 July 2024 as Round 10 fieldwork. Treat these as historical 2024 observations published in 2026, not a new November 2026 survey.",
+      "The release also mentions Round 11 surveys launched in May 2026, creating a Round 11/2024 fieldwork framing conflict. The Nigeria sample details match Round 10; no separate 2026 Nigeria Round 11 technical form or microdata was located.",
+      "The release and Round 10 technical information form state ±2.5 percentage points at 95% confidence, while a note on page 4 of the Round 10 summary separately says ±2.0 points. Preserve this internal margin-of-error discrepancy.",
+      "These results measure attitudes, expectations or voting intentions, not candidate vote shares, actual turnout or counts of electoral offences.",
+      "The displayed response categories total 96%; the remaining 4% is not separately described in the chart text. This is stated intention, not validated turnout."
+    ]
   },
   {
-    "label": "Expect political violence during the election",
-    "value": 79,
-    "unit": "percent"
+    "id": "afrobarometer-nigeria-2024-party-affinity",
+    "title": "Afrobarometer Nigeria Round 10 — closeness to a political party",
+    "pollster": "Afrobarometer; Nigeria national partner NOIPolls",
+    "fieldwork": "19 June–17 July 2024 (Nigeria Round 10; exact dates in official technical information form)",
+    "publishedAt": "2026-11-11",
+    "sampleSize": 1600,
+    "population": "Nigerian citizens aged 18 and above",
+    "geography": "Nigeria; nationally representative sample",
+    "mode": "Face-to-face household interviews in English, Hausa, Igbo, Pidgin and Yoruba (Round 10 Nigeria summary)",
+    "samplingMethod": "Nationally representative, random, clustered, stratified, multi-stage area probability sample; stratified by geopolitical region and urban/rural location; primary sampling units selected probability-proportionate-to-size; eight households per PSU; respondents selected randomly; weighted for individual selection probabilities.",
+    "marginOfError": "±2.5 percentage points at 95% confidence in the technical information form; page 4 of the same Round 10 summary separately says ±2.0 points.",
+    "sponsor": "Afrobarometer; NOIPolls as Nigeria national partner; CDD-Ghana provided technical backstopping. No wave-specific funder is identified in the news release.",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    "methodologyUrl": "https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    "finalBallotMatched": false,
+    "probabilitySample": true,
+    "methodologyPublished": true,
+    "nationalScope": true,
+    "eligibleForCandidateAverage": false,
+    "category": "party-affinity",
+    "question": "Do you feel close to any particular political party?",
+    "results": [
+      {
+        "label": "Feel close to a political party",
+        "value": 33,
+        "unit": "percent"
+      },
+      {
+        "label": "Do not feel close to any political party",
+        "value": 66,
+        "unit": "percent"
+      },
+      {
+        "label": "Don't know or refused",
+        "value": 1,
+        "unit": "percent"
+      }
+    ],
+    "limitations": [
+      "The news release was published on 11 November 2026 and uses 2026 chart labels, but its Nigeria methodology paragraph prints June–July 2024. The official Nigeria Round 10 technical information form identifies 19 June–17 July 2024 as Round 10 fieldwork. Treat these as historical 2024 observations published in 2026, not a new November 2026 survey.",
+      "The release also mentions Round 11 surveys launched in May 2026, creating a Round 11/2024 fieldwork framing conflict. The Nigeria sample details match Round 10; no separate 2026 Nigeria Round 11 technical form or microdata was located.",
+      "The release and Round 10 technical information form state ±2.5 percentage points at 95% confidence, while a note on page 4 of the Round 10 summary separately says ±2.0 points. Preserve this internal margin-of-error discrepancy.",
+      "These results measure attitudes, expectations or voting intentions, not candidate vote shares, actual turnout or counts of electoral offences.",
+      "Party affinity is not a question asking which party a respondent would vote for. Do not classify these figures as party preference or candidate vote intention."
+    ]
   },
   {
-    "label": "Expect electoral laws may be disregarded",
-    "value": 78,
-    "unit": "percent"
+    "id": "afrobarometer-nigeria-2024-election-confidence",
+    "title": "Afrobarometer Nigeria Round 10 — expected freedom and fairness of 2027 elections",
+    "pollster": "Afrobarometer; Nigeria national partner NOIPolls",
+    "fieldwork": "19 June–17 July 2024 (Nigeria Round 10; exact dates in official technical information form)",
+    "publishedAt": "2026-11-11",
+    "sampleSize": 1600,
+    "population": "Nigerian citizens aged 18 and above",
+    "geography": "Nigeria; nationally representative sample",
+    "mode": "Face-to-face household interviews in English, Hausa, Igbo, Pidgin and Yoruba (Round 10 Nigeria summary)",
+    "samplingMethod": "Nationally representative, random, clustered, stratified, multi-stage area probability sample; stratified by geopolitical region and urban/rural location; primary sampling units selected probability-proportionate-to-size; eight households per PSU; respondents selected randomly; weighted for individual selection probabilities.",
+    "marginOfError": "±2.5 percentage points at 95% confidence in the technical information form; page 4 of the same Round 10 summary separately says ±2.0 points.",
+    "sponsor": "Afrobarometer; NOIPolls as Nigeria national partner; CDD-Ghana provided technical backstopping. No wave-specific funder is identified in the news release.",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    "methodologyUrl": "https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    "finalBallotMatched": false,
+    "probabilitySample": true,
+    "methodologyPublished": true,
+    "nationalScope": true,
+    "eligibleForCandidateAverage": false,
+    "category": "election-confidence",
+    "question": "How free and fair do you expect the 2027 presidential and legislative elections to be?",
+    "results": [
+      {
+        "label": "Expect elections to be completely free/fair or free/fair with minor problems",
+        "value": 37,
+        "unit": "percent"
+      },
+      {
+        "label": "Expect elections not to be free/fair or to have major problems",
+        "value": 48,
+        "unit": "percent"
+      },
+      {
+        "label": "Don't know, refused or do not understand",
+        "value": 15,
+        "unit": "percent"
+      }
+    ],
+    "limitations": [
+      "The news release was published on 11 November 2026 and uses 2026 chart labels, but its Nigeria methodology paragraph prints June–July 2024. The official Nigeria Round 10 technical information form identifies 19 June–17 July 2024 as Round 10 fieldwork. Treat these as historical 2024 observations published in 2026, not a new November 2026 survey.",
+      "The release also mentions Round 11 surveys launched in May 2026, creating a Round 11/2024 fieldwork framing conflict. The Nigeria sample details match Round 10; no separate 2026 Nigeria Round 11 technical form or microdata was located.",
+      "The release and Round 10 technical information form state ±2.5 percentage points at 95% confidence, while a note on page 4 of the Round 10 summary separately says ±2.0 points. Preserve this internal margin-of-error discrepancy.",
+      "These results measure attitudes, expectations or voting intentions, not candidate vote shares, actual turnout or counts of electoral offences.",
+      "These are expectations, not an audit of election administration or an assessment of any individual candidate."
+    ]
   },
   {
-    "label": "Expect incorrect results may be announced",
-    "value": 78,
-    "unit": "percent"
-  }
-],
-    limitations:[
-  "The 11 November 2026 release describes a Round 11 survey and says Round 11 launched in May 2026, but its methodology paragraph prints June–July 2024 as fieldwork. Afrobarometer's official Round 10 Nigeria summary confirms June–July 2024 was Round 10 fieldwork. This may be a date error or source-attribution problem; Sabi does not treat the figures as confirmed 2026 opinion.",
-  "The 2026 release does not provide a separate Round 11 Nigeria technical information form or microdata in the material located. The Round 10 face-to-face mode cannot be carried over by assumption.",
-  "These results are not candidate vote shares, and the release's fieldwork chronology must be clarified before any current-poll interpretation.",
-  "These are perceptions/expectations, not counts of actual incidents or proof that any named candidate or party intends to commit electoral offences."
-]
+    "id": "afrobarometer-nigeria-2024-candidate-choice-criteria",
+    "title": "Afrobarometer Nigeria Round 10 — stated candidate-choice criteria among likely voters",
+    "pollster": "Afrobarometer; Nigeria national partner NOIPolls",
+    "fieldwork": "19 June–17 July 2024 (Nigeria Round 10; exact dates in official technical information form)",
+    "publishedAt": "2026-11-11",
+    "sampleSize": 1600,
+    "population": "Nigerian citizens aged 18 and above",
+    "geography": "Nigeria; nationally representative sample",
+    "mode": "Face-to-face household interviews in English, Hausa, Igbo, Pidgin and Yoruba (Round 10 Nigeria summary)",
+    "samplingMethod": "Nationally representative, random, clustered, stratified, multi-stage area probability sample; stratified by geopolitical region and urban/rural location; primary sampling units selected probability-proportionate-to-size; eight households per PSU; respondents selected randomly; weighted for individual selection probabilities.",
+    "marginOfError": "±2.5 percentage points at 95% confidence in the technical information form; page 4 of the same Round 10 summary separately says ±2.0 points.",
+    "sponsor": "Afrobarometer; NOIPolls as Nigeria national partner; CDD-Ghana provided technical backstopping. No wave-specific funder is identified in the news release.",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2026/11/News-release-Nigerians-doubt-quality-of-upcoming-election-Afrobarometer-bh-11nov26.pdf",
+    "methodologyUrl": "https://www.afrobarometer.org/wp-content/uploads/2025/08/R10-Summary-of-results-Nigeria-Afrobarometer-bh-7aug25.pdf",
+    "finalBallotMatched": false,
+    "probabilitySample": true,
+    "methodologyPublished": true,
+    "nationalScope": true,
+    "eligibleForCandidateAverage": false,
+    "category": "candidate-choice-criteria",
+    "question": "Potential voters were asked whether they would vote for a presidential candidate based on policy agreement, religion, state, ethnicity or gifts/money/help.",
+    "results": [
+      {
+        "label": "Agree they would vote for a candidate whose policies they agree with",
+        "value": 92,
+        "unit": "percent"
+      },
+      {
+        "label": "Agree they would vote for a candidate of their religion",
+        "value": 33,
+        "unit": "percent"
+      },
+      {
+        "label": "Agree they would vote for a candidate from their state",
+        "value": 32,
+        "unit": "percent"
+      },
+      {
+        "label": "Agree they would vote for a candidate of their ethnic group",
+        "value": 31,
+        "unit": "percent"
+      },
+      {
+        "label": "Agree they would vote for a candidate who gives gifts, money or help",
+        "value": 19,
+        "unit": "percent"
+      }
+    ],
+    "limitations": [
+      "The news release was published on 11 November 2026 and uses 2026 chart labels, but its Nigeria methodology paragraph prints June–July 2024. The official Nigeria Round 10 technical information form identifies 19 June–17 July 2024 as Round 10 fieldwork. Treat these as historical 2024 observations published in 2026, not a new November 2026 survey.",
+      "The release also mentions Round 11 surveys launched in May 2026, creating a Round 11/2024 fieldwork framing conflict. The Nigeria sample details match Round 10; no separate 2026 Nigeria Round 11 technical form or microdata was located.",
+      "The release and Round 10 technical information form state ±2.5 percentage points at 95% confidence, while a note on page 4 of the Round 10 summary separately says ±2.0 points. Preserve this internal margin-of-error discrepancy.",
+      "These results measure attitudes, expectations or voting intentions, not candidate vote shares, actual turnout or counts of electoral offences.",
+      "These questions were asked only of respondents who said they were likely to vote; they are not party preference or candidate vote-intention shares."
+    ]
   },
   {
   "id": "noi-polls-october-2026-government-approval",
