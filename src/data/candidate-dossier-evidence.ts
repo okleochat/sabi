@@ -48,7 +48,7 @@ export type CandidateDossierEvidence = {
  */
 const tracker = "https://openpolls.africa/2027";
 const manifestos = "https://openpolls.africa/manifestos";
-const checkedAt = "2026-11-27";
+const checkedAt = "2026-11-28";
 
 export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = {
   adp:{
@@ -125,8 +125,15 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
   ndc:{
     reviewedRecords:13,documentedCampaignEvents:6,financeRecords:2,activityStatus:"records-listed",
     manifestoStatus:"launch-reported-document-not-located",
-    manifestoNote:"OpenPolls reports a manifesto launch and a party download page, but says the document link returned no document when checked.",
+    manifestoNote:"OpenPolls reports a manifesto launch and a party download page, but says the document link returned no document when checked. Obi's 20 November Onitsha town-hall commitments are recorded separately as campaign pledges; they do not substitute for a full costed manifesto.",
+    notableCommitments:[
+      "Generate, transmit and distribute at least 10,000 MW of electricity during the proposed tenure.",
+      "Establish 10,000 primary healthcare centres and construct 40,000 primary school blocks nationwide."
+    ],
     recentDevelopments:[
+      {id:"obi-10000mw-pledge-2026-11-20",date:"2026-11-20",speaker:"Peter Obi",wording:"Generate, transmit and distribute at least 10,000 MW of electricity during its tenure.",context:"Onitsha town-hall pledge. This is a campaign target; it requires a generation, transmission, distribution, financing and delivery plan and is not evidence of current supply.",impact:"positive",status:"Campaign pledge; feasibility and delivery not assessed",publisher:"TheCable / PUNCH",title:"Obi pledges 10,000MW power supply if elected",url:"https://www.thecable.ng/obi-pledges-10000mw-power-supply-if-elected/"},
+      {id:"obi-10000-phcs-40000-classroom-blocks-2026-11-20",date:"2026-11-20",speaker:"Peter Obi",wording:"Establish 10,000 primary healthcare centres and construct 40,000 primary school blocks nationwide if elected.",context:"Onitsha town-hall pledge. No costed implementation plan, site schedule, staffing plan or procurement programme was located in the reports reviewed.",impact:"positive",status:"Campaign pledge; feasibility and delivery not assessed",publisher:"PUNCH / TheCable",title:"Obi promises 10,000 PHCs, 40,000 classroom blocks",url:"https://punchng.com/obi-promises-10000-phcs-40000-classroom-blocks-if-elected/"},
+
       {id:"ok-movement-withdrawal-2026-11-27",date:"2026-11-27",speaker:"John Ozyl Ughulu, National Director-General of the OK Movement",wording:"Following this development, the National Leadership of the OK Movement has resolved to officially discontinue all campaign, mobilisation and operational support for the NDC Party, effective immediately.",context:"Ughulu said the group had been informed that Obi and NDC had ended their relationship with it. He claimed ward, local-government and state structures were withdrawn; membership, leadership authority and scale have not been independently verified.",impact:"unclear",status:"Group statement; organisational authority disputed",publisher:"PUNCH / The Sun",title:"OK Movement faction withdraws support for Obi, NDC",url:"https://punchng.com/ok-movement-faction-withdraws-support-for-obi-ndc/",supportingSources:[{publisher:"The Sun",title:"2027: OK Movement announces withdrawal of support for Obi, Kwankwaso, NDC",url:"https://thesun.ng/2027-ok-movement-announces-withdrawal-of-support-for-obi-kwankwaso-ndc/"}]},
       {id:"ndc-rebuttal-ok-movement-2026-11-27",date:"2026-11-27",speaker:"Osa Director, NDC National Publicity Secretary",wording:"There are several rogue elements masquerading as members of the OK Movement. The real OK Movement leadership and members are still supporting Peter Obi and the NDC.",context:"The NDC rejected Ughulu's authority to speak for the movement. Peter Obi's spokesman Idris Zekeri separately said the campaign did not recognise Ughulu's group and identified the Obidient and Kwankwasiyya movements as recognised support organisations.",impact:"neutral",status:"Party rebuttal; competing organisational claims unresolved",publisher:"PUNCH",title:"OK Movement faction withdraws support for Obi, NDC",url:"https://punchng.com/ok-movement-faction-withdraws-support-for-obi-ndc/"}
     ],
@@ -176,9 +183,22 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
   },
   apc:{
     reviewedRecords:20,documentedCampaignEvents:6,financeRecords:1,activityStatus:"records-listed",
-    manifestoStatus:"not-stated-in-source-snapshot",
-    manifestoNote:"The checked OpenPolls manifesto summary does not provide a clear document status for this ticket. This is not proof that no manifesto exists.",
-    checkedAt,sourceUrl:tracker,manifestoSourceUrl:manifestos,
+    manifestoStatus:"document-located",
+    manifestoNote:"APC's official website hosts the 2027 presidential manifesto From Reforms to Prosperity — Agenda 2027–2031. The document is campaign-authored; its targets are promises, not delivery evidence. OpenPolls' catalogue snapshot, last updated 15 November 2026, did not reflect the party-hosted PDF, so this is a source correction rather than a claim that the manifesto was newly published today.",
+    notableCommitments:[
+      "Sustain average grid generation of at least 7,500 MW and reach 10,000 MW peak by 2031; reduce ATC&C losses to no more than 16%.",
+      "Install seven million additional electricity meters, with a stated pace of at least two million annually.",
+      "Target annual economic growth of 6% by 2031 and inflation of no more than 8% by end-2031.",
+      "Add 20,000 teachers and halve the number of out-of-school children.",
+      "Expand health-insurance coverage to 40% of Nigerians and target functional primary healthcare centres in at least 90% of facilities.",
+      "Work towards 200,000 additional homes and one million export-linked jobs by 2030."
+    ],
+    recentDevelopments:[
+      {id:"apc-2027-manifesto-document-located-2026-10",date:"2026-10",speaker:"All Progressives Congress",wording:"From Reforms to Prosperity — Agenda 2027–2031.",context:"The official APC-hosted presidential manifesto PDF is now located. Its targets are campaign commitments and must not be described as completed outcomes.",impact:"positive",status:"Campaign document located; pledges not delivery evidence",publisher:"All Progressives Congress",title:"APC Manifesto 2027 — From Reforms to Prosperity",url:"https://www.apc.com.ng/apc-2027-manifesto.pdf"},
+      {id:"tinubu-northeast-economic-turnaround-2026-11-25",date:"2026-11-25",speaker:"President Bola Ahmed Tinubu",wording:"The North East has witnessed a turnaround in its economy over the last three years, with growing investments in education, health care, and infrastructure.",context:"Maiduguri address; broad regional performance claim requiring independent economic and service-delivery indicators across the six North-East states.",impact:"positive",status:"Research lead; not independently assessed",publisher:"State House",title:"In Maiduguri, President Tinubu assures citizens of sustained peace and security",url:"https://statehouse.gov.ng/in-maiduguri-president-tinubu-assures-citizens-of-sustained-peace-security-orders-army-to-increase-onslaught-on-fleeing-terrorists/"},
+      {id:"tinubu-askira-uba-rescue-promise-2026-11-25",date:"2026-11-25",speaker:"President Bola Ahmed Tinubu",wording:"We will rescue them, we will rescue them, insha'Allah.",context:"Maiduguri address referring to the schoolchildren abducted in Askira Uba. No official rescue confirmation was located by 28 November 2026; treat this as a live promise, not a completed outcome.",impact:"positive",status:"Time-sensitive promise; outcome unconfirmed at 28 November",publisher:"Federal Ministry of Information",title:"Tinubu receives triumphant welcome in Maiduguri, pledges rescue of abducted pupils and sustained security",url:"https://fmino.gov.ng/tinubu-receives-triumphant-welcome-in-maiduguri-pledges-rescue-of-abducted-pupils-and-sustained-security/"}
+    ],
+    checkedAt,sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
   },
   app:{
     reviewedRecords:2,documentedCampaignEvents:0,financeRecords:0,activityStatus:"records-listed",
