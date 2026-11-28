@@ -8,6 +8,7 @@ export const dynamic="force-static";
 
 const categoryLabel:Record<string,string>={
  "party-preference":"PARTY PREFERENCE",
+ "party-affinity":"PARTY AFFINITY / IDENTIFICATION",
  "candidate-vote-intention":"CANDIDATE VOTE INTENTION",
  "turnout-confidence":"TURNOUT INTENTION",
  "election-confidence":"ELECTION CONFIDENCE",
