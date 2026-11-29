@@ -438,7 +438,7 @@ export const currentAffairsArticles:StarterArticle[]=[
       "title": "INEC Announces Restoration of Constituencies in Delta, Kogi",
       "publisher": "INEC statement reported by THISDAY",
       "publishedAt": "2026-08-15",
-      "url": "https://www.inecnigeria.org/press/restoration-of-constituencies-in-delta-and-kogi-states"
+      "url": "https://www.thisdaylive.com/2026/08/15/inec-announces-restoration-of-constituencies-in-delta-kogi/"
     },
     {
       "title": "Press Releases & Speeches — Restoration of Constituencies in Delta and Kogi States",
