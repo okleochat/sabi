@@ -650,4 +650,274 @@ export const currentAffairsArticles:StarterArticle[]=[
   {title:"Nigerian court voids candidacy of opposition ADC’s Atiku for 2027 election",publisher:"Reuters",publishedAt:"2026-11-05",url:"https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/"}
  ]
 }
+,
+{
+  "id": "adebule-lagos-west-candidate-death-2026-11-29",
+  "slug": "adebule-lagos-west-candidate-death-2026-11-29",
+  "title": "Adebule's death creates two separate election-law questions for Lagos West",
+  "summary": "The serving Lagos West senator and APC's listed 2027 nominee died on 28 November. Electoral Act sections 33–34 govern candidate replacement and the affected poll; the vacancy in the current Senate is a separate issue.",
+  "category": "Election administration",
+  "label": "LAGOS WEST / 29 NOV 2026",
+  "author": "The Sabi Desk",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "readTime": "6 min read",
+  "featured": true,
+  "heroArt": "law",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "The Presidency confirmed on 28 November that Senator Idiat Oluranti Adebule, the incumbent representing Lagos West and a former Lagos deputy governor, had died. INEC's official final list for the January 2027 senatorial election names Adebule as the APC candidate for Lagos West. Her death therefore affects both the current Senate and a published nomination for the next election."
+    },
+    {
+      "type": "paragraph",
+      "text": "The Lagos APC said it had suspended campaign activities and postponed its Lagos West senatorial rally scheduled for 30 November. That is a party decision; it is not an INEC notice changing the election timetable."
+    },
+    {
+      "type": "heading",
+      "text": "What the Electoral Act says about the 2027 ticket"
+    },
+    {
+      "type": "paragraph",
+      "text": "Section 33 of the Electoral Act 2026 allows a party to replace a submitted candidate in the case of death or withdrawal. In a death case, the party must hold another primary and submit a new candidate to INEC within 14 days of the event. The party cannot simply appoint a successor without the prescribed nomination process."
+    },
+    {
+      "type": "paragraph",
+      "text": "Section 34(1) addresses a nominated candidate who dies after nomination papers have been delivered but before the poll begins. Once satisfied that the candidate has died, INEC must countermand the affected poll and appoint another convenient date for that election within 14 days. The provision says the replacement date must be appointed within 14 days; it does not say the rescheduled poll itself must be held within that same 14-day period."
+    },
+    {
+      "type": "heading",
+      "text": "The current Senate vacancy is a separate question"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adebule also held a seat in the 10th Senate. The National Assembly's first sitting was on 13 June 2023, and section 64(1) of the Constitution gives each House a four-year life from its first sitting. Section 76(2) contains a 30-day timing rule for an election to fill a legislative vacancy occurring more than 90 days before the House stands dissolved. This raises a separate question about representation for the remainder of the 10th Senate; it should not be confused with choosing the APC's 2027 nominee."
+    },
+    {
+      "type": "paragraph",
+      "text": "Sabi has not located a public INEC notice confirming the countermanding or rescheduling of the Lagos West poll, nor a formal INEC explanation of whether a separate by-election will be held for the current Senate vacancy. The statutory text is clear on the candidate-death process, but INEC's formal application and any legal challenge remain to be documented."
+    },
+    {
+      "type": "callout",
+      "text": "Verified event; legal process pending. Do not treat the 2027 replacement nomination and the current Senate vacancy as the same election."
+    }
+  ],
+  "sources": [
+    {
+      "title": "President Tinubu mourns former Lagos Deputy Governor Sen. Idiat Adebule",
+      "publisher": "The State House",
+      "publishedAt": "2026-11-28",
+      "url": "https://statehouse.gov.ng/president-tinubu-mourns-former-lagos-deputy-governor-sen-idiat-adebule/"
+    },
+    {
+      "title": "Final list of candidates — Lagos senatorial districts",
+      "publisher": "Independent National Electoral Commission",
+      "url": "https://inecnigeria.org/documents/uploads/2026/10/9b209609-1e9e-428c-ae67-26b2b7973cec-final-list-lagos-senatorial-districts.pdf"
+    },
+    {
+      "title": "Electoral Act, 2026",
+      "publisher": "National Assembly",
+      "url": "https://nass.gov.ng/documents/download/11248"
+    },
+    {
+      "title": "Constitution of the Federal Republic of Nigeria, updated with the First to Fifth Alterations",
+      "publisher": "Policy and Legal Advocacy Centre",
+      "url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-2023.pdf"
+    },
+    {
+      "title": "House of Representatives votes and proceedings, 13 June 2023",
+      "publisher": "Policy and Legal Advocacy Centre",
+      "url": "https://placng.org/i/wp-content/uploads/2025/06/House-of-Reps-votes-and-proceedings-Tuesday-13-June-2023.pdf"
+    },
+    {
+      "title": "Adebule to be buried today, as Sanwo-Olu, Hamzat, Lagos APC mourn",
+      "publisher": "Vanguard",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.vanguardngr.com/2026/11/adebule-to-be-buried-today-as-sanwo-olu-hamzat-lagos-apc-mourn/"
+    }
+  ]
+},
+{
+  "id": "enugu-rally-eastern-gas-rail-claims-2026-11-29",
+  "slug": "enugu-rally-eastern-gas-rail-claims-2026-11-29",
+  "title": "Enugu rally: gas and rail pledges need project-level clarity",
+  "summary": "Tinubu said the Eastern gas pipeline would work and that the Eastern Nigerian rail line was under construction. A separate South-East gas investment agreement is already reported, but its identity and delivery status need to be reconciled with the rally pledge.",
+  "category": "Infrastructure and campaign promises",
+  "label": "SOUTH-EAST / 29 NOV 2026",
+  "author": "The Sabi Desk",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "readTime": "7 min read",
+  "featured": true,
+  "heroArt": "infrastructure",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "At the APC presidential campaign rally in Enugu on 28 November, President Bola Tinubu said: “The Eastern gas pipeline will work.” The State House's official account also said he described the Eastern Nigerian rail line as under construction and said the Federal Government was working with Governor Peter Mbah to advance it. Some media reports described the announcements as new approvals; the State House release does not use that wording, so Sabi retains the official formulation."
+    },
+    {
+      "type": "heading",
+      "text": "Gas: an investment agreement exists, but the pipeline is not yet delivering gas"
+    },
+    {
+      "type": "paragraph",
+      "text": "THISDAY reported that an investment agreement for a 400-kilometre South-East gas distribution network was signed at an investment ceremony in Enugu on 27 October. The reported initial phase is valued at US$100 million; the South-East Development Commission committed US$3 million, and the project is intended to connect gas resources in Imo with industrial and commercial users in Enugu, Anambra, Imo, Abia and Ebonyi. The report attributes the project design and demand estimates to the organisers and project promoter."
+    },
+    {
+      "type": "paragraph",
+      "text": "The project promoter told THISDAY that procurement activities had begun, funding arrangements were moving towards financial close, construction was intended to start in the first quarter of 2027, and first gas delivery was projected for the second quarter of 2028, subject to requirements being completed. Those are project-promoter timelines, not evidence that construction or gas delivery has already occurred. The rally statement does not explicitly identify this 400-kilometre network as the same project it calls the Eastern gas pipeline."
+    },
+    {
+      "type": "heading",
+      "text": "Rail: the route exists, but current progress is not established"
+    },
+    {
+      "type": "paragraph",
+      "text": "The Nigerian Railway Corporation's Eastern District page describes a narrow-gauge network serving Enugu, Port Harcourt, Aba and Umuahia. In April 2025, NRC Managing Director Kayode Opeifa said there were plans for work on the Port Harcourt–Onne and Aba–Enugu sections, but gave no completion timeline because progress depended on weather and funding. In July 2025, the Eastern District manager said trains were operating between Port Harcourt and Aba while work from Aba through Umuahia to Enugu had been suspended."
+    },
+    {
+      "type": "paragraph",
+      "text": "Those are dated 2025 status reports, not a verified November 2026 construction update. The President's rally statement does not identify the exact contract, route segment, contractor, budget line or completion milestone. It is therefore not yet possible to confirm that the full Eastern corridor is under active construction."
+    },
+    {
+      "type": "heading",
+      "text": "A separate farmer-loan pledge"
+    },
+    {
+      "type": "paragraph",
+      "text": "The same State House account records Tinubu promising farmers “interest-free loans”. It gives no programme name, eligibility rules, loan size, repayment terms, administering institution, budget, disbursement schedule or link to existing agricultural-credit schemes. Sabi has recorded this as a promise to monitor, not as an operating scheme."
+    },
+    {
+      "type": "heading",
+      "text": "What would settle the questions"
+    },
+    {
+      "type": "list",
+      "items": [
+        "For gas: the signed investment agreement, route map, environmental and community approvals, financial-close notice, procurement award, funding commitments and a published construction schedule.",
+        "For rail: the exact project and contract number, section-by-section scope, 2026 budget and releases, contractor progress reports, site inspections and a timetable for restoring passenger or freight services.",
+        "For farmer loans: the scheme document, eligibility and terms, approved funding, application channel, disbursement records and beneficiary reporting."
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "The rally statements are attributable. Project approval, current construction status and delivery outcomes remain unverified; no truth verdict is assigned."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+      "publisher": "The State House",
+      "publishedAt": "2026-11-28",
+      "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/"
+    },
+    {
+      "title": "Tinubu approves Eastern gas pipeline, rail line",
+      "publisher": "TheCable",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.thecable.ng/tinubu-approves-eastern-gas-pipeline-rail-line/"
+    },
+    {
+      "title": "FG to begin execution of South-East's 400km gas pipeline project",
+      "publisher": "THISDAY",
+      "publishedAt": "2026-10-29",
+      "url": "https://www.thisdaylive.com/2026/10/29/fg-to-begin-execution-of-south-easts-400km-gas-pipeline-project/"
+    },
+    {
+      "title": "Eastern District — routes and stations",
+      "publisher": "Nigerian Railway Corporation",
+      "url": "https://nrc.gov.ng/eastern-district/"
+    },
+    {
+      "title": "Eastern rail line may be ready before 2027 — NRC MD",
+      "publisher": "BusinessDay",
+      "publishedAt": "2025-04-18",
+      "url": "https://businessday.ng/news/article/eastern-rail-line-may-be-ready-before-2027-nrc-md/"
+    },
+    {
+      "title": "Nigerian government begins reconstruction of Eastern rail line",
+      "publisher": "Daily Post, reporting the NRC Eastern District manager",
+      "publishedAt": "2025-07-09",
+      "url": "https://dailypost.ng/2025/07/09/nigerian-government-begins-reconstruction-of-eastern-rail-line/"
+    }
+  ]
+},
+{
+  "id": "nigeria-global-bioenergy-partnership-implementation-2026-11-29",
+  "slug": "nigeria-global-bioenergy-partnership-implementation-2026-11-29",
+  "title": "Nigeria's bioenergy partnership membership is confirmed; delivery still needs a plan",
+  "summary": "FAO confirms Nigeria became a Global Bioenergy Partnership partner on 5 November. The Presidency has now called for domestic biofuel investment, but budgets, plant targets and safeguards remain to be published.",
+  "category": "Energy policy and implementation",
+  "label": "ENERGY POLICY / 29 NOV 2026",
+  "author": "The Sabi Desk",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "readTime": "5 min read",
+  "featured": false,
+  "heroArt": "energy",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "Nigeria's admission as a Partner Country of the Global Bioenergy Partnership (GBEP) is independently confirmed. In its 10 November account of the 3–5 November meetings, the UN Food and Agriculture Organization said GBEP partners welcomed Nigeria, previously an Observer, as a Partner at the 32nd Steering Committee meeting on 5 November. The current FAO partners page also lists Nigeria among the Partners."
+    },
+    {
+      "type": "paragraph",
+      "text": "The State House announced on 28 November that President Tinubu had directed the Energy Commission of Nigeria to accelerate domestic bioenergy development. The Presidency says the Federal Executive Council approved the Strategic Plan of the Nigeria Bioenergy Partnership and describes agricultural waste and other organic material as potential feedstock for commercially viable fuels. The Energy Commission is expected to work with private investors, with the President warning that biofuel production must not undermine food security."
+    },
+    {
+      "type": "heading",
+      "text": "Membership is not the same as domestic delivery"
+    },
+    {
+      "type": "paragraph",
+      "text": "The international membership change is verified; it does not establish that a Nigerian biofuel plant has been financed, built or brought into production. The public materials located in this review do not include the full approved strategic plan, an implementation budget, named plant locations, production-capacity targets, feedstock procurement rules, private-investment commitments or a delivery timetable."
+    },
+    {
+      "type": "paragraph",
+      "text": "The main public-interest test is whether the programme can create reliable energy supply without displacing food production, worsening land pressure or transferring environmental costs to farming communities. Sabi will track published targets and actual output separately from the Presidency's expected benefits."
+    },
+    {
+      "type": "heading",
+      "text": "Evidence needed for the next review"
+    },
+    {
+      "type": "list",
+      "items": [
+        "The approved Nigeria Bioenergy Partnership Strategic Plan and its costed implementation schedule.",
+        "Federal and state budget lines, releases, project sites, procurement notices and signed private-investment commitments.",
+        "Feedstock sourcing and traceability rules, land-use safeguards, lifecycle-emissions accounting and food-security protections.",
+        "Operational plant capacity, verified biofuel output, distribution volumes, jobs, farmer income and measured effects on energy prices."
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Verified: Nigeria's GBEP Partner status. Not yet verified: domestic plant construction, fuel output, new jobs or lower energy costs."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Twenty years of working together for sustainable bioenergy: FAO hosts GBEP members to reflect on past work and plan future projects",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "publishedAt": "2026-11-10",
+      "url": "https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en"
+    },
+    {
+      "title": "GBEP partners and observers",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/in-action/global-bioenergy-partnership/about/partners-and-observers/en"
+    },
+    {
+      "title": "President Tinubu welcomes Nigeria's admission into Global Bioenergy Partnership, tasks Energy Commission on local biofuel production",
+      "publisher": "The State House",
+      "publishedAt": "2026-11-28",
+      "url": "https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/"
+    },
+    {
+      "title": "FEC approves revised national biotechnology policy, targets global bio-economy",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-08-20",
+      "url": "https://guardian.ng/news/fec-approves-revised-national-biotechnology-policy-targets-global-bio-economy/"
+    }
+  ]
+}
 ];
