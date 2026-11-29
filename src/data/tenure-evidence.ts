@@ -1106,7 +1106,6 @@ export const officeholderDossierUpdates:OfficeholderDossierUpdate[] = [
     url:"https://thesun.ng/2027-odii-vows-to-end-poverty-industrialise-ebonyi/",
     supportingSources:[{publisher:"PUNCH",title:"APC's Nwifuru declared winner of Ebonyi governorship election",url:"https://punchng.com/breaking-apcs-nwifuru-declared-winner-of-ebonyi-gov-election/"},{publisher:"Vanguard",title:"Supreme Court affirms Nwifuru as Ebonyi State Governor",url:"https://www.vanguardngr.com/2024/01/breaking-supreme-court-affirms-nwifuru-as-ebonyi-state-governor/"}]
   },
-[
   {
     "id": "mbah-enugu-declaration-apc-endorsement-2026-11-28",
     "subjectId": "peter-mbah",
@@ -1222,7 +1221,6 @@ export const officeholderDossierUpdates:OfficeholderDossierUpdate[] = [
       }
     ]
   }
-]
 ];
 
 export function getTenureEvidence(person: { id?: string; name?: string; office: string; state?: string; termStart?: string }) {
