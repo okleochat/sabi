@@ -1704,5 +1704,170 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "originLabel": "Sabi newsroom research",
     "alertStatus": "not_applicable",
     "seedVersion": 1
-  }
+  },
+{
+  "id": "sabi-research-neis-obi-inec-mock-misattribution-2026-11-29",
+  "claim": "Posts and reports claimed that Peter Obi led or won INEC's 28 November mock election with 31.5 per cent.",
+  "claimType": "public-statement",
+  "subject": "Peter Obi",
+  "subjectKey": "peter-obi",
+  "subjectType": "candidate",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "Viral social posts and online reports attributing a candidate-linked leaderboard from the Nigeria Election Intelligence System (NEIS) to INEC; the original viral post was not located.",
+  "context": "The claim conflates NEIS's separate platform simulation with INEC's official mock accreditation and result-upload test.",
+  "sourceUrl": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/",
+  "supportingUrls": [
+    "https://inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+    "https://neis.ng/",
+    "https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/"
+  ],
+  "researchNotes": "INEC's spokesperson, quoted by PUNCH on 29 November, said neis.ng was not affiliated with or authorised by INEC and that its purported candidate-linked figures were false and misleading. INEC said its own mock used pseudo names, not real political parties or candidates, and was designed to test technology, processes and logistics rather than produce candidate results. INEC's official 17 November release describes the exercise as a mock accreditation and electronic-transmission test. NEIS's own site says it is independent of INEC; its 26 November public statement, reported by Pen Agency News, described its separate exercise as a dynamically changing technology stress test, not an endorsement. The NEIS simulation is not actual votes, a representative opinion poll or an official result. The original INEC Sunday statement was not located directly; retain the exact attribution to the INEC spokesperson and obtain the original statement before publication.",
+  "reviewSummary": "Strong evidence refutes attribution of the NEIS leaderboard to INEC. NEIS ran a separate technological simulation, not an official election or opinion poll; original INEC Sunday statement still needs direct retrieval.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "INEC disowns neis.ng, warns against fake mock election results",
+      "publisher": "PUNCH, 29 Nov 2026",
+      "url": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/",
+      "sourceType": "reported-agency-statement"
+    }
+  ],
+  "state": "National",
+  "contact": "",
+  "isTimeSensitive": false,
+  "createdAt": "2026-11-29T18:15:00.000Z",
+  "submittedAt": "2026-11-29T18:15:00.000Z",
+  "updatedAt": "2026-11-29T18:15:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-inec-disowns-neis-mock-results-2026-11-29",
+  "claim": "INEC said neis.ng was not affiliated with, authorised by or connected to the Commission, and that the candidate-linked figures it displayed were false and misleading; the official mock did not feature real parties or candidates.",
+  "claimType": "public-statement",
+  "subject": "Independent National Electoral Commission",
+  "subjectKey": "inec",
+  "subjectType": "public-agency",
+  "impact": "neutral",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "INEC Chief Press Secretary and Media Adviser Adedayo Oketola, in a statement issued on Sunday 29 November 2026, as quoted by PUNCH.",
+  "context": "The statement responded to candidate-linked figures published by NEIS and circulating online as purported results of INEC's 28 November mock exercise.",
+  "sourceUrl": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/",
+  "supportingUrls": [
+    "https://inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+    "https://neis.ng/"
+  ],
+  "researchNotes": "The exact statement is attributed by PUNCH to INEC spokesperson Adedayo Oketola, but the original official statement was not located in INEC's press-release archive during this run. INEC's 17 November official release confirms that the 28 November exercise was designed to test accreditation and electronic result transmission. NEIS's homepage states that it is independent of INEC and that INEC declares official results. Seek the original statement, official X post or a press-office copy before publication.",
+  "reviewSummary": "Attribution to INEC is reported by PUNCH and consistent with INEC's stated mock-exercise purpose and NEIS's own independence disclaimer; original Sunday statement remains outstanding.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "INEC disowns neis.ng, warns against fake mock election results",
+      "publisher": "PUNCH, 29 Nov 2026",
+      "url": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/",
+      "sourceType": "reported-agency-statement"
+    }
+  ],
+  "state": "National",
+  "contact": "",
+  "isTimeSensitive": false,
+  "createdAt": "2026-11-29T18:15:00.000Z",
+  "submittedAt": "2026-11-29T18:15:00.000Z",
+  "updatedAt": "2026-11-29T18:15:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-kalu-tinubu-southeast-performance-claim-2026-11-28",
+  "claim": "Deputy Speaker Benjamin Kalu said President Tinubu had done much for the South-East, citing infrastructure projects and the establishment of the South East Development Commission, and urged voters to reciprocate with votes.",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "standard",
+  "claimSource": "Deputy Speaker Benjamin Kalu at the APC presidential campaign rally in Enugu, 28 November 2026, as paraphrased by PUNCH.",
+  "context": "The report paraphrases Kalu's remarks rather than reproducing a complete direct quotation. The statement is evaluative and cites a mix of projects and an institutional establishment.",
+  "sourceUrl": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+  "supportingUrls": [
+    "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/",
+    "https://nass.gov.ng/"
+  ],
+  "researchNotes": "Separate the legal establishment of the South East Development Commission from its operational funding and delivered projects. Verify the SEDC Act, board appointment, appropriations, project list, release and expenditure records, and completion evidence for the infrastructure cited. The original speech video or transcript was not located. Do not treat the endorsement as evidence of regional voter preference.",
+  "reviewSummary": "The endorsement and paraphrased claim are reported. The SEDC's legal status, funding and delivered projects must be separated before assessing the performance assertion.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Opposition parties no longer exist – Tinubu",
+      "publisher": "PUNCH, 29 Nov 2026",
+      "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+      "sourceType": "reported-rally-paraphrase"
+    }
+  ],
+  "state": "South-East",
+  "contact": "",
+  "isTimeSensitive": false,
+  "createdAt": "2026-11-29T18:15:00.000Z",
+  "submittedAt": "2026-11-29T18:15:00.000Z",
+  "updatedAt": "2026-11-29T18:15:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-tinubu-all-southeast-heavyweights-claim-2026-11-28",
+  "claim": "President Tinubu said all the political heavyweights in the South-East were on his side and supporting the APC.",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "standard",
+  "claimSource": "President Bola Tinubu at the APC presidential campaign rally in Enugu, 28 November 2026, as reported by PUNCH.",
+  "context": "Tinubu named Orji Kalu, businessman Arthur Eze, former Senate President Anyim Pius Anyim and the Deputy Speaker among those present. The same report says all five South-East governors received him at the airport; Abia Governor Alex Otti left before the rally while Anambra Governor Chukwuma Soludo stayed.",
+  "sourceUrl": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+  "supportingUrls": [
+    "https://www.thecable.ng/all-five-south-east-governors-welcome-tinubu-to-enugu-for-apc-campaign-rally/",
+    "https://abiaradiostations.com.ng/news/governor-alex-c-otti-wife-join-south-east-governors-to-receive-president-tinubu-in-enugu/"
+  ],
+  "researchNotes": "The phrase 'all political heavyweights' is undefined and not supported by an exhaustive list. Presence at an airport reception or rally does not itself establish endorsement or party support. Otti's prior statement that Uzodimma could not speak for all governors, his return to Abia after the airport engagement, and Soludo's APGA affiliation are relevant context but do not prove either governor's voting preference. Request individual statements and a defined list of political leaders before treating the claim as a factual count.",
+  "reviewSummary": "The quotation is attributed, but 'all political heavyweights' is undefined and not independently testable without a defined list. Attendance is not proof of endorsement.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Opposition parties no longer exist – Tinubu",
+      "publisher": "PUNCH, 29 Nov 2026",
+      "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+      "sourceType": "reported-rally-statement"
+    }
+  ],
+  "state": "South-East",
+  "contact": "",
+  "isTimeSensitive": false,
+  "createdAt": "2026-11-29T18:15:00.000Z",
+  "submittedAt": "2026-11-29T18:15:00.000Z",
+  "updatedAt": "2026-11-29T18:15:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+}
 ];
