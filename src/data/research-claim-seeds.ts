@@ -1023,7 +1023,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "subject": "INEC",
   "subjectKey": "inec",
   "subjectType": "public-agency",
-  "impact": "negative",
+  "impact": "positive",
   "status": "researching",
   "reviewStatus": "researching",
   "reviewPriority": "high",
