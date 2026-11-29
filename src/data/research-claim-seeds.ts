@@ -1017,7 +1017,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
 },
 {
   "id": "sabi-research-inec-mock-selected-pu-count-2026-11-28",
-  "claim": "INEC said the mock would cover two polling units in each of 8,838 Registration Areas, implying 17,676 units; the updated official selected-unit PDF ends at serial number 17,656.",
+  "claim": "INEC’s official account stated on 23 November 2026: “It will take place in two Polling Units in each of the 8,838 Registration Areas nationwide.”",
   "claimType": "statistics",
   "assessmentType": "Official mock-exercise denominator / polling-unit list reconciliation",
   "subject": "INEC",
@@ -1027,8 +1027,8 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "status": "researching",
   "reviewStatus": "researching",
   "reviewPriority": "high",
-  "claimSource": "Sabi newsroom comparison of INEC’s official X post dated 23 November 2026 (reproduced by Teapawt) and the Commission’s updated 803-page polling-unit PDF, accessed 29 November 2026. This is a comparison of two primary records, not a verbatim statement by one speaker.",
-  "context": "INEC’s stated design of two selected units in each of 8,838 Registration Areas implies 17,676. The final serial number in the updated official PDF is 17,656. The cause of the 20-unit difference has not been explained.",
+  "claimSource": "INEC official account on X, 23 November 2026; reproduced by Teapawt. Sabi compares the exact statement with the Commission’s updated selected-polling-unit PDF, accessed 29 November 2026.",
+  "context": "The official statement implies 17,676 selected units (2 × 8,838). The updated official 803-page PDF ends at serial number 17,656. The 20-unit difference is established between the two records, but its cause has not been explained.",
   "sourceUrl": "https://x.com/inecnigeria/status/2124790206897193069",
   "supportingUrls": [
     "https://www.teapawt.org/inecnigeria/status/2124790206897193069",
