@@ -104,3 +104,16 @@ Sources checked 29 November 2026:
 - NOIPolls, “Governance approval rating plateaus at 41% for 2nd straight month,” published 13 November 2026: https://www.noi-polls.com/post/governance-approval-rating-plateaus-at-41-for-2nd-straight-month
 - Yiaga Africa, NVIS 3.0 report page, published 7 October 2026: https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions
 - OpenPolls Africa, Nigeria 2027 opinion-poll catalogue, last updated 15 November 2026: https://openpolls.africa/polls
+
+
+### Excluded: NEIS 28 November 2026 technology simulation
+
+Do not include the Nigeria Election Intelligence System (NEIS) “2027 Public Mock Election Night Simulation” in the poll catalogue, candidate-support average, party-preference tracker or favourability tracker. NEIS said the exercise was a dynamically changing stress test of its own infrastructure and was not an endorsement of any candidate or party. Its website states that NEIS is independent of INEC and that INEC declares official results. INEC's spokesperson, as quoted by PUNCH on 29 November, said neis.ng was not affiliated with or authorised by INEC, that the official mock did not feature real parties or candidates, and that candidate-linked figures attributed to INEC were false and misleading. INEC's official 17 November release describes its 28 November exercise as a mock accreditation and electronic-result-transmission test.
+
+The NEIS figures are simulated platform outputs, not votes cast, a probability sample, a representative opinion poll, candidate vote intention, an official result or a basis for candidate rankings or win probabilities. Do not copy the simulation's candidate leaderboard into Sabi's polling data. The original INEC Sunday statement was not located directly in the Commission's press-release archive in this run; preserve the attribution to INEC spokesperson Adedayo Oketola as reported by PUNCH and retrieve the original statement before publishing a fact-check.
+
+Sources:
+- INEC, 28 November mock accreditation announcement: https://inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise
+- PUNCH, INEC disowns neis.ng, 29 November: https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/
+- NEIS official website and independence disclaimer: https://neis.ng/
+- Pen Agency News, NEIS simulation and its stated purpose: https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/
