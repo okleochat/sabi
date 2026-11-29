@@ -112,9 +112,9 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
         "date": "2026-11-26",
         "speaker": "Nyesom Wike, FCT Minister",
         "wording": "Atiku is 80 years old today. Atiku started running for president at the age of 47. Thirty-three years ago, he started running for president. From the age of 47 to 80 years, one man has been running for president every four years.",
-        "context": "Wike made the remarks at a Rainbow Coalition town hall in Okrika, Rivers State. He listed Atiku's presidential bids/primary attempts from 1993 through 2027. The 1993 episode was an SDP primary, not a general-election candidacy; the 'every four years' phrasing omits the 1993–2003 gap. This is a verified political criticism, not a Sabi verdict.",
+        "context": "Wike made the remarks at a Rainbow Coalition town hall in Okrika, Rivers State. He listed Atiku's presidential bids/attempts from 1993 through 2027. The 1993 episode was an SDP primary, not a general-election candidacy. The 2003 episode was a disputed ambition to succeed Obasanjo: contemporaneous reporting shows Obasanjo won the PDP nomination and presented Atiku as running mate; Atiku said he resisted pressure to contest, while Tony Anenih later said he blocked Atiku's bid. The 'every four years' phrasing is therefore misleading across the full 33 years. This is a verified political criticism, not a Sabi verdict.",
         "impact": "negative",
-        "status": "Attributed political criticism verified; chronology wording under research; no truth verdict",
+        "status": "Attributed political criticism verified; age 80 and 1993 primary supported; 2003 episode disputed and not a completed candidacy; no truth verdict",
         "publisher": "Voice of Nigeria",
         "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
         "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
@@ -124,6 +124,32 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
             "title": "REWIND: In 1993, Atiku supported Muslim-Muslim ticket when he wanted to be Abiola’s running mate",
             "url": "https://www.thecable.ng/rewind-in-1993-atiku-supported-muslim-muslim-ticket-when-he-wanted-to-be-abiolas-running-mate/"
           }
+,
+          {
+            "publisher": "State House",
+            "title": "President Tinubu Felicitates ADC Presidential Candidate Atiku Abubakar at 80",
+            "url": "https://statehouse.gov.ng/president-tinubu-felicitates-adc-presidential-candidate-atiku-abubakar-at-80/"
+          },
+          {
+            "publisher": "The New Humanitarian",
+            "title": "Obasanjo wins party nomination for second term",
+            "url": "https://www.thenewhumanitarian.org/news/2003/01/06/obasanjo-wins-party-nomination-second-term"
+          },
+          {
+            "publisher": "Arise News",
+            "title": "Former VP Atiku Says He Didn’t Run Against His Principal Obasanjo in 2003 ‘to Sustain Zoning Policy’",
+            "url": "https://www.arise.tv/former-vp-atiku-says-he-didnt-run-against-his-principal-obasanjo-in-2003-to-sustain-zoning-policy/"
+          },
+          {
+            "publisher": "PUNCH",
+            "title": "I shunned governors’ request to stop OBJ’s second term bid — Atiku",
+            "url": "https://punchng.com/i-shunned-governors-request-to-stop-objs-second-term-bid-atiku/"
+          },
+          {
+            "publisher": "TheCable",
+            "title": "Anenih: In 2003, Atiku thought he alone was qualified to be president",
+            "url": "https://www.thecable.ng/anenih-in-2003-atiku-thought-he-alone-was-qualified-to-be-president/"
+          }
         ]
       },
       {
@@ -131,9 +157,9 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
         "date": "2026-11-26",
         "speaker": "Nyesom Wike, FCT Minister",
         "wording": "He was vice-president under Obasanjo. He was in charge of every company under privatisation. Ask me about Ajaokuta and the others; which one today can you say is standing? He sold all the companies, 101 companies.",
-        "context": "Okrika Rainbow Coalition town hall. Wike criticised Atiku's role in the National Council on Privatisation. The claim about 101 companies and the division of responsibility between NCP and BPE is under review; it is not an established finding.",
+        "context": "Okrika Rainbow Coalition town hall. Wike criticised Atiku's role in the National Council on Privatisation. Oxford Analytica's 2002 EC/DFID study documents Atiku as NCP chair but describes BPE as the operational agency and says the BPE Director-General and colleagues performed most active work. The 101-company count and division of responsibility remain under review; this is not an established finding.",
         "impact": "negative",
-        "status": "Attributed allegation verified; transaction count and role allocation unresolved",
+        "status": "Attributed allegation verified; Atiku's NCP chairmanship documented, BPE's operational role distinguished; transaction count unresolved",
         "publisher": "Voice of Nigeria",
         "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
         "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
@@ -147,6 +173,12 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
             "publisher": "Vanguard",
             "title": "BPE privatises 149 firms",
             "url": "https://www.vanguardngr.com/2010/05/bpe-privatises-149-firms/"
+          }
+,
+          {
+            "publisher": "Oxford Analytica for EC/DFID",
+            "title": "Exploration of the Impact of Privatisation: Overview and Case Studies",
+            "url": "https://assets.publishing.service.gov.uk/media/57a08d2240f0b64974001686/PrivatisationImpactFinalReport.pdf"
           }
         ]
       },
