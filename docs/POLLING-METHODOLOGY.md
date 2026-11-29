@@ -117,3 +117,18 @@ Sources:
 - PUNCH, INEC disowns neis.ng, 29 November: https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/
 - NEIS official website and independence disclaimer: https://neis.ng/
 - Pen Agency News, NEIS simulation and its stated purpose: https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/
+
+
+### 29 November 2026 — post-run source check
+
+No additional nationally representative candidate vote-intention survey was identified in this scan. The OpenPolls Nigeria 2027 catalogue still showed 15 November 2026 as its last update. The latest NOIPolls item located (13 November) is a governance-approval measure, not candidate vote intention; Yiaga's NVIS 3.0 report (7 October) is a separate national voting-intention/turnout study and must retain its own question wording, population and fieldwork dates. Do not combine party preference, candidate vote intention, presidential approval/favourability or turnout intention into one series.
+
+The 28 November NEIS technology simulation remains excluded. PUNCH and Tribune reported on 29 November that INEC spokesperson Adedayo Oketola disowned neis.ng and said INEC's official mock used pseudonyms rather than real candidates or parties. The original Sunday INEC statement was not retrieved directly from an official INEC channel; retain the media attribution and do not upgrade it to a directly verified primary statement until the original is obtained. NEIS's own website states that it is independent of INEC. Its changing leaderboard is not a poll, vote count, official result, candidate preference measure or basis for rankings or win probabilities.
+
+Sources:
+- OpenPolls Africa, Nigeria 2027 opinion-poll catalogue (last updated 15 November 2026): https://openpolls.africa/polls
+- NOIPolls, governance approval rating, 13 November 2026: https://www.noi-polls.com/post/governance-approval-rating-plateaus-at-41-for-2nd-straight-month
+- Yiaga Africa, NVIS 3.0 report, 7 October 2026: https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions
+- PUNCH, INEC disowns neis.ng, 29 November 2026: https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/
+- Tribune Online, INEC disowns neis.ng, 29 November 2026: https://tribuneonlineng.com/inec-disowns-neis-ng-warns-against-fake-mock-election-results/amp/
+- NEIS official website and independence disclaimer: https://neis.ng/
