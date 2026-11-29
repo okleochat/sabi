@@ -161,7 +161,7 @@ export const currentAffairsArticles:StarterArticle[]=[
   "id": "inec-nationwide-mock-accreditation-2026-11-28",
   "slug": "inec-nationwide-mock-accreditation-2026-11-28",
   "title": "INEC's nationwide mock: what the BVAS test can—and cannot—prove",
-  "summary": "The official selected-unit PDF's final serial is 20 below INEC’s stated design arithmetic. Yiaga reported separate 47-Registration-Area and 453-polling-unit discrepancies; ADC has demanded a 14-day reconciliation. NEIS's separate candidate leaderboard was not an INEC result.",
+  "summary": "The official selected-unit PDF's final serial is 20 below INEC’s stated design arithmetic. Yiaga reported separate 47-Registration-Area and 453-polling-unit discrepancies; INEC had earlier attributed polling-unit changes to court-ordered constituency restoration, while a third-party portal audit found 453 newly present Delta listings. ADC has demanded a 14-day reconciliation. NEIS's separate candidate leaderboard was not an INEC result.",
   "category": "Election administration",
   "label": "ELECTION READINESS / 29 NOV 2026",
   "author": "The Sabi Desk",
@@ -243,7 +243,11 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "On 29 November, ADC National Publicity Secretary Bolaji Abdullahi cited the reported 453-polling-unit difference and 47-Registration-Area shortfall, gave INEC 14 days to reconcile and publish the records, and said the findings supported ADC's earlier allegation that INEC secretly created new polling units without informing political parties. The numerical discrepancy does not establish that allegation of deliberate creation or concealment. The underlying INEC master lists, timestamped IReV export and original ADC statement have not been independently reviewed, and no written INEC response to the 14-day demand was located. The party's allegation is therefore recorded separately from Yiaga's preliminary numerical observation."
+      "text": "On 29 November, ADC National Publicity Secretary Bolaji Abdullahi cited the reported 453-polling-unit difference and 47-Registration-Area shortfall, gave INEC 14 days to reconcile and publish the records, and said the findings supported ADC's earlier allegation that INEC secretly created new polling units without informing political parties. The numerical discrepancy does not establish that allegation of deliberate creation or concealment. The party's allegation is recorded separately from Yiaga's preliminary numerical observation."
+    },
+    {
+      "type": "paragraph",
+      "text": "The claim that INEC had never responded to the earlier allegation needs qualification. On 5 November, INEC Deputy Director of Information and Publicity Wilfred Osilama Ifogah told Trust TV that changes in affected electoral areas were linked to court judgments restoring constituencies in Kogi, Benue and Delta, requiring corresponding adjustments to wards and polling units. He denied that the exercise was secret and said details would follow internal processes. TheStar reported that he did not confirm the 453 figure or identify the affected units. INEC's public notices reported 22 restored State constituencies in June and four more in August, but no official polling-unit/Registration-Area crosswalk ties those orders to all 453 records. A 9 November Mundx Analytics comparison of INEC's public CVR portal with an August 10 baseline counted 177,299 unique polling-unit records, including 453 newly present portal IDs, all in Delta: Warri North 175, Warri South 97 and Warri South-West 181. It found 29 additional Registration-Area codes (8,838 versus 8,809) and no missing baseline polling-unit IDs. Mundx says 'added' describes a snapshot difference, not a confirmed creation date; its baseline is a community-maintained snapshot, not an INEC-issued bulk release. INEC's current overview page still displays 176,846 polling units and 8,809 Registration Areas. The comparison corroborates a portal-data difference but does not establish when or why the records were added or prove secret creation. No written INEC reconciliation of the 28 November mock findings or response to ADC's 29 November 14-day demand was located."
     },
     {
       "type": "paragraph",
@@ -264,7 +268,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     {
       "type": "list",
       "items": [
-        "INEC's full national technical audit and written response to Yiaga's 453-polling-unit and 47-Registration-Area discrepancies, including its response to ADC's 14-day reconciliation demand and separate allegation of secret creation",
+        "INEC's full national technical audit and unit-level reconciliation of Yiaga's 453-polling-unit and 47-Registration-Area discrepancies; the 5 November explanation attributed to Ifogah; and any written response to ADC's 29 November 14-day demand",
         "Dated official polling-unit and Registration-Area master lists, IReV backend exports, code tables and a documented reconciliation",
         "A complete results-upload log for the presidential, senatorial and House mock exercises, including denominators, failures, retries and timestamps",
         "BVAS inventory, device-level fault logs, network records, technical support response times and corrective actions",
@@ -278,7 +282,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "As at the 29 November 2026 research cut-off, preliminary independent-observer findings are public, but no consolidated INEC national technical report or reconciliation of the geographic-data discrepancies was located. The Chairman's positive assessment at a visited site is not a substitute for that report. Sabi therefore records the exercise as completed with preliminary issues identified, not as a pass/fail verdict on the 2027 election system."
+      "text": "As at the 29 November 2026 research cut-off, preliminary independent-observer findings are public. INEC had previously offered a general explanation for polling-unit changes on 5 November, attributing them to court-ordered constituency restoration, but that response did not confirm the 453 figure or provide a unit-level crosswalk. No consolidated technical report, reconciliation of the 47-Registration-Area and 453-polling-unit discrepancies, or response to ADC's 29 November demand was located. The Chairman's positive assessment at a visited site is not a substitute for those records. Sabi therefore records the exercise as completed with preliminary issues identified, not as a pass/fail verdict on the 2027 election system."
     }
   ],
   "sources": [
@@ -411,6 +415,41 @@ export const currentAffairsArticles:StarterArticle[]=[
       "publisher": "Vanguard, 29 November 2026",
       "publishedAt": "2026-11-29",
       "url": "https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/"
+    },
+    {
+      "title": "2027: INEC explains reported addition of 453 polling units",
+      "publisher": "TheStar, 5 November 2026; report of Trust TV interview with INEC Deputy Director Wilfred Osilama Ifogah",
+      "publishedAt": "2026-11-05",
+      "url": "https://www.thestar.ng/2027-inec-explains-reported-addition-of-453-polling-units/"
+    },
+    {
+      "title": "Nigeria’s polling-unit list: what changed",
+      "publisher": "Mundx Analytics",
+      "publishedAt": "2026-11-09",
+      "url": "https://mundx.com/insights/nigeria-polling-unit-changes-2026"
+    },
+    {
+      "title": "INEC Announces Restoration of Suppressed Constituencies in Benue, Delta, Jigawa, Kogi",
+      "publisher": "INEC statement reported by THISDAY",
+      "publishedAt": "2026-06-11",
+      "url": "https://www.thisdaylive.com/2026/06/11/inec-announces-restoration-of-suppressed-constituencies-in-benue-delta-jigawa-kogi/"
+    },
+    {
+      "title": "INEC Announces Restoration of Constituencies in Delta, Kogi",
+      "publisher": "INEC statement reported by THISDAY",
+      "publishedAt": "2026-08-15",
+      "url": "https://www.thisdaylive.com/2026/08/15/inec-announces-restoration-of-constituencies-in-delta-kogi/"
+    },
+    {
+      "title": "Polling Units Directory",
+      "publisher": "INEC official overview page",
+      "url": "https://www.inecnigeria.org/polling-units"
+    },
+    {
+      "title": "2027: ADC gives INEC 14 days to address 453 polling units discrepancies",
+      "publisher": "Premium Times, 29 November 2026",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.premiumtimesng.com/news/top-news/928864-2027-adc-gives-inec-14-days-to-address-453-polling-units-discrepancies.html"
     },
     {
       "title": "INEC disowns neis.ng, warns against fake mock election results",
