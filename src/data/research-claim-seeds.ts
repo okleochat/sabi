@@ -965,7 +965,9 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "supportingUrls": [
     "https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/",
     "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation",
-    "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise"
+    "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+    "https://x.com/inecnigeria/status/2124790206897193069",
+    "https://www.teapawt.org/inecnigeria/status/2124790206897193069"
   ],
   "researchNotes": "Sabi newsroom research lead, accessed 29 November 2026. This is an attributed preliminary finding by Yiaga Africa, not an independently verified conclusion about INEC’s database. The arithmetic is internally consistent: 8,838 - 8,791 = 47; 177,299 - 176,846 = 453. Do not assume the 47-Registration-Area shortfall explains the 453-polling-unit difference: the counts have different units and do not reconcile by simply multiplying 47 by two. Obtain the full signed Yiaga statement and final observer report; the dated INEC polling-unit and Registration-Area master lists; a timestamped IReV export and backend configuration log; the RA and PU code tables; any changes to boundaries or registration-area definitions; and INEC’s written response. Confirm whether 8,838 is the authoritative national RA count or the exercise design count, and whether 8,791 reflects the full IReV backend or a particular view/configuration. The reports also mention a Benue Oju/Ohimini code interchange and 18 existing RAs across 11 states plus 29 in Delta not reflected; those details require the underlying records. Do not describe the discrepancies as deliberate exclusion, missing voters or manipulation without evidence. No verdict is assigned.",
   "reviewSummary": "Yiaga Africa’s preliminary observation reports a 47-Registration-Area configuration gap and a separate 453-polling-unit difference between IReV and INEC’s stated total. The reports establish what the observer group said; the raw platform export, official master lists and INEC reconciliation have not been reviewed. No verdict is assigned.",
@@ -995,6 +997,12 @@ export const starterResearchClaims: Array<Record<string, any>> = [
       "publisher": "INEC, 17 November 2026",
       "url": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
       "sourceType": "official-exercise-announcement"
+    },
+    {
+      "title": "INEC official X post: two polling units in each of 8,838 Registration Areas",
+      "publisher": "INEC official account, 23 November 2026 (reproduced by Teapawt)",
+      "url": "https://x.com/inecnigeria/status/2124790206897193069",
+      "sourceType": "official-social-post"
     }
   ],
   "state": "National",
