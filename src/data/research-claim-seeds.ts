@@ -1398,7 +1398,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
       "https://www.thisdaylive.com/2026/11/04/atiku-arrives-sokoto-for-adc-presidential-campaign-flag-off-2/",
       "https://www.channelstv.com/2026/11/05/atiku-takes-presidential-campaign-to-kebbi-pledges-to-restore-fuel-subsidy/",
       "https://www.thisdaylive.com/2026/11/16/massive-crowd-as-atiku-takes-campaign-to-bauchi-yobe/",
-      "https://www.thisdaylive.com/2026/11/25/atiku-to-kogi-you-will-be-seen-and-heard-under-my-administration-if-you-elect-me/",
+      "https://www.thisdaylive.com/2026/11/24/atiku-pledges-to-revive-ajaokuta-steel-mill-develop-idah-river-port/",
       "https://www.thisdaylive.com/2026/11/24/atiku-heads-to-jigawa-friday-as-adc-moves-to-launch-presidential-campaign/",
       "https://theaxiomdaily.com/2026/11/22/atikus-kaduna-campaign-rally-suffers-fresh-setback-as-adc-announces-postponement/",
       "https://punchng.com/atiku-to-campaign-in-all-states-adc-campaign-council/"
@@ -1678,7 +1678,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "reviewPriority": "standard",
     "claimSource": "Atiku Abubakar at the ADC campaign rally in Lokoja, Kogi State, 24 November 2026, as quoted by THISDAY.",
     "context": "The statement was a campaign commitment directed to Kogi West, not a statement that the road has been completed.",
-    "sourceUrl": "https://www.thisdaylive.com/2026/11/25/atiku-to-kogi-you-will-be-seen-and-heard-under-my-administration-if-you-elect-me/",
+    "sourceUrl": "https://www.thisdaylive.com/2026/11/24/atiku-pledges-to-revive-ajaokuta-steel-mill-develop-idah-river-port/",
     "supportingUrls": [
       "https://thereflection.com.ng/2026/11/atiku-thanks-governor-ododo-and-the-people-of-kogi-for-a-peaceful-warm-welcome/"
     ],
@@ -1688,9 +1688,9 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "verdict": "",
     "evidence": [
       {
-        "title": "Atiku to Kogi: You Will Be Seen and Heard Under My Administration",
+        "title": "Atiku Pledges to Revive Ajaokuta Steel Mill, Develop Idah River Port",
         "publisher": "THISDAY, 25 Nov 2026",
-        "url": "https://www.thisdaylive.com/2026/11/25/atiku-to-kogi-you-will-be-seen-and-heard-under-my-administration-if-you-elect-me/",
+        "url": "https://www.thisdaylive.com/2026/11/24/atiku-pledges-to-revive-ajaokuta-steel-mill-develop-idah-river-port/",
         "sourceType": "reported-campaign-speech"
       }
     ],
