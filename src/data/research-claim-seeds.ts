@@ -946,5 +946,65 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "originLabel": "Sabi newsroom research",
   "alertStatus": "not_applicable",
   "seedVersion": 1
+},
+{
+  "id": "sabi-research-yiaga-irev-47-ra-gap-2026-11-28",
+  "claim": "Yiaga Africa reported that INEC’s IReV backend was configured with 8,791 Registration Areas for the 28 November mock exercise, 47 fewer than the 8,838 areas the exercise was designed to cover.",
+  "claimType": "election-information",
+  "assessmentType": "IReV geographic data configuration / election technology",
+  "subject": "INEC",
+  "subjectKey": "inec",
+  "subjectType": "public-agency",
+  "impact": "negative",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "Yiaga Africa’s preliminary post-exercise statement delivered in Abuja on 28 November 2026 and reported as signed by Board Chairman Dr Hussaini Abdu and Executive Director Samson Itodo; reported by Channels Television on 28 November and TheCable on 29 November. The claim wording below is a paraphrase, not a verbatim quotation; the signed post-exercise statement itself was not located in Yiaga’s public press archive at the 29 November cut-off.",
+  "context": "Yiaga said its observers found 8,791 Registration Areas configured in IReV against the 8,838 Registration Areas designated for the mock exercise. It separately reported that IReV listed 176,846 polling units while INEC’s official figure was 177,299, a difference of 453. The 47-RA and 453-polling-unit discrepancies are distinct and have not been reconciled.",
+  "sourceUrl": "https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/",
+  "supportingUrls": [
+    "https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/",
+    "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation",
+    "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise"
+  ],
+  "researchNotes": "Sabi newsroom research lead, accessed 29 November 2026. This is an attributed preliminary finding by Yiaga Africa, not an independently verified conclusion about INEC’s database. The arithmetic is internally consistent: 8,838 - 8,791 = 47; 177,299 - 176,846 = 453. Do not assume the 47-Registration-Area shortfall explains the 453-polling-unit difference: the counts have different units and do not reconcile by simply multiplying 47 by two. Obtain the full signed Yiaga statement and final observer report; the dated INEC polling-unit and Registration-Area master lists; a timestamped IReV export and backend configuration log; the RA and PU code tables; any changes to boundaries or registration-area definitions; and INEC’s written response. Confirm whether 8,838 is the authoritative national RA count or the exercise design count, and whether 8,791 reflects the full IReV backend or a particular view/configuration. The reports also mention a Benue Oju/Ohimini code interchange and 18 existing RAs across 11 states plus 29 in Delta not reflected; those details require the underlying records. Do not describe the discrepancies as deliberate exclusion, missing voters or manipulation without evidence. No verdict is assigned.",
+  "reviewSummary": "Yiaga Africa’s preliminary observation reports a 47-Registration-Area configuration gap and a separate 453-polling-unit difference between IReV and INEC’s stated total. The reports establish what the observer group said; the raw platform export, official master lists and INEC reconciliation have not been reviewed. No verdict is assigned.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Yiaga Africa flags BVAS glitches, delays, vote-buying in INEC mock election",
+      "publisher": "TheCable, 29 November 2026",
+      "url": "https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/",
+      "sourceType": "independent-reporting-of-observer-statement"
+    },
+    {
+      "title": "Mock Accreditation: Yiaga Africa Questions INEC’s Preparedness As BVAS Glitches, Data Discrepancies Emerge",
+      "publisher": "Channels Television, 28 November 2026",
+      "url": "https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/",
+      "sourceType": "independent-reporting-of-observer-statement"
+    },
+    {
+      "title": "Press Statement: Nationwide Mock Accreditation Activation",
+      "publisher": "Yiaga Africa, 27 November 2026",
+      "url": "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation",
+      "sourceType": "primary-pre-exercise-methodology"
+    },
+    {
+      "title": "INEC sets 28th November, 2026 for nationwide mock accreditation exercise",
+      "publisher": "INEC, 17 November 2026",
+      "url": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+      "sourceType": "official-exercise-announcement"
+    }
+  ],
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:15:00.000Z",
+  "updatedAt": "2026-11-29T08:15:00.000Z",
+  "submittedAt": "2026-11-29T08:15:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
 }
 ];
