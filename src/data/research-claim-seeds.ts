@@ -1889,7 +1889,6 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "seedVersion": 1
 },
 
-,
   {
     "claimType": "election-information",
     "status": "researching",
