@@ -207,7 +207,7 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
         ]
       }
     ],
-    checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:manifestos,
+    checkedAt: "2026-11-29",sourceUrl:tracker,manifestoSourceUrl:manifestos,
   },
   sdp:{
     reviewedRecords:12,documentedCampaignEvents:6,financeRecords:0,activityStatus:"records-listed",
@@ -457,7 +457,7 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
         ]
       }
     ],
-    checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
+    checkedAt: "2026-11-29",sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
   },
   app:{
     reviewedRecords:2,documentedCampaignEvents:0,financeRecords:0,activityStatus:"records-listed",
