@@ -173,7 +173,7 @@ export const currentAffairsArticles:StarterArticle[]=[
   "body": [
     {
       "type": "paragraph",
-      "text": "The Independent National Electoral Commission (INEC) scheduled a nationwide Mock Accreditation and Result Upload Exercise for Saturday, 28 November 2026, from 8:30 a.m. to 2:30 p.m. The Commission said two polling units in each of Nigeria's 8,838 Registration Areas would take part, which implies 17,676 selected units. However, the updated 803-page official polling-unit PDF ends at serial number 17,656. The published list therefore contains 20 fewer numbered entries than the Commission's stated design arithmetic; the reason has not been explained. INEC's official calendar separately lists the Presidential and National Assembly elections for 16 January 2027 and the Governorship and State House of Assembly elections for 6 February 2027."
+      "text": "The Independent National Electoral Commission (INEC) scheduled a nationwide Mock Accreditation and Result Upload Exercise for Saturday, 28 November 2026, from 8:30 a.m. to 2:30 p.m. In an official X post on 23 November, the Commission said two polling units in each of Nigeria's 8,838 Registration Areas would take part, implying 17,676 selected units. However, the updated 803-page official polling-unit PDF ends at serial number 17,656. The published list therefore contains 20 fewer numbered entries than the stated design arithmetic; the reason has not been explained. INEC's official calendar separately lists the Presidential and National Assembly elections for 16 January 2027 and the Governorship and State House of Assembly elections for 6 February 2027."
     },
     {
       "type": "paragraph",
@@ -379,6 +379,18 @@ export const currentAffairsArticles:StarterArticle[]=[
       "publisher": "INEC",
       "publishedAt": "Accessed 2026-11-29; indexed snapshot",
       "url": "https://cvr.inecnigeria.org/the_election_results/viewElection/3018"
+    },
+    {
+      "title": "INEC official X post: two polling units in each of 8,838 Registration Areas",
+      "publisher": "INEC official account, 23 November 2026 (direct post inaccessible; mirrored copy)",
+      "publishedAt": "2026-11-23",
+      "url": "https://x.com/inecnigeria/status/2124790206897193069"
+    },
+    {
+      "title": "INEC official post reproduced: mock accreditation in two units per 8,838 Registration Areas",
+      "publisher": "Teapawt mirror of INEC official account, 23 November 2026",
+      "publishedAt": "2026-11-23",
+      "url": "https://www.teapawt.org/inecnigeria/status/2124790206897193069"
     }
   ]
 },
