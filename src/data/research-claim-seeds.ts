@@ -1337,7 +1337,6 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "alertStatus": "not_applicable",
   "seedVersion": 1
 },
-[
   {
     "id": "sabi-research-shettima-obi-17-state-visits-2026-11-28",
     "claim": "Vice-President Kashim Shettima said: “My friend, Peter Gregory Obi, he has visited 17 states of the federation so far.” He said the visits covered all five South-East states, all South-South states except Rivers, Kaduna in the North and Lagos in the South-West.",
@@ -1706,5 +1705,4 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "alertStatus": "not_applicable",
     "seedVersion": 1
   }
-]
 ];
