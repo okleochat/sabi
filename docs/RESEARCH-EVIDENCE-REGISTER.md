@@ -584,7 +584,7 @@ Yiaga Africa said before the exercise that it would deploy 347 trained citizen o
 
 ### Selected polling-unit list: 20-unit difference established
 
-INEC's 17 November exercise announcement says the test would cover two polling units in each of 8,838 Registration Areas. The arithmetic is 2 × 8,838 = 17,676.
+INEC's official X post dated 23 November 2026 (reproduced by Teapawt) says the test would cover two polling units in each of 8,838 Registration Areas. The arithmetic is 2 × 8,838 = 17,676. INEC's 17 November press release scheduled the exercise but did not itself state the 8,838 denominator.
 
 The updated official 803-page polling-unit PDF ends at serial number 17,656 on its final page. This confirms a 20-unit difference between the announced design arithmetic and the final serial number in the published list. It matches Vanguard's 23 November report of 17,656, while Punch and Channels reported 17,676 based on the announced design. The reason for the 20-unit difference is not established. Possible explanations must not be guessed: obtain INEC's reconciled final list, any scope change, and a written explanation of whether every Registration Area was meant to contribute exactly two selected units. This is a discrepancy in the selected test list, not proof that 20 units are missing from the national polling-unit register or that any area was deliberately excluded.
 
@@ -640,7 +640,10 @@ The code-based research seed catalogue adds three Sabi-origin research leads:
 The public fact-check archive and code-based queue payloads were searched for exact and related duplicates. One related pre-existing INEC validation-assurance lead was found; the new entries cover distinct post-exercise data. Private Firestore claims were not read or modified, so insertion into the live private queue is not confirmed.
 
 Sources accessed 29 November 2026:
+- INEC official X post on 8,838 Registration Areas, 23 November 2026 (direct X fetch blocked): https://x.com/inecnigeria/status/2124790206897193069
+- Teapawt reproduction of the INEC official post, 23 November 2026: https://www.teapawt.org/inecnigeria/status/2124790206897193069
 - INEC exercise announcement, published 17 November 2026: https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise
+- INEC official polling-unit list page, accessed 29 November 2026: https://www.inecnigeria.org/press/list-of-polling-units-for-the-nationwide-mock-accreditation-scheduled-to-hold-on
 - INEC updated selected-unit PDF, 803 pages; final serial 17,656: https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf
 - Yiaga Africa pre-exercise observer deployment statement, 27 November 2026: https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation
 - Channels Television, post-exercise Yiaga findings, 28 November 2026: https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/
