@@ -173,11 +173,11 @@ export const currentAffairsArticles:StarterArticle[]=[
   "body": [
     {
       "type": "paragraph",
-      "text": "The Independent National Electoral Commission (INEC) scheduled a nationwide Mock Accreditation and Result Upload Exercise for Saturday, 28 November 2026, from 8:30 a.m. to 2:30 p.m. The Commission says two polling units in each of Nigeria's 8,838 Registration Areas will take part across the 36 states and the Federal Capital Territory. That design implies 17,676 selected polling units. INEC's official election calendar separately lists the Presidential and National Assembly elections for 16 January 2027 and the Governorship and State House of Assembly elections for 6 February 2027; the mock does not replace or change those dates."
+      "text": "The Independent National Electoral Commission (INEC) scheduled a nationwide Mock Accreditation and Result Upload Exercise for Saturday, 28 November 2026, from 8:30 a.m. to 2:30 p.m. The Commission said two polling units in each of Nigeria's 8,838 Registration Areas would take part, which implies 17,676 selected units. However, the updated 803-page official polling-unit PDF ends at serial number 17,656. The published list therefore contains 20 fewer numbered entries than the Commission's stated design arithmetic; the reason has not been explained. INEC's official calendar separately lists the Presidential and National Assembly elections for 16 January 2027 and the Governorship and State House of Assembly elections for 6 February 2027."
     },
     {
       "type": "paragraph",
-      "text": "INEC's website now hosts downloadable state-by-state lists of selected polling units. There is, however, a count discrepancy in published reporting: PUNCH and Channels Television report 17,676, while Vanguard reported 17,656 on 23 November. The Commission's stated design arithmetic is 2 × 8,838 = 17,676, but Sabi has not independently counted every entry in the linked state PDFs. The exact list total remains open pending that reconciliation."
+      "text": "The final serial number in INEC's updated PDF is 17,656, confirming the number of numbered entries in the published list. This matches Vanguard's 23 November report and is 20 below 2 × 8,838 = 17,676. Sabi has not established whether the difference reflects a late change in scope, an omission in the list or an error in the Commission's design statement. INEC should publish a reconciled list and explain the denominator. This is a discrepancy in the selected test list, not evidence that 20 polling units are missing from the national register."
     },
     {
       "type": "heading",
@@ -239,7 +239,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "Vanguard reported that about 1,995 of 17,614 expected results in the presidential mock had been uploaded by 3:09:11 p.m. on 28 November, with the portal displaying 11.33 per cent more than 30 minutes after the scheduled 2:30 p.m. close. This is a time-stamped media snapshot, not a final official audit of all three mock exercises. Sabi has not located a reconciled national upload log with the expected denominator, successful uploads, failed attempts, retries and timestamps."
+      "text": "Vanguard reported that about 1,995 of 17,614 expected results in the presidential mock had been uploaded by 3:09:11 p.m. on 28 November, with the portal displaying 11.33 per cent more than 30 minutes after the scheduled 2:30 p.m. close. A separate search-indexed snapshot of INEC's own results module, accessed on 29 November, lists 17,704 expected results for each of the three mock contests (53,112 in total) and two uploads overall: one presidential, one senatorial and none for the House mock. Direct access to the results module was blocked during this review, and the indexed snapshot exposes no reliable timestamp. The reported 17,614 and indexed 17,704 denominators differ by 90; the upload counts also differ sharply. They may represent different snapshots or definitions, but no public reconciliation was located. Sabi therefore does not publish a final national upload rate."
     },
     {
       "type": "paragraph",
@@ -361,6 +361,24 @@ export const currentAffairsArticles:StarterArticle[]=[
       "publisher": "Okay News",
       "publishedAt": "2026-11-13",
       "url": "https://www.okaynews.com/inec-november-28-2026-mock-vote-explainer/"
+    },
+    {
+      "title": "Updated polling-unit list for the nationwide mock exercise (803-page PDF)",
+      "publisher": "INEC",
+      "publishedAt": "Accessed 2026-11-29",
+      "url": "https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf"
+    },
+    {
+      "title": "Election Results Sheet Viewing Module",
+      "publisher": "INEC",
+      "publishedAt": "Accessed 2026-11-29; indexed snapshot",
+      "url": "https://cvr.inecnigeria.org/the_election_results/"
+    },
+    {
+      "title": "2026 Nationwide Presidential Mock Exercise — result sheets",
+      "publisher": "INEC",
+      "publishedAt": "Accessed 2026-11-29; indexed snapshot",
+      "url": "https://cvr.inecnigeria.org/the_election_results/viewElection/3018"
     }
   ]
 },
