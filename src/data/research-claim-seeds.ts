@@ -1019,24 +1019,26 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "status": "researching",
   "reviewStatus": "researching",
   "reviewPriority": "high",
-  "claimSource": "Sabi newsroom comparison of INEC’s 17 November 2026 exercise announcement and the Commission’s updated 803-page polling-unit PDF, accessed 29 November 2026. This is a comparison of two primary records, not a verbatim statement by one speaker.",
+  "claimSource": "Sabi newsroom comparison of INEC’s official X post dated 23 November 2026 (reproduced by Teapawt) and the Commission’s updated 803-page polling-unit PDF, accessed 29 November 2026. This is a comparison of two primary records, not a verbatim statement by one speaker.",
   "context": "INEC’s stated design of two selected units in each of 8,838 Registration Areas implies 17,676. The final serial number in the updated official PDF is 17,656. The cause of the 20-unit difference has not been explained.",
-  "sourceUrl": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+  "sourceUrl": "https://x.com/inecnigeria/status/2124790206897193069",
   "supportingUrls": [
+    "https://www.teapawt.org/inecnigeria/status/2124790206897193069",
+    "https://www.inecnigeria.org/press/list-of-polling-units-for-the-nationwide-mock-accreditation-scheduled-to-hold-on",
     "https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf",
     "https://www.vanguardngr.com/2026/11/mock-accreditation-inec-publishes-17656-selected-pus-across-36-states-fct/amp/",
     "https://punchng.com/inec-selects-17676-polling-units-for-mock-bvas-exercise/"
   ],
-  "researchNotes": "Sabi newsroom research update, accessed 29 November 2026. INEC’s exercise announcement says two polling units in each of 8,838 Registration Areas; 2 × 8,838 = 17,676. The updated official 803-page PDF is sequentially numbered and its final listed entry is serial 17,656 (page 803, final page). Vanguard reported 17,656 on 23 November; Punch and Channels reported 17,676 based on the design arithmetic. The primary list's final serial confirms a 20-unit difference from the stated design. A full row-by-row automated audit was not possible in this run, so do not claim the reason or identify specific missing units. Obtain INEC's signed final list count, any revised scope/RA denominator, a list of removed or omitted entries, and an explanation of whether every Registration Area was meant to have exactly two selected units. Do not describe this as missing polling units from the national register or intentional exclusion without evidence.",
-  "reviewSummary": "The 20-unit discrepancy between INEC’s stated design arithmetic (17,676) and the final serial number in its updated selected-unit PDF (17,656) is established by the two official records. The reason is unresolved; no verdict is assigned.",
+  "researchNotes": "Sabi newsroom research update, accessed 29 November 2026. INEC’s official X post dated 23 November, reproduced by Teapawt, says two polling units in each of 8,838 Registration Areas; 2 × 8,838 = 17,676. The updated official 803-page PDF is sequentially numbered and its final listed entry is serial 17,656 (page 803, final page). This confirms a 20-unit difference between the post's design arithmetic and the final serial in the published list. Vanguard reported 17,656 on 23 November; Punch and Channels reported 17,676 based on the design arithmetic. A full row-by-row automated audit was not possible in this run, so do not claim the reason or identify specific missing units. Obtain INEC's reconciled final list, any revised scope/RA denominator, a list of removed or omitted entries, and an explanation of whether every Registration Area was meant to have exactly two selected units. Do not describe this as missing polling units from the national register or intentional exclusion without evidence. The 17 November official press release scheduled the test but did not itself provide the 8,838 denominator; that figure is sourced to the Commission's 23 November official social post.",
+  "reviewSummary": "The 20-unit discrepancy between INEC’s 23 November official social-post design arithmetic (17,676) and the final serial number in its updated selected-unit PDF (17,656) is established by the two primary records. The reason is unresolved; no verdict is assigned.",
   "findings": "",
   "verdict": "",
   "evidence": [
     {
-      "title": "INEC sets 28th November, 2026 for nationwide mock accreditation exercise",
-      "publisher": "INEC, 17 November 2026",
-      "url": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
-      "sourceType": "official-exercise-announcement"
+      "title": "INEC official X post: two polling units in each of 8,838 Registration Areas",
+      "publisher": "INEC official account, 23 November 2026 (reproduced by Teapawt)",
+      "url": "https://x.com/inecnigeria/status/2124790206897193069",
+      "sourceType": "official-social-post"
     },
     {
       "title": "PUs for Nationwide Mock Exercise (Updated)",
