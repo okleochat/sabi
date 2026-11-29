@@ -435,24 +435,39 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
       {
         "id": "ahoada-monarchs-endorsement-2026-11-29",
         "date": "2026-11-29",
-        "speaker": "King Noble Friday Uwoh, Supreme Monarch of the Ancient Ahoada Kingdom IV",
-        "wording": "On behalf of my kingdom and the Ekpeye people of Ahoada East, we are assuring you that whatever be your wish, we will work with you.",
-        "context": "The monarch pledged support for Tinubu's re-election and Kingsley Chinda's governorship ambition during Wike's palace visit in Ahoada East. This is an attributed endorsement by one traditional ruler, not a representative poll or evidence of the preference of every resident.",
+        "speaker": "HRM King Eze Oluwarikpo Felix, Eze Upata III, Paramount Ruler of Upata Kingdom",
+        "wording": "We want to make it clear to you today, Your Excellency, that Ahoada East will not play a minority role. We are stating it emphatically clear, given what you have done for our people and what Mr President has done for this great country, we have no option but to support what you have asked us to do.",
+        "context": "The Paramount Ruler of Upata Kingdom pledged support for the political arrangement presented by Wike at the Ahoada East Rainbow Coalition town hall on 29 November. The statement supports Tinubu's re-election and the coalition's proposed political arrangement. It is an endorsement by one traditional ruler, not a representative poll or evidence of the preference of every Ahoada East resident.",
         "impact": "positive",
-        "status": "Public endorsement verified as a statement; not a voter-preference measure",
+        "status": "Public endorsement verified as an attributed statement; not a voter-preference measure",
         "publisher": "Independent",
-        "title": "Ahoada Monarchs Back Tinubu, Chinda for 2027, Pledge Support For Wike",
-        "url": "https://independent.ng/ahoada-monarchs-back-tinubu-chinda-for-2027-pledge-support-for-wike/",
+        "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+        "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
         "supportingSources": [
           {
-            "publisher": "Tribune Online",
-            "title": "2027: Wike visits Ahoada Kingdom, seeks royal blessings for Tinubu, Rainbow Coalition candidates",
-            "url": "https://tribuneonlineng.com/2027-wike-visits-ahoada-kingdom-seeks-royal-blessings-for-tinubu-rainbow-coalition-candidates/"
-          },
+            "publisher": "Independent",
+            "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+            "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/"
+          }
+        ]
+      }
+,
+      {
+        "id": "ahoada-east-chair-endorsement-2026-11-29",
+        "date": "2026-11-29",
+        "speaker": "Solomon Abuba Ochoma, Chairman of Ahoada East Local Government Area",
+        "wording": "He declared the area’s readiness to support Tinubu, Kingsley Chinda, the APC governorship candidate, and other candidates endorsed under the Rainbow Coalition.",
+        "context": "Ochoma made the statement at the Ahoada East town hall after Wike's palace visit. This is a public mobilisation/endorsement statement by the LGA chairman; it is not a representative poll or a measurement of residents' vote intention.",
+        "impact": "positive",
+        "status": "Attributed endorsement statement verified; not a voter-preference measure",
+        "publisher": "Independent",
+        "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+        "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+        "supportingSources": [
           {
-            "publisher": "ThisTimes",
-            "title": "2027: Rivers Traditional Rulers Back Tinubu, Chinda, Assure Wike Of Total Support",
-            "url": "https://www.thistimes.com.ng/2026/11/29/2027-rivers-traditional-rulers-back-tinubu-chinda-assure-wike-of-total-support/"
+            "publisher": "Independent",
+            "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+            "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/"
           }
         ]
       }
