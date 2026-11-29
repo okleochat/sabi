@@ -1346,8 +1346,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "originLabel": "Sabi newsroom research",
   "alertStatus": "not_applicable",
   "seedVersion": 1
-},,
-,
+},
 
   {
     "id": "sabi-research-shettima-obi-17-state-visits-2026-11-28",
