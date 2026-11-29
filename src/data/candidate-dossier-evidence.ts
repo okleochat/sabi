@@ -196,7 +196,86 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
     recentDevelopments:[
       {id:"apc-2027-manifesto-document-located-2026-10",date:"2026-10",speaker:"All Progressives Congress",wording:"From Reforms to Prosperity — Agenda 2027–2031.",context:"The official APC-hosted presidential manifesto PDF is now located. Its targets are campaign commitments and must not be described as completed outcomes.",impact:"positive",status:"Campaign document located; pledges not delivery evidence",publisher:"All Progressives Congress",title:"APC Manifesto 2027 — From Reforms to Prosperity",url:"https://www.apc.com.ng/apc-2027-manifesto.pdf"},
       {id:"tinubu-northeast-economic-turnaround-2026-11-25",date:"2026-11-25",speaker:"President Bola Ahmed Tinubu",wording:"The North East has witnessed a turnaround in its economy over the last three years, with growing investments in education, health care, and infrastructure.",context:"Maiduguri address; broad regional performance claim requiring independent economic and service-delivery indicators across the six North-East states.",impact:"positive",status:"Research lead; not independently assessed",publisher:"State House",title:"In Maiduguri, President Tinubu assures citizens of sustained peace and security",url:"https://statehouse.gov.ng/in-maiduguri-president-tinubu-assures-citizens-of-sustained-peace-security-orders-army-to-increase-onslaught-on-fleeing-terrorists/"},
-      {id:"tinubu-askira-uba-rescue-promise-2026-11-25",date:"2026-11-25",speaker:"President Bola Ahmed Tinubu",wording:"We will rescue them, we will rescue them, insha'Allah.",context:"Maiduguri address referring to the schoolchildren abducted in Askira Uba. No official rescue confirmation was located by 28 November 2026; treat this as a live promise, not a completed outcome.",impact:"positive",status:"Time-sensitive promise; outcome unconfirmed at 28 November",publisher:"Federal Ministry of Information",title:"Tinubu receives triumphant welcome in Maiduguri, pledges rescue of abducted pupils and sustained security",url:"https://fmino.gov.ng/tinubu-receives-triumphant-welcome-in-maiduguri-vows-to-rescue-abducted-lassa-mussa-schoolchildren/"}
+      {id:"tinubu-askira-uba-rescue-promise-2026-11-25",date:"2026-11-25",speaker:"President Bola Ahmed Tinubu",wording:"We will rescue them, we will rescue them, insha'Allah.",context:"Maiduguri address referring to the schoolchildren abducted in Askira Uba. No official rescue confirmation was located by 28 November 2026; treat this as a live promise, not a completed outcome.",impact:"positive",status:"Time-sensitive promise; outcome unconfirmed at 28 November",publisher:"Federal Ministry of Information",title:"Tinubu receives triumphant welcome in Maiduguri, pledges rescue of abducted pupils and sustained security",url:"https://fmino.gov.ng/tinubu-receives-triumphant-welcome-in-maiduguri-vows-to-rescue-abducted-lassa-mussa-schoolchildren/"},
+      {
+        "id": "tinubu-eastern-gas-pipeline-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "President Bola Ahmed Tinubu",
+        "wording": "The Eastern gas pipeline will work.",
+        "context": "Enugu APC campaign rally. A 400-kilometre South-East gas distribution network had a separate investment agreement reported in October, but the State House release does not confirm that it is the same project or identify a new approval, financing close or construction start.",
+        "impact": "positive",
+        "status": "Campaign pledge; project identity and delivery status not reconciled",
+        "publisher": "The State House",
+        "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+        "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+        "supportingSources": [
+          {
+            "publisher": "THISDAY",
+            "title": "FG to begin execution of South-East's 400km gas pipeline project",
+            "url": "https://www.thisdaylive.com/2026/10/29/fg-to-begin-execution-of-south-easts-400km-gas-pipeline-project/"
+          },
+          {
+            "publisher": "TheCable",
+            "title": "Tinubu approves Eastern gas pipeline, rail line",
+            "url": "https://www.thecable.ng/tinubu-approves-eastern-gas-pipeline-rail-line/"
+          }
+        ]
+      },
+      {
+        "id": "tinubu-eastern-rail-line-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "President Bola Ahmed Tinubu, as reported by the State House",
+        "wording": "The Eastern Nigerian rail line is also under construction.",
+        "context": "Enugu APC campaign rally. The release does not identify the route segment, contract, contractor, budget or milestone. NRC's public route page confirms the Eastern narrow-gauge network; its last located section-by-section progress reports are from 2025.",
+        "impact": "positive",
+        "status": "Officially attributed status claim; current construction evidence incomplete",
+        "publisher": "The State House",
+        "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+        "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+        "supportingSources": [
+          {
+            "publisher": "Nigerian Railway Corporation",
+            "title": "Eastern District — routes and stations",
+            "url": "https://nrc.gov.ng/eastern-district/"
+          },
+          {
+            "publisher": "BusinessDay",
+            "title": "Eastern rail line may be ready before 2027 — NRC MD",
+            "url": "https://businessday.ng/news/article/eastern-rail-line-may-be-ready-before-2027-nrc-md/"
+          }
+        ]
+      },
+      {
+        "id": "tinubu-farmer-interest-free-loans-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "President Bola Ahmed Tinubu",
+        "wording": "To our farmers, they will receive money; interest-free loans. We will relieve them of the burden of famine.",
+        "context": "Enugu APC campaign rally. The statement did not name a scheme, delivery agency, eligibility rules or funding source.",
+        "impact": "positive",
+        "status": "Campaign promise; programme terms and funding not located",
+        "publisher": "The State House",
+        "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+        "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/"
+      },
+      {
+        "id": "tinubu-bioenergy-investment-expectation-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "President Bola Ahmed Tinubu",
+        "wording": "I expect the Commission to translate Nigeria's membership of the Partnership into investments, new industries and more affordable energy for Nigerians.",
+        "context": "Statement following Nigeria's admission as a Partner Country of the Global Bioenergy Partnership on 5 November 2026. FAO confirms the membership change; the domestic investment and affordability outcomes remain to be demonstrated.",
+        "impact": "positive",
+        "status": "Policy expectation; implementation targets and delivery not yet evidenced",
+        "publisher": "The State House",
+        "title": "President Tinubu welcomes Nigeria's admission into Global Bioenergy Partnership, tasks Energy Commission on local biofuel production",
+        "url": "https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/",
+        "supportingSources": [
+          {
+            "publisher": "FAO",
+            "title": "FAO hosts GBEP members to reflect on past work and plan future projects",
+            "url": "https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en"
+          }
+        ]
+      }
     ],
     checkedAt,sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
   },
