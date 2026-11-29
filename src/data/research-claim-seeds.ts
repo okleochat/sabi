@@ -2211,7 +2211,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     ],
     "state": "Jigawa",
     "isTimeSensitive": true
-  }
+  },
   {
     "id": "sabi-research-inec-453-polling-unit-response-2026-11-05",
     "claim": "INEC Deputy Director of Information and Publicity Wilfred Osilama Ifogah said changes to polling units in affected areas were linked to court judgments restoring constituencies in Kogi, Benue and Delta, which required corresponding adjustments to wards and polling units.",
