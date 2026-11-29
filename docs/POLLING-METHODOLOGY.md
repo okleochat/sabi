@@ -1,7 +1,7 @@
 # Sabi polling desk and estimator methodology
 
 Version: 1.0.0
-Research cut-off: 28 November 2026
+Research cut-off: 29 November 2026
 Election: Nigeria's 2027 presidential election
 
 ## Purpose
@@ -89,3 +89,18 @@ The Sabi Daily Research Desk runs on its existing 8 a.m. Africa/Lagos schedule. 
 - INEC candidate PDF: https://inecnigeria.org/documents/uploads/2026/10/b5af9099-864c-4d5e-924d-e1a2c771c529-final-list-presidential.pdf
 
 Editorial rule: if a source changes its numbers, sample description or methodology, preserve the earlier version and record the correction date. Do not quietly overwrite a result.
+
+## 29 November 2026 desk refresh
+
+No new national presidential candidate-vote-intention poll meeting Sabi's publication rules was located in this scan. No candidate-support average is published.
+
+The latest relevant new-to-this-review source was NOIPolls' October 2026 government-approval tracker, published 13 November 2026. It reports 41% approval, 54% disapproval and 5% neutral/undecided. This is a government-performance measure, not candidate vote intention. The public release does not disclose the wave's exact field dates, sample size, respondent-selection method, mode, weighting, sponsor or margin of error. Sabi already stores the result as a separate government-approval record with those omissions stated; it is not eligible for any candidate-support average.
+
+The Yiaga Africa NVIS 3.0 record remains September 2026 fieldwork, published 7 October. Its 84% likely/very-likely-to-vote finding, 47% very-likely subgroup, 34% detailed-story confidence-in-INEC result and conflicting 29% page callout remain separately labelled and caveated. It is not a candidate vote-intention poll.
+
+The OpenPolls catalogue was last updated 15 November 2026. The current scan found no newer qualified national candidate-vote-intention release. Do not treat the Oxford–Metro open online poll, party-preference trackers, candidate favourability, government approval or turnout-intention surveys as interchangeable with a representative named-candidate vote-intention poll.
+
+Sources checked 29 November 2026:
+- NOIPolls, “Governance approval rating plateaus at 41% for 2nd straight month,” published 13 November 2026: https://www.noi-polls.com/post/governance-approval-rating-plateaus-at-41-for-2nd-straight-month
+- Yiaga Africa, NVIS 3.0 report page, published 7 October 2026: https://yiaga.org/resources/willing-but-wary-report-of-the-national-voting-intentions
+- OpenPolls Africa, Nigeria 2027 opinion-poll catalogue, last updated 15 November 2026: https://openpolls.africa/polls
