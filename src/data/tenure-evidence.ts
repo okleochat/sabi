@@ -1105,7 +1105,124 @@ export const officeholderDossierUpdates:OfficeholderDossierUpdate[] = [
     title:"Odii alleges he was denied victory in 2023 Ebonyi election",
     url:"https://thesun.ng/2027-odii-vows-to-end-poverty-industrialise-ebonyi/",
     supportingSources:[{publisher:"PUNCH",title:"APC's Nwifuru declared winner of Ebonyi governorship election",url:"https://punchng.com/breaking-apcs-nwifuru-declared-winner-of-ebonyi-gov-election/"},{publisher:"Vanguard",title:"Supreme Court affirms Nwifuru as Ebonyi State Governor",url:"https://www.vanguardngr.com/2024/01/breaking-supreme-court-affirms-nwifuru-as-ebonyi-state-governor/"}]
+  },
+[
+  {
+    "id": "mbah-enugu-declaration-apc-endorsement-2026-11-28",
+    "subjectId": "peter-mbah",
+    "date": "2026-11-28",
+    "speaker": "Peter Mbah, Governor of Enugu State, at the APC presidential campaign rally in Enugu",
+    "wording": "On 16th January 2027, we will come out and vote massively for APC! Vote the President. Vote our senators. Vote our House of Representatives members. And repeat the same on 6th February for the governors and members of the State Houses of Assembly. It will be APC all the way.",
+    "context": "Mbah unveiled what he called the Enugu Declaration and urged the South-East to support Tinubu and APC candidates. This is a political endorsement and prediction about future votes, not a poll.",
+    "impact": "positive",
+    "status": "Official state release and contemporaneous reporting confirm the endorsement; actual voter preference remains unknown",
+    "publisher": "Enugu State Government",
+    "title": "Gov Mbah Leads 'Enugu Declaration' as S'East Backs Tinubu's Re-election",
+    "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "PUNCH",
+        "title": "Mbah unveils 'Enugu Declaration', urges South-East to back Tinubu",
+        "url": "https://punchng.com/2027-mbah-unveils-enugu-declaration-urges-south-east-to-back-tinubu/"
+      }
+    ]
+  },
+  {
+    "id": "mbah-smart-schools-phcs-reform-attribution-2026-11-28",
+    "subjectId": "peter-mbah",
+    "date": "2026-11-28",
+    "speaker": "Peter Mbah, Governor of Enugu State, at the APC presidential campaign rally in Enugu",
+    "wording": "The State House reported that Mbah cited “268 Smart Green Schools, 260 Type-2 Primary Healthcare Centres and thousands of classrooms,” saying these investments were made possible by President Tinubu's reforms, including fuel-subsidy removal.",
+    "context": "The official release does not say every school and health centre is fully completed, equipped and operational. Earlier independent reporting found incomplete school works and reported only 30 of 260 PHCs complete in April 2026.",
+    "impact": "positive",
+    "status": "Government claim recorded; current completion, operational status and causal attribution require updated project-level evidence",
+    "publisher": "Enugu State Government / TheCable / Premium Times",
+    "title": "Enugu Declaration: Mbah cites school and PHC investments",
+    "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "TheCable",
+        "title": "Investigation: Enugu smart schools and work quality",
+        "url": "https://www.thecable.ng/investigation-in-enugu-smart-schools-get-all-attention-but-concerns-remain-over-work-quality-part-ii/"
+      },
+      {
+        "publisher": "Premium Times",
+        "title": "We're spending N24 billion for 260 new PHCs in Enugu — Official",
+        "url": "https://www.premiumtimesng.com/news/more-news/874607-were-spending-n24-billion-for-260-new-phcs-in-enugu-official.html"
+      }
+    ]
+  },
+  {
+    "id": "uzodimma-southeast-tinubu-endorsement-2026-11-28",
+    "subjectId": "hope-uzodimma",
+    "date": "2026-11-28",
+    "speaker": "Hope Uzodimma, Governor of Imo State and Chairman of the South-East Governors' Forum, at the Enugu APC rally",
+    "wording": "We have resolved that the entire South-East and indeed Ndigbo will vote massively for President Bola Ahmed Tinubu.",
+    "context": "Uzodimma presented the statement as a collective regional endorsement. PUNCH reports that Otti left before the rally after the airport reception; Otti had previously said Uzodimma could not speak for every governor.",
+    "impact": "positive",
+    "status": "Attributed endorsement confirmed; collective authority and scope unresolved, and not a measure of voter preference",
+    "publisher": "PUNCH",
+    "title": "Opposition parties no longer exist – Tinubu",
+    "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+    "supportingSources": [
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      },
+      {
+        "publisher": "Vanguard",
+        "title": "Otti says Uzodimma cannot speak for every South-East governor",
+        "url": "https://www.vanguardngr.com/2026/07/why-uzodimma-cant-speak-for-every-s-east-gov-on-tinubus-re-election-by-otti/amp/"
+      }
+    ]
+  },
+  {
+    "id": "otti-response-to-regional-endorsement-2026-07-24",
+    "subjectId": "alex-otti",
+    "date": "2026-07-24",
+    "speaker": "Alex Otti, Governor of Abia State, responding to Hope Uzodimma's claim that all five South-East governors supported Tinubu's re-election",
+    "wording": "He cannot speak for everybody.",
+    "context": "Otti said Uzodimma could express his own view but could not speak for all South-East governors. On 28 November, Enugu State said Otti attended the airport reception; PUNCH reported he left before the rally. No new endorsement by Otti was located.",
+    "impact": "neutral",
+    "status": "Previous public counterstatement; current collective endorsement still requires a signed resolution or individual confirmations",
+    "publisher": "Vanguard",
+    "title": "Why Uzodimma can't speak for every S/East gov on Tinubu's re-election",
+    "url": "https://www.vanguardngr.com/2026/07/why-uzodimma-cant-speak-for-every-s-east-gov-on-tinubus-re-election-by-otti/amp/",
+    "supportingSources": [
+      {
+        "publisher": "PUNCH",
+        "title": "Tinubu's Enugu rally",
+        "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/"
+      },
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      }
+    ]
+  },
+  {
+    "id": "nwifuru-tinubu-southeast-endorsement-2026-11-28",
+    "subjectId": "francis-nwifuru",
+    "date": "2026-11-28",
+    "speaker": "Francis Nwifuru, Governor of Ebonyi State, at the Enugu APC presidential campaign rally",
+    "wording": "He's the only man that believes that Ndigbo have everything to be in this country. He's the only man that has remembered the Igbo and believes that an Igbo man can be given a responsibility.",
+    "context": "Nwifuru publicly endorsed Tinubu and urged the South-East to reciprocate federal interventions with votes. This is political support and an evaluative claim, not a measured performance finding.",
+    "impact": "positive",
+    "status": "Attributed political endorsement; cited development record requires separate project-level assessment",
+    "publisher": "The Nation",
+    "title": "South-east governors unveil 'Enugu Declaration', back Tinubu's re-election",
+    "url": "https://thenationonlineng.net/2027-southeast-govs-unveil-enugu-declaration-back-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      }
+    ]
   }
+]
 ];
 
 export function getTenureEvidence(person: { id?: string; name?: string; office: string; state?: string; termStart?: string }) {
