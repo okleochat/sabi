@@ -651,3 +651,57 @@ Sources accessed 29 November 2026:
 - Vanguard, upload snapshot and state observations, 28 November 2026: https://www.vanguardngr.com/2026/11/inec-mock-election-scorecard-12-results-uploaded-low-turnouts-bvas-issues-in-ondo/
 - INEC Election Results Sheet Viewing Module, indexed snapshot accessed 29 November 2026 (direct fetch blocked): https://cvr.inecnigeria.org/the_election_results/
 - INEC presidential mock detail, indexed snapshot accessed 29 November 2026 (direct fetch blocked): https://cvr.inecnigeria.org/the_election_results/viewElection/3018
+
+
+## 29 November 2026 — Lagos West vacancy, Enugu infrastructure claims and bioenergy
+
+### Lagos West: Adebule's death and the statutory process
+
+The Presidency confirmed on 28 November that Senator Idiat Oluranti Adebule, incumbent for Lagos West and a former Lagos deputy governor, had died. INEC's final Lagos senatorial candidate list for the January 2027 election lists Adebule as the APC nominee for Lagos West. The Lagos APC subsequently said it had suspended campaign activities and postponed its Lagos West senatorial rally scheduled for 30 November.
+
+The official Electoral Act 2026, sections 33–34, governs the next-election nomination and poll. Section 33 permits substitution in the event of death or withdrawal and requires the party to hold another primary and submit a replacement within 14 days. Section 34(1) requires INEC, once satisfied that a nominated candidate has died after nomination papers were delivered but before the poll, to countermand the affected poll and appoint another convenient date within 14 days. The 14-day period in section 34 is for appointing the replacement date, not necessarily for holding the rescheduled poll.
+
+A separate question concerns the vacancy in the current 10th Senate. The first sitting was 13 June 2023; Constitution section 64(1) gives each House a four-year life from its first sitting. Section 76(2) contains a 30-day timing rule for an election to fill a vacancy occurring more than 90 days before dissolution. This may require a separate INEC explanation for the remainder of the current Senate term. The candidate-replacement process for the 2027 poll and any by-election for the current seat must not be conflated.
+
+No public INEC notice confirming the countermanding or rescheduling of the Lagos West poll, or explaining whether a separate by-election will be held for the current Senate vacancy, was located by 29 November. This is a legal-process update, not a finding of wrongdoing or a court ruling.
+
+### Enugu rally: gas pipeline, rail corridor and farmer-loan pledge
+
+At the 28 November APC rally in Enugu, the State House attributed to President Tinubu the statement “The Eastern gas pipeline will work” and reported that he said the Eastern Nigerian rail line was under construction, with the Federal Government working with Governor Peter Mbah. Some reporting described the announcements as approvals; the State House release does not itself state that a new approval was issued.
+
+THISDAY reported that an investment agreement for a 400-kilometre South-East gas distribution network was signed on 27 October. The reported initial phase is US$100 million, with a US$3 million SEDC commitment. The promoter told THISDAY that procurement had begun, financial close was advancing, construction was intended to start in Q1 2027 and first gas was projected for Q2 2028, subject to requirements. The rally release does not explicitly establish that this network is the same project referred to as the Eastern gas pipeline.
+
+The Nigerian Railway Corporation's Eastern District page describes a narrow-gauge network serving Enugu, Port Harcourt, Aba and Umuahia. NRC statements reported in April and July 2025 described planned works on sections of the corridor but also reported funding constraints and a suspension of work from Aba through Umuahia to Enugu. Those 2025 snapshots do not establish the full corridor's status in November 2026. The current project alignment, contract, contractor, budget releases and section-by-section progress remain unavailable.
+
+Tinubu also promised farmers “interest-free loans” at the rally. The official statement did not name a programme, eligible beneficiaries, loan size, terms, delivery agency, budget or disbursement schedule. The promise is recorded as a research lead, not an existing scheme or a delivered benefit.
+
+### Bioenergy: international membership confirmed, domestic delivery not yet demonstrated
+
+FAO's 10 November 2026 report confirms that GBEP partners welcomed Nigeria, previously an Observer, as a Partner Country at the 32nd Steering Committee meeting on 5 November. The current FAO partners page also lists Nigeria among the Partners. The State House said on 28 November that the Federal Executive Council had approved the Nigeria Bioenergy Partnership Strategic Plan and that the President directed the Energy Commission to accelerate domestic biofuel development while protecting food security.
+
+The membership change is verified. The full approved strategic plan, a costed implementation schedule, project sites, production targets, feedstock rules, private-investment agreements and verified domestic biofuel output were not located. Membership is not evidence that a plant is financed, built or operating, or that energy prices have fallen.
+
+### Polling desk
+
+No new qualifying national candidate-vote-intention poll was located in this run. The latest candidate-support catalogue snapshot located remains OpenPolls Africa's 15 November 2026 update. Yiaga Africa's September NVIS 3.0 remains a turnout, risk and institutional-confidence survey—not a candidate vote-intention poll. Its 84% likely/very-likely figure and 41% committed figure must not be presented as party or candidate support; its mixed sample and nominal margin limitations remain as recorded in the polling dataset. The Afrobarometer Nigeria release's fieldwork-date inconsistency also remains unresolved.
+
+### Sabi Check queue and access limits
+
+Four Sabi-origin research seeds were added for the President's Enugu statements and bioenergy expectation: the gas pipeline, Eastern rail construction status, interest-free farmer loans, and bioenergy implementation outcomes. All remain in research status with no truth verdict. The public fact-check archive, published research updates and code-based seed payloads were searched for exact and related duplicates; no matching duplicate was found in those public/code sources.
+
+Private Firestore claims and webhook payloads were not available in this run. The live private queue was not read or modified, and insertion into it is not confirmed.
+
+Sources accessed 29 November 2026:
+- State House, Adebule condolence statement, 28 November: https://statehouse.gov.ng/president-tinubu-mourns-former-lagos-deputy-governor-sen-idiat-adebule/
+- INEC final list of candidates for Lagos senatorial districts, uploaded October 2026: https://inecnigeria.org/documents/uploads/2026/10/9b209609-1e9e-428c-ae67-26b2b7973cec-final-list-lagos-senatorial-districts.pdf
+- Electoral Act 2026, sections 33–34: https://nass.gov.ng/documents/download/11248
+- Constitution, sections 64 and 76: https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-2023.pdf
+- 10th National Assembly first sitting, 13 June 2023: https://placng.org/i/wp-content/uploads/2025/06/House-of-Reps-votes-and-proceedings-Tuesday-13-June-2023.pdf
+- Lagos APC campaign suspension and rally postponement, reported 29 November: https://www.vanguardngr.com/2026/11/adebule-to-be-buried-today-as-sanwo-olu-hamzat-lagos-apc-mourn/
+- State House Enugu rally statement, 28 November: https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/
+- South-East 400-kilometre gas network investment agreement, THISDAY, 29 October: https://www.thisdaylive.com/2026/10/29/fg-to-begin-execution-of-south-easts-400km-gas-pipeline-project/
+- Nigerian Railway Corporation Eastern District routes: https://nrc.gov.ng/eastern-district/
+- NRC rail status reported by BusinessDay, 18 April 2025: https://businessday.ng/news/article/eastern-rail-line-may-be-ready-before-2027-nrc-md/
+- FAO GBEP meeting report, 10 November: https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en
+- FAO partners and observers list: https://www.fao.org/in-action/global-bioenergy-partnership/about/partners-and-observers/en
+- State House bioenergy statement, 28 November: https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/
