@@ -161,7 +161,7 @@ export const currentAffairsArticles:StarterArticle[]=[
   "id": "inec-nationwide-mock-accreditation-2026-11-28",
   "slug": "inec-nationwide-mock-accreditation-2026-11-28",
   "title": "INEC's nationwide mock: what the BVAS test can—and cannot—prove",
-  "summary": "The official selected-unit PDF's final serial is 20 below INEC’s stated design arithmetic. Yiaga’s preliminary review found BVAS faults and a 47-area IReV gap; public upload counters still conflict and need INEC reconciliation.",
+  "summary": "The official selected-unit PDF's final serial is 20 below INEC’s stated design arithmetic. Yiaga reported separate 47-Registration-Area and 453-polling-unit discrepancies; ADC has demanded a 14-day reconciliation. NEIS's separate candidate leaderboard was not an INEC result.",
   "category": "Election administration",
   "label": "ELECTION READINESS / 29 NOV 2026",
   "author": "The Sabi Desk",
@@ -185,7 +185,15 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "The exercise is intended to test BVAS functionality, accreditation procedures and the electronic upload of test data to the INEC Result Viewing Portal (IReV). It is not a contest between candidates and cannot produce a winner or an election result. INEC has asked registered voters in the selected units to participate so the Commission can observe the process under simulated conditions."
+      "text": "The exercise is intended to test BVAS functionality, accreditation procedures and the electronic upload of test data to the INEC Result Viewing Portal (IReV). It is not a contest between candidates and cannot produce a winner or an election result. INEC has asked registered voters in the selected units to participate so the Commission can observe the process under simulated conditions.
+    },
+    {
+      "type": "paragraph",
+      "text": "A separate candidate-linked leaderboard circulated from the Nigeria Election Intelligence System (NEIS) was also misattributed online to INEC's mock. INEC spokesperson Adedayo Oketola, in a Sunday statement reported by PUNCH and Tribune, said neis.ng was not affiliated with or authorised by the Commission and that INEC's own mock used pseudonyms rather than real political parties or candidates. NEIS's own website says it is independent of INEC and that INEC alone declares official results; Pen Agency News describes NEIS's 28 November exercise as a dynamically changing technology stress test, not an endorsement. Its simulated figures are not INEC results, actual votes, a representative opinion poll or evidence of candidate support. The original INEC Sunday statement was not located directly in the Commission's press archive, so the disavowal remains an attributed statement reported by media."
+    },
+    {
+      "type": "paragraph",
+      "text": ""
     },
     {
       "type": "paragraph",
@@ -235,7 +243,15 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "Yiaga identified two separate geographic-data discrepancies. It said INEC's official figure of 177,299 polling units differed from the 176,846 listed on IReV, a gap of 453. It also said the exercise was designed to cover 8,838 Registration Areas but the IReV backend contained 8,791, a shortfall of 47. Yiaga further reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue. The 453-polling-unit and 47-Registration-Area figures are not interchangeable; Sabi has not independently reconciled either against INEC's master lists or backend export."
+      "text": "Yiaga identified two separate geographic-data discrepancies. It said INEC's official figure of 177,299 polling units differed from the 176,846 listed on IReV, a gap of 453. It also said the exercise was designed to cover 8,838 Registration Areas but the IReV backend contained 8,791, a shortfall of 47. Yiaga further reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue. The 453-polling-unit and 47-Registration-Area figures are not interchangeable; Sabi has not independently reconciled either against INEC's master lists or backend export.
+    },
+    {
+      "type": "paragraph",
+      "text": "On 29 November, ADC National Publicity Secretary Bolaji Abdullahi cited the reported 453-polling-unit difference and 47-Registration-Area shortfall, gave INEC 14 days to reconcile and publish the records, and said the findings supported ADC's earlier allegation that INEC secretly created new polling units without informing political parties. The numerical discrepancy does not establish that allegation of deliberate creation or concealment. The underlying INEC master lists, timestamped IReV export and original ADC statement have not been independently reviewed, and no written INEC response to the 14-day demand was located. The party's allegation is therefore recorded separately from Yiaga's preliminary numerical observation."
+    },
+    {
+      "type": "paragraph",
+      "text": ""
     },
     {
       "type": "paragraph",
@@ -256,7 +272,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     {
       "type": "list",
       "items": [
-        "INEC's full national technical audit and written response to Yiaga's 453-polling-unit and 47-Registration-Area discrepancies",
+        "INEC's full national technical audit and written response to Yiaga's 453-polling-unit and 47-Registration-Area discrepancies, including its response to ADC's 14-day reconciliation demand and separate allegation of secret creation",
         "Dated official polling-unit and Registration-Area master lists, IReV backend exports, code tables and a documented reconciliation",
         "A complete results-upload log for the presidential, senatorial and House mock exercises, including denominators, failures, retries and timestamps",
         "BVAS inventory, device-level fault logs, network records, technical support response times and corrective actions",
@@ -391,6 +407,41 @@ export const currentAffairsArticles:StarterArticle[]=[
       "publisher": "Teapawt mirror of INEC official account, 23 November 2026",
       "publishedAt": "2026-11-23",
       "url": "https://www.teapawt.org/inecnigeria/status/2124790206897193069"
+    },
+    {
+      "title": "ADC gives INEC 14 days to explain 453 missing polling units",
+      "publisher": "Daily Post, 29 November 2026",
+      "publishedAt": "2026-11-29",
+      "url": "https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/"
+    },
+    {
+      "title": "Where are 453 polling units? ADC spokesman challenges INEC",
+      "publisher": "Vanguard, 29 November 2026",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/"
+    },
+    {
+      "title": "INEC disowns neis.ng, warns against fake mock election results",
+      "publisher": "PUNCH, 29 November 2026",
+      "publishedAt": "2026-11-29",
+      "url": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/"
+    },
+    {
+      "title": "INEC disowns neis.ng, warns against fake mock election results",
+      "publisher": "Tribune Online, 29 November 2026",
+      "publishedAt": "2026-11-29",
+      "url": "https://tribuneonlineng.com/inec-disowns-neis-ng-warns-against-fake-mock-election-results/amp/"
+    },
+    {
+      "title": "NEIS — Nigeria's Election Intelligence Platform; independence disclaimer",
+      "publisher": "Nigeria Election Intelligence System",
+      "url": "https://neis.ng/"
+    },
+    {
+      "title": "Obi Leads NEIS Mock Presidential Election Simulation",
+      "publisher": "Pen Agency News, 28 November 2026",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/"
     }
   ]
 },
