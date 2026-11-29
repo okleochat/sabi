@@ -167,7 +167,8 @@ export const starterResearchClaims: Array<Record<string, any>> = [
  evidence:[
   {title:"2027: APC unfazed as Atiku, Obi, Makinde meet Monday",publisher:"PUNCH",url:"https://punchng.com/2027-apc-unfazed-as-atiku-obi-makinde-meet-monday/",sourceType:"reported-interview-and-party-responses"},
   {title:"Makinde: Opposition will enter into an arrangement to defeat Tinubu in 2027",publisher:"TheCable",url:"https://www.thecable.ng/makinde-opposition-will-enter-into-an-arrangement-to-defeat-tinubu-in-2027/",sourceType:"reported-interview"},
-  {title:"Atiku, Obi, others expected at November 30 Opposition Summit",publisher:"The Sun",url:"https://thesun.ng/atiku-obi-others-expected-november-30-opposition-summit/",sourceType:"coalition-statement-reported"}
+  {title:"Atiku, Obi, others expected at November 30 Opposition Summit",publisher:"The Sun",url:"https://thesun.ng/atiku-obi-others-expected-november-30-opposition-summit/",sourceType:"coalition-statement-reported"},
+  {title:"Opposition Summit: Lukman keeps mum on consensus candidate",publisher:"The Nation, 29 November 2026",url:"https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",sourceType:"organiser-interview-and-agenda-clarification"}
  ],
  state:"Oyo",
  contact:"",
@@ -197,10 +198,11 @@ export const starterResearchClaims: Array<Record<string, any>> = [
  supportingUrls:[
   "https://thesun.ng/atiku-obi-others-expected-november-30-opposition-summit/",
   "https://www.nigeriainfo.fm/news/2027-elections/atiku-obi-makinde-expected-to-sign-opposition-unity-pact-on-monday/",
-  "https://www.thecable.ng/makinde-opposition-will-enter-into-an-arrangement-to-defeat-tinubu-in-2027/"
+  "https://www.thecable.ng/makinde-opposition-will-enter-into-an-arrangement-to-defeat-tinubu-in-2027/",
+  "https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/"
  ],
- researchNotes:"This is an allegation by a media aide, not a verified agreement. PUNCH reproduced the post but the original Facebook/X URL was not located. The same PUNCH report says an Atiku ally confirmed talks but did not confirm a withdrawal or SGF deal; APM campaign spokesperson Richard Ihediwa said there was no decision for Makinde to withdraw and that he remained in the race; Atiku's aide Phrank Shaibu questioned Olayinka's authority to speak for ADC, and ADC declined to confirm the claim. Obtain the original post, a direct response from Makinde, formal APM/ADC resolutions and the 30 November summit documents and outcome. Do not infer a secret deal from the existence of consultations. No truth verdict is assigned.",
- reviewSummary:"The withdrawal/SGF allegation is disputed and lacks a located primary post or formal party decision. Makinde's campaign publicly says he remains in the race.",
+ researchNotes:"This is an allegation by a media aide, not a verified agreement. PUNCH reproduced the post but the original Facebook/X URL was not located. The same PUNCH report says an Atiku ally confirmed talks but did not confirm a withdrawal or SGF deal; APM campaign spokesperson Richard Ihediwa said there was no decision for Makinde to withdraw and that he remained in the race; Atiku's aide Phrank Shaibu questioned Olayinka's authority to speak for ADC, and ADC declined to confirm the claim. Obtain the original post, a direct response from Makinde, formal APM/ADC resolutions and the 30 November summit documents and outcome. Do not infer a secret deal from the existence of consultations. The Nation's 29 November interview with Coalition Secretariat head Salihu Lukman also reports that formal step-down declarations are not on the scheduled programme. Asked whether candidates would be asked to step down, Lukman replied: “Why don’t you wait? We can’t determine what they are going to talk about there? We don’t dictate to them.” This is counter-evidence to the claim that a withdrawal announcement is already scheduled, but it does not rule out later negotiations or a voluntary decision by any candidate. No truth verdict is assigned.",
+ reviewSummary:"The withdrawal/SGF allegation is disputed and lacks a located primary post or formal party decision. Makinde's campaign publicly says he remains in the race. Lukman's 29 November interview says formal step-down declarations are not on the scheduled programme; this weakens the claim of a pre-arranged announcement but does not resolve any private negotiations.",
  findings:"",
  verdict:"",
  evidence:[
@@ -212,7 +214,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
  isTimeSensitive:true,
  createdAt:"2026-11-27T09:35:00.000Z",
  submittedAt:"2026-11-27T09:35:00.000Z",
- updatedAt:"2026-11-27T09:35:00.000Z",
+ updatedAt:"2026-11-29T18:43:00.000Z",
  origin:"sabi-research",
  originLabel:"Sabi newsroom research",
  alertStatus:"not_applicable",
@@ -967,10 +969,12 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation",
     "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
     "https://x.com/inecnigeria/status/2124790206897193069",
-    "https://www.teapawt.org/inecnigeria/status/2124790206897193069"
+    "https://www.teapawt.org/inecnigeria/status/2124790206897193069",
+    "https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/",
+    "https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/"
   ],
-  "researchNotes": "Sabi newsroom research lead, accessed 29 November 2026. This is an attributed preliminary finding by Yiaga Africa, not an independently verified conclusion about INEC’s database. The arithmetic is internally consistent: 8,838 - 8,791 = 47; 177,299 - 176,846 = 453. Do not assume the 47-Registration-Area shortfall explains the 453-polling-unit difference: the counts have different units and do not reconcile by simply multiplying 47 by two. Obtain the full signed Yiaga statement and final observer report; the dated INEC polling-unit and Registration-Area master lists; a timestamped IReV export and backend configuration log; the RA and PU code tables; any changes to boundaries or registration-area definitions; and INEC’s written response. Confirm whether 8,838 is the authoritative national RA count or the exercise design count, and whether 8,791 reflects the full IReV backend or a particular view/configuration. The reports also mention a Benue Oju/Ohimini code interchange and 18 existing RAs across 11 states plus 29 in Delta not reflected; those details require the underlying records. Do not describe the discrepancies as deliberate exclusion, missing voters or manipulation without evidence. No verdict is assigned.",
-  "reviewSummary": "Yiaga Africa’s preliminary observation reports a 47-Registration-Area configuration gap and a separate 453-polling-unit difference between IReV and INEC’s stated total. The reports establish what the observer group said; the raw platform export, official master lists and INEC reconciliation have not been reviewed. No verdict is assigned.",
+  "researchNotes": "Sabi newsroom research lead, accessed 29 November 2026. This is an attributed preliminary finding by Yiaga Africa, not an independently verified conclusion about INEC’s database. The arithmetic is internally consistent: 8,838 - 8,791 = 47; 177,299 - 176,846 = 453. Do not assume the 47-Registration-Area shortfall explains the 453-polling-unit difference: the counts have different units and do not reconcile by simply multiplying 47 by two. Obtain the full signed Yiaga statement and final observer report; the dated INEC polling-unit and Registration-Area master lists; a timestamped IReV export and backend configuration log; the RA and PU code tables; any changes to boundaries or registration-area definitions; and INEC’s written response. Confirm whether 8,838 is the authoritative national RA count or the exercise design count, and whether 8,791 reflects the full IReV backend or a particular view/configuration. The reports also mention a Benue Oju/Ohimini code interchange and 18 existing RAs across 11 states plus 29 in Delta not reflected; those details require the underlying records. On 29 November ADC National Publicity Secretary Bolaji Abdullahi cited the 453-polling-unit gap and 47-RA shortfall, gave INEC 14 days to reconcile and publish the master list, and said the finding supported ADC's earlier allegation that INEC secretly created new polling units without notifying parties. That intent allegation is not established by the count discrepancy and is catalogued separately. Daily Post reports the exact statement; no original ADC release or written INEC response was located. Do not describe the discrepancies as deliberate exclusion, missing voters or manipulation without evidence. No verdict is assigned.",
+  "reviewSummary": "Yiaga Africa’s preliminary observation reports a 47-Registration-Area configuration gap and a separate 453-polling-unit difference between IReV and INEC’s stated total. ADC cited the same preliminary discrepancy on 29 November and demanded a 14-day reconciliation. The numerical difference is not proof of secret creation or deliberate exclusion; the raw platform export, official master lists and INEC reconciliation have not been reviewed. No verdict is assigned.",
   "findings": "",
   "verdict": "",
   "evidence": [
@@ -999,6 +1003,12 @@ export const starterResearchClaims: Array<Record<string, any>> = [
       "sourceType": "official-exercise-announcement"
     },
     {
+      "title": "ADC gives INEC 14 days to explain 453 polling-unit difference and reconcile records",
+      "publisher": "Daily Post, 29 November 2026",
+      "url": "https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/",
+      "sourceType": "reported-party-statement-and-observer-finding"
+    },
+    {
       "title": "INEC official X post: two polling units in each of 8,838 Registration Areas",
       "publisher": "INEC official account, 23 November 2026 (reproduced by Teapawt)",
       "url": "https://x.com/inecnigeria/status/2124790206897193069",
@@ -1008,7 +1018,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "state": "National",
   "isTimeSensitive": true,
   "createdAt": "2026-11-29T08:15:00.000Z",
-  "updatedAt": "2026-11-29T08:15:00.000Z",
+  "updatedAt": "2026-11-29T18:43:00.000Z",
   "submittedAt": "2026-11-29T08:15:00.000Z",
   "origin": "sabi-research",
   "originLabel": "Sabi newsroom research",
@@ -1336,7 +1346,9 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "originLabel": "Sabi newsroom research",
   "alertStatus": "not_applicable",
   "seedVersion": 1
-},
+},,
+,
+
   {
     "id": "sabi-research-shettima-obi-17-state-visits-2026-11-28",
     "claim": "Vice-President Kashim Shettima said: “My friend, Peter Gregory Obi, he has visited 17 states of the federation so far.” He said the visits covered all five South-East states, all South-South states except Rivers, Kaduna in the North and Lagos in the South-West.",
@@ -1699,7 +1711,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "isTimeSensitive": false,
     "createdAt": "2026-11-29T18:15:00.000Z",
     "submittedAt": "2026-11-29T18:15:00.000Z",
-    "updatedAt": "2026-11-29T18:15:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
     "origin": "sabi-research",
     "originLabel": "Sabi newsroom research",
     "alertStatus": "not_applicable",
@@ -1722,9 +1734,10 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "supportingUrls": [
     "https://inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
     "https://neis.ng/",
-    "https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/"
+    "https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/",
+    "https://tribuneonlineng.com/inec-disowns-neis-ng-warns-against-fake-mock-election-results/amp/"
   ],
-  "researchNotes": "INEC's spokesperson, quoted by PUNCH on 29 November, said neis.ng was not affiliated with or authorised by INEC and that its purported candidate-linked figures were false and misleading. INEC said its own mock used pseudo names, not real political parties or candidates, and was designed to test technology, processes and logistics rather than produce candidate results. INEC's official 17 November release describes the exercise as a mock accreditation and electronic-transmission test. NEIS's own site says it is independent of INEC; its 26 November public statement, reported by Pen Agency News, described its separate exercise as a dynamically changing technology stress test, not an endorsement. The NEIS simulation is not actual votes, a representative opinion poll or an official result. The original INEC Sunday statement was not located directly; retain the exact attribution to the INEC spokesperson and obtain the original statement before publication.",
+  "researchNotes": "INEC's spokesperson, quoted by PUNCH on 29 November, said neis.ng was not affiliated with or authorised by INEC and that its purported candidate-linked figures were false and misleading. INEC said its own mock used pseudo names, not real political parties or candidates, and was designed to test technology, processes and logistics rather than produce candidate results. INEC's official 17 November release describes the exercise as a mock accreditation and electronic-transmission test. NEIS's own site says it is independent of INEC; its 26 November public statement, reported by Pen Agency News, described its separate exercise as a dynamically changing technology stress test, not an endorsement. The NEIS simulation is not actual votes, a representative opinion poll or an official result. Tribune's 29 November report also reproduces the statement as signed by Adedayo Oketola, and PUNCH reports the same wording. Neither is the original INEC release or a verified official post; the original Sunday statement was not located directly. Retain the attribution to Oketola and obtain the original statement before publication.",
   "reviewSummary": "Strong evidence refutes attribution of the NEIS leaderboard to INEC. NEIS ran a separate technological simulation, not an official election or opinion poll; original INEC Sunday statement still needs direct retrieval.",
   "findings": "",
   "verdict": "",
@@ -1734,6 +1747,12 @@ export const starterResearchClaims: Array<Record<string, any>> = [
       "publisher": "PUNCH, 29 Nov 2026",
       "url": "https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/",
       "sourceType": "reported-agency-statement"
+    },
+    {
+      "title": "INEC disowns neis.ng, warns against fake mock election results",
+      "publisher": "Tribune Online, 29 November 2026",
+      "url": "https://tribuneonlineng.com/inec-disowns-neis-ng-warns-against-fake-mock-election-results/amp/",
+      "sourceType": "reported-agency-statement-signed-by-INEC-spokesperson"
     }
   ],
   "state": "National",
@@ -1869,5 +1888,316 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "originLabel": "Sabi newsroom research",
   "alertStatus": "not_applicable",
   "seedVersion": 1
-}
+},
+
+,
+  {
+    "claimType": "election-information",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-adc-secret-polling-units-claim-2026-11-29",
+    "claim": "Bolaji Abdullahi said the 453-polling-unit IReV discrepancy supported ADC's earlier allegation that INEC secretly created new polling units without informing political parties.",
+    "assessmentType": "Allegation of secret polling-unit creation / IReV reconciliation",
+    "subject": "Independent National Electoral Commission",
+    "subjectKey": "inec",
+    "subjectType": "public-agency",
+    "impact": "negative",
+    "claimSource": "Bolaji Abdullahi, ADC National Publicity Secretary, speaking on Sunday 29 November 2026; reported by Daily Post. The original ADC release or recording was not located.",
+    "context": "Abdullahi cited a reported difference between INEC's stated 177,299 polling units and 176,846 listed on IReV, and gave INEC 14 days to publish a reconciled register. The numerical difference is distinct from the 47-Registration-Area configuration gap. A difference between two counts does not by itself prove that INEC secretly created polling units, who created them, or whether the discrepancy reflects a configuration, definition or data-version issue.",
+    "sourceUrl": "https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/",
+    "supportingUrls": [
+      "https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/",
+      "https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/",
+      "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation",
+      "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise"
+    ],
+    "researchNotes": "The party's statement is reported by Daily Post and Vanguard and is based on preliminary findings attributed to Yiaga Africa. The arithmetic 177,299 - 176,846 = 453 is straightforward, but the source datasets, timestamps, polling-unit codes and definitions have not been reconciled. Yiaga's separate 8,838 - 8,791 = 47 Registration-Area gap is a different unit of measurement and must not be conflated with the 453 polling-unit difference. The assertion that INEC secretly created new polling units is an allegation about intent and administrative action; the discrepancy alone cannot establish it. Obtain the signed Yiaga post-exercise report, INEC's dated national polling-unit and RA master lists, timestamped IReV export/backend configuration, code tables, any boundary/definition changes, the original ADC statement, and INEC's written response. ADC's 14-day request is a future deadline; recheck after it expires. No verdict is assigned.",
+    "reviewSummary": "ADC's numerical concern is grounded in a preliminary observer-reported difference, but the allegation of secret creation is not established by the counts. Original party statement and INEC reconciliation are outstanding.",
+    "evidence": [
+      {
+        "title": "ADC gives INEC 14 days to explain 453 missing polling units",
+        "publisher": "Daily Post, 29 November 2026",
+        "url": "https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/",
+        "sourceType": "reported-party-statement"
+      },
+      {
+        "title": "Where are 453 polling units? ADC spokesman challenges INEC",
+        "publisher": "Vanguard, 29 November 2026",
+        "url": "https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/",
+        "sourceType": "reported-party-statement"
+      },
+      {
+        "title": "Yiaga Africa flags BVAS glitches, delays, vote-buying in INEC mock election",
+        "publisher": "TheCable, 29 November 2026",
+        "url": "https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/",
+        "sourceType": "observer-findings-as-reported"
+      }
+    ],
+    "state": "National",
+    "isTimeSensitive": true
+  },
+  {
+    "claimType": "public-statement",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-pdp-disavows-opposition-coalition-2026-11-21",
+    "claim": "The Peoples Democratic Party said it was not part of the Coalition for Democracy, would not attend the 30 November summit and had not authorised anyone to represent or commit the party.",
+    "assessmentType": "Party affiliation / coalition representation",
+    "subject": "Peoples Democratic Party",
+    "subjectKey": "pdp",
+    "subjectType": "political-party",
+    "impact": "neutral",
+    "claimSource": "Jungudo Haruna Mohammed, PDP National Publicity Secretary, in a statement issued in Abuja on 21 November 2026 and reported by PUNCH on 22 November and Daily Post on 21 November. The original party statement was not located.",
+    "context": "The Coalition for Democracy has described its participants as ADC, APM, NDC, a PDP faction, PRP and SDP. The Nation's 29 November summit programme identifies Kabiru Tanimu Turaki as the PDP chairman presenting a progress report. The PDP's National Publicity Secretary disputes that representation and says the party will not participate. This is an unresolved internal party-representation dispute; do not describe the whole PDP as a confirmed coalition member.",
+    "sourceUrl": "https://punchng.com/pdp-rejects-coalition-link-threatens-legal-action/",
+    "supportingUrls": [
+      "https://dailypost.ng/2026/11/21/we-have-not-joined-your-coalition-pdp-to-lukman/",
+      "https://www.tvcnews.tv/pdp-disowns-salihu-lukmans-coalition-rules-out-november-30-summit/",
+      "https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",
+      "https://www.businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/"
+    ],
+    "researchNotes": "PUNCH reproduces the PDP statement and identifies its National Publicity Secretary; Daily Post and TVC report the same position. The coalition's own position is represented in reporting as including a PDP faction associated with Kabiru Tanimu Turaki. The Nation's 29 November report lists Turaki in the summit programme. These sources establish competing public positions, not the legal identity of the party's authorised leadership or the validity of any faction's representation. The statement also refers to court decisions restraining Turaki and associates; the cited certified judgments/orders have not been independently reviewed in this lead. Obtain the original PDP release, the coalition's signed membership/representation records, current court orders and direct responses from both sides. Recheck attendance and any signed instrument after the 30 November summit. No verdict is assigned.",
+    "reviewSummary": "The PDP's National Publicity Secretary publicly disavowed the coalition and denied authorising representatives; coalition reporting refers to a PDP faction. The institutional representation dispute remains unresolved.",
+    "evidence": [
+      {
+        "title": "PDP rejects coalition link, threatens legal action",
+        "publisher": "PUNCH, 22 November 2026",
+        "url": "https://punchng.com/pdp-rejects-coalition-link-threatens-legal-action/",
+        "sourceType": "reported-party-statement"
+      },
+      {
+        "title": "We have not joined your coalition — PDP to Lukman",
+        "publisher": "Daily Post, 21 November 2026",
+        "url": "https://dailypost.ng/2026/11/21/we-have-not-joined-your-coalition-pdp-to-lukman/",
+        "sourceType": "reported-party-statement"
+      },
+      {
+        "title": "Opposition Summit: Lukman keeps mum on consensus candidate",
+        "publisher": "The Nation, 29 November 2026",
+        "url": "https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",
+        "sourceType": "summit-programme-report"
+      }
+    ],
+    "state": "National",
+    "isTimeSensitive": true
+  },
+  {
+    "claimType": "public-statement",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-lukman-full-delegate-attendance-2026-11-29",
+    "claim": "Salihu Lukman said the Coalition for Democracy expected all invited party representatives to attend its 30 November 2026 summit.",
+    "assessmentType": "Political event attendance expectation",
+    "subject": "Coalition for Democracy",
+    "subjectKey": "opposition-coalition-2027",
+    "subjectType": "political-coalition",
+    "impact": "positive",
+    "claimSource": "Salihu Moh Lukman, Head of the Coalition Secretariat, in an interview with The Nation published 29 November 2026.",
+    "context": "Asked whether the secretariat expected all delegates, Lukman replied: “Very, very, very, very, very. All of them. All of them.” The Nation interpreted this as an expectation of 100 per cent participation by invited party representatives. This is a forward-looking expectation, not a confirmed attendance count. In the same interview, Lukman said of candidate step-down declarations: “Why don’t you wait? We can’t determine what they are going to talk about there? We don’t dictate to them.” The report says formal step-down declarations are not on the scheduled programme.",
+    "sourceUrl": "https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",
+    "supportingUrls": [
+      "https://www.businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/",
+      "https://www.thisdaylive.com/2026/11/21/opposition-coalition-moves-to-forge-united-front-eyes-consensus-presidential-candidate-nov-30/"
+    ],
+    "researchNotes": "The exact quote and the reported 100 per cent expectation are attributed to Lukman by The Nation. Attendance cannot be verified before the event. Recheck the summit attendance register, party delegation lists, signed documents and final communiqué after 30 November. Do not infer that a common candidate was selected or that any candidate withdrew from the event programme. No verdict is assigned.",
+    "reviewSummary": "The coalition secretary expressed confidence that all invited delegates would attend; the claim is pending the 30 November event and must be checked against an attendance record.",
+    "evidence": [
+      {
+        "title": "Opposition Summit: Lukman keeps mum on consensus candidate",
+        "publisher": "The Nation, 29 November 2026",
+        "url": "https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",
+        "sourceType": "organiser-interview"
+      },
+      {
+        "title": "Opposition coalition to adopt 3 key documents at Monday summit",
+        "publisher": "BusinessDay, 26 November 2026",
+        "url": "https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/",
+        "sourceType": "coalition-statement-as-reported"
+      }
+    ],
+    "state": "National",
+    "isTimeSensitive": true
+  },
+  {
+    "claimType": "public-statement",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-karimi-kogi-west-valid-apc-candidate-2026-11-29",
+    "claim": "Senator Sunday Steve Karimi said he remained the authentic, duly nominated and validly elected APC candidate for Kogi West in the 2027 senatorial election.",
+    "assessmentType": "Candidate nomination / legal status",
+    "subject": "Sunday Steve Karimi",
+    "subjectKey": "sunday-steve-karimi",
+    "subjectType": "elected-official",
+    "impact": "positive",
+    "claimSource": "Sunday Steve Karimi, in a statement made available to journalists in Lokoja, reported by Independent Newspaper on 29 November 2026.",
+    "context": "Karimi's exact reported wording was: “I remain the authentic, duly nominated and validly elected candidate of our great party, the APC, for the Kogi West Senatorial District.” A Federal High Court judgment delivered 4 November in Suit FHC/LKJ/CS/63/2026 was reported to have nullified Karimi's nomination, ordered APC to submit Samuel Bamidele Aro's name and restrained Karimi from holding himself out as the candidate. INEC's final Kogi senatorial list still names Karimi, but that list was published on 31 October and predates the judgment. No appellate judgment or stay order was located in this scan.",
+    "sourceUrl": "https://independent.ng/senator-karimi-insists-he-remains-authentic-candidate-of-apc-says-viral-pictures-ai-generated/",
+    "supportingUrls": [
+      "https://www.thecable.ng/court-nullifies-sunday-karimis-nomination-declares-samuel-aro-apc-candidate-for-kogi-west/",
+      "https://www.inecnigeria.org/documents/uploads/2026/10/d75b042d-95c0-49d8-b470-4244e736980a-final-list-kogi-senatorial-districts.pdf",
+      "https://guardian.ng/news/kogi-west-apc-ticket-court-rules-for-aro-as-karimi-heads-to-appeal/"
+    ],
+    "researchNotes": "The 29 November statement is attributed to Karimi. The 4 November Federal High Court order is reported by TheCable, PUNCH and The Guardian as directing APC to replace Karimi with Aro and restraining Karimi from parading as the candidate. The official INEC Kogi list confirms that Karimi was listed on 31 October, but that publication predates the judgment and cannot establish his current legal status. Karimi vowed to appeal on 4–5 November; no appeal docket, stay order or appellate ruling was located in this scan. Obtain the certified judgment, appeal notice, any stay/interim order, APC compliance record and a current written INEC position. Do not call Karimi the confirmed candidate solely because he remains on the pre-judgment PDF, and do not treat the reported trial judgment as final appellate resolution. No verdict is assigned.",
+    "reviewSummary": "Karimi's claim of valid nomination conflicts with a reported 4 November court order. The old INEC list predates that order; appeal/stay status and current INEC implementation remain unverified.",
+    "evidence": [
+      {
+        "title": "Senator Karimi insists he remains authentic APC candidate, says viral pictures AI-generated",
+        "publisher": "Independent Newspaper, 29 November 2026",
+        "url": "https://independent.ng/senator-karimi-insists-he-remains-authentic-candidate-of-apc-says-viral-pictures-ai-generated/",
+        "sourceType": "candidate-statement-as-reported"
+      },
+      {
+        "title": "Court nullifies Sunday Karimi’s nomination, declares Samuel Aro APC candidate for Kogi West",
+        "publisher": "TheCable, 4 November 2026",
+        "url": "https://www.thecable.ng/court-nullifies-sunday-karimis-nomination-declares-samuel-aro-apc-candidate-for-kogi-west/",
+        "sourceType": "court-judgment-report"
+      },
+      {
+        "title": "Updated list of candidates for 2027 senatorial district elections — Kogi",
+        "publisher": "INEC, 31 October 2026",
+        "url": "https://www.inecnigeria.org/documents/uploads/2026/10/d75b042d-95c0-49d8-b470-4244e736980a-final-list-kogi-senatorial-districts.pdf",
+        "sourceType": "official-candidate-list-predating-judgment"
+      }
+    ],
+    "state": "Kogi",
+    "isTimeSensitive": true
+  },
+  {
+    "claimType": "public-statement",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-karimi-viral-image-ai-claim-2026-11-29",
+    "claim": "Senator Sunday Steve Karimi said he had not met the people shown in a circulating picture for 12 years and that the picture was AI-generated.",
+    "assessmentType": "Synthetic political image / authenticity claim",
+    "subject": "Sunday Steve Karimi",
+    "subjectKey": "sunday-steve-karimi",
+    "subjectType": "elected-official",
+    "impact": "positive",
+    "claimSource": "Sunday Steve Karimi, in a statement made available to journalists in Lokoja, reported by Independent Newspaper on 29 November 2026.",
+    "context": "Karimi's exact reported wording was: “I have not met the people in the picture for the last 12 years. The picture in circulation is AI-generated.” The report describes the image as alleging a meeting between Karimi and unnamed opposition figures, but the image itself and its original upload were not located during this review.",
+    "sourceUrl": "https://independent.ng/senator-karimi-insists-he-remains-authentic-candidate-of-apc-says-viral-pictures-ai-generated/",
+    "supportingUrls": [],
+    "researchNotes": "This is a technical authenticity claim and a separate historical-contact claim. The image, original uploader, date, file and named people have not been identified. No image forensics, reverse-image match, metadata analysis, archive capture or direct response from the other pictured individuals was located. Obtain the original image and earliest post, identify the depicted people, compare with authenticated photographs/video from relevant events, and conduct a documented forensic review. Do not accept or reject the AI allegation solely on Karimi's statement or on visual appearance. No verdict is assigned.",
+    "reviewSummary": "The statement is reported, but the underlying image and original post were not located. The AI-generation allegation remains unverified.",
+    "evidence": [
+      {
+        "title": "Senator Karimi insists he remains authentic APC candidate, says viral pictures AI-generated",
+        "publisher": "Independent Newspaper, 29 November 2026",
+        "url": "https://independent.ng/senator-karimi-insists-he-remains-authentic-candidate-of-apc-says-viral-pictures-ai-generated/",
+        "sourceType": "candidate-statement-as-reported"
+      }
+    ],
+    "state": "Kogi",
+    "isTimeSensitive": true
+  },
+  {
+    "claimType": "public-agency-statement",
+    "status": "researching",
+    "reviewStatus": "researching",
+    "reviewPriority": "high",
+    "findings": "",
+    "verdict": "",
+    "contact": "",
+    "origin": "sabi-research",
+    "originLabel": "Sabi newsroom research",
+    "alertStatus": "not_applicable",
+    "seedVersion": 1,
+    "createdAt": "2026-11-29T18:43:00.000Z",
+    "submittedAt": "2026-11-29T18:43:00.000Z",
+    "updatedAt": "2026-11-29T18:43:00.000Z",
+    "id": "sabi-research-nscdc-gurjiya-reprisal-intelligence-2026-11-26",
+    "claim": "NSCDC Jigawa Command said the Gurjiya attack may have been a reprisal linked to an earlier confrontation and that reports of more than 100 camel riders being mobilised remained under verification.",
+    "assessmentType": "Security incident / preliminary intelligence",
+    "subject": "Nigeria Security and Civil Defence Corps, Jigawa State Command",
+    "subjectKey": "nscdc-jigawa-state-command",
+    "subjectType": "public-agency",
+    "impact": "neutral",
+    "claimSource": "ASC Badaruddeen Tijjani, Public Relations Officer of the NSCDC Jigawa State Command, in a statement issued in Dutse on 26 November 2026; reported by PUNCH, Channels Television and The Nation.",
+    "context": "The statement concerned an attack on Gurjiya village, Aujara District, Jahun LGA, in which the Corps reported five deaths and six injuries. The motive attribution was preliminary. The Corps said intelligence about more than 100 camel riders was still being verified. Published accounts differ on whether the attack occurred at about 1 a.m. on Wednesday 25 November or Thursday 26 November.",
+    "sourceUrl": "https://punchng.com/five-killed-six-injured-in-jigawa-attack/",
+    "supportingUrls": [
+      "https://www.channelstv.com/2026/11/27/five-killed-six-injured-in-attack-on-jigawa-community/",
+      "https://thenationonlineng.net/five-dead-six-injured-as-suspected-herdsmen-attack-jigawa-community/",
+      "https://www.nscdc.gov.ng/"
+    ],
+    "researchNotes": "The casualty count and the preliminary motive/intelligence statements are attributed to the NSCDC Jigawa spokesperson. The more-than-100 figure is explicitly described by the Corps as still being verified; do not present it as established fact or identify a group as responsible without independent evidence. The published incident date is inconsistent across reports: PUNCH says early Wednesday, 25 November, while Channels describes the attack as occurring at about 1 a.m. on Thursday, 26 November. The original signed command statement, police incident log, hospital records, local-government response, victim/family accounts and any subsequent NSCDC update were not located. Confirm the date, casualties, alleged prior confrontation and intelligence source separately. No verdict is assigned.",
+    "reviewSummary": "NSCDC confirmed five deaths and six injuries and described the reprisal theory and 100-plus mobilisation report as preliminary. Exact incident date and underlying intelligence remain unverified.",
+    "evidence": [
+      {
+        "title": "Five killed, six injured in Jigawa attack",
+        "publisher": "PUNCH, 26 November 2026",
+        "url": "https://punchng.com/five-killed-six-injured-in-jigawa-attack/",
+        "sourceType": "reported-agency-statement"
+      },
+      {
+        "title": "Five killed, six injured in attack on Jigawa community",
+        "publisher": "Channels Television, 27 November 2026",
+        "url": "https://www.channelstv.com/2026/11/27/five-killed-six-injured-in-attack-on-jigawa-community/",
+        "sourceType": "reported-agency-statement"
+      },
+      {
+        "title": "Five dead, six injured as suspected herdsmen attack Jigawa community",
+        "publisher": "The Nation, 26 November 2026",
+        "url": "https://thenationonlineng.net/five-dead-six-injured-as-suspected-herdsmen-attack-jigawa-community/",
+        "sourceType": "reported-agency-statement"
+      }
+    ],
+    "state": "Jigawa",
+    "isTimeSensitive": true
+  }
 ];
