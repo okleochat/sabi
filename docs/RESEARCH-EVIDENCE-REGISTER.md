@@ -705,3 +705,68 @@ Sources accessed 29 November 2026:
 - FAO GBEP meeting report, 10 November: https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en
 - FAO partners and observers list: https://www.fao.org/in-action/global-bioenergy-partnership/about/partners-and-observers/en
 - State House bioenergy statement, 28 November: https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/
+
+
+## 29 November 2026 — Enugu rally claims, candidate campaign geography and regional endorsements
+
+### Shettima's campaign-visit counts
+
+At the APC rally in Enugu on 28 November, Vice-President Kashim Shettima said Peter Obi had visited 17 states, naming all five South-East states, all South-South states except Rivers, Kaduna in the North and Lagos in the South-West. He separately said Atiku Abubakar had visited six states and none in the South. Vanguard reproduced the exact Atiku quotation; NewsCentral reproduced Shettima's opening 17-state statement about Obi. PUNCH independently reported both counts and the separate allegation about the candidates' motives.
+
+The available itinerary evidence does not settle either count. A StatiSense tracker published on 8 November listed 12 states plus the FCT for Obi. A later News Express update dated 28 November lists campaign engagements in 13 distinct states, but the page could not be opened in this pass and it is not an official, complete campaign register. The union of the two reported lists contains 16 distinct states if each reported visit is accurate; the 17th is not identified. The 17-state claim is plausible but not independently confirmed.
+
+For Atiku, contemporaneous reports document visits to Sokoto (4 November), Kebbi (5 November), Bauchi and Yobe (14–15 November), and Kogi (24 November): five distinct states. A Jigawa visit was announced for 27 November, but post-event confirmation was not located. The ADC's Kaduna rally scheduled for 25 November was reported postponed. No Southern-state campaign visit by Atiku was found in the reviewed reporting by 28 November, but the complete official campaign diary is unavailable. The six-state total remains unconfirmed; the “no Southern state” portion is provisionally supported by the sources located, not proven by an exhaustive record.
+
+The ADC campaign council had said Atiku would campaign in all 36 states. It also disowned an unsigned timetable circulating in October. Do not use that unauthorised timetable as evidence. Obtain dated campaign diaries, venue permits, event videos, state-party confirmations and a clear definition of a “visit”. Campaign itinerary counts are not measures of party preference, vote intention, favourability or turnout.
+
+### Shettima's allegations about candidates' motives
+
+Shettima said Atiku and Obi were not contesting to win but to “make money and foment mischief after losing the election.” PUNCH and Arise News attribute the statement to the Vice-President at the Enugu rally on 28 November. The reports provide no evidence of either candidate's private motive. No direct response from either candidate to this specific allegation was located. This is an attributed political accusation, not a finding about intent; no truth verdict is assigned.
+
+### Tinubu's “other parties” remark
+
+PUNCH reported that President Tinubu told the Enugu rally: “The other parties, they don't exist, they don't have plans, they don't know the road.” INEC's published 2027 presidential candidate list confirms multiple parties, so a literal reading that no other parties exist is contradicted by the electoral record. The campaign context may, however, mean that the President considers the opposition politically irrelevant. Preserve the quotation and context; do not force a literal false verdict without clarifying intended meaning.
+
+### Enugu Declaration and the distinction between endorsements and voter preference
+
+The Enugu State Government said Governor Peter Mbah unveiled the Enugu Declaration and urged the South-East to vote APC on 16 January 2027. Mbah described Tinubu's reforms as enabling investments that include 268 Smart Green Schools and 260 Type-2 Primary Healthcare Centres. The project numbers and completion status need separate tests: TheCable's May 2026 investigation found many Smart Green Schools incomplete or not fully equipped; Premium Times reported in April 2026 that the state government said 30 of 260 PHCs had been completed and 230 were nearing completion. Those dated reports do not establish the status on 28 November. The official rally release does not say all 268 schools and 260 health centres are fully completed, equipped and operational. Obtain current asset registers, site coordinates, completion certificates, equipment inventories, staffing, UBEC verification, state budget releases, FAAC receipts and evidence for the claimed causal link to federal reforms.
+
+Imo Governor Hope Uzodimma said: “We have resolved that the entire South-East and indeed Ndigbo will vote massively for President Bola Ahmed Tinubu.” The Enugu State Government describes a regional declaration and reports that Mbah, Uzodimma, Nwifuru and Soludo participated in the rally. PUNCH says all five South-East governors received Tinubu at the airport, but Otti left before the rally while Soludo stayed. Otti had publicly said in July that Uzodimma could not speak for every South-East governor. No signed resolution, meeting minutes or fresh individual confirmation from all five governors was located. The declaration is an elite political endorsement, not a representative voter survey and not evidence of actual vote intention.
+
+Senate President Godswill Akpabio said: “When it is the turn of Ndigbo, Nigeria will support the South-East for eight years.” This is a political assurance about a hypothetical future arrangement, not a constitutional guarantee or binding party agreement.
+
+### Atiku's Kogi campaign pledge
+
+At the 24 November Lokoja rally, Atiku said the Kabba–Egbe road “cannot remain an endless promise” and pledged to complete it. He also promised to revive Ajaokuta Steel Mill and develop Idah River Port. These are campaign commitments, not evidence of delivery. The public report did not provide a road alignment, condition survey, cost, funding source, procurement plan, responsible authority or deadline. Obtain those records before assessing feasibility or performance.
+
+### Polling-source refresh
+
+No new qualifying national presidential candidate-vote-intention poll was located in this run. The OpenPolls Africa catalogue remains last updated 15 November 2026. The scan did not find a new probability-sample national survey naming INEC's final candidate field. SBM party-preference and candidate-favourability measures, NOIPolls government-approval figures, and Yiaga turnout-intention/institutional-confidence measures remain separate. No candidate win probabilities, rankings or predictions were generated.
+
+### Duplicate review, editorial status and access limits
+
+The public fact-check archive, approved-claim archive, code-based research seeds, published claim-research updates and claim-discovery catalogue were searched for exact and related matches to the Shettima itinerary counts, motive allegation, Tinubu opposition remark, Enugu Declaration endorsements, Akpabio's eight-year assurance, Mbah's school/PHC attribution and Atiku's Kogi road pledge. No exact duplicate or already-published fact-check was found in the inspected public/code-based sources. The two Shettima motive records and separate itinerary records refer to distinct subjects and claim types; the Uzodimma and Mbah endorsements are related but separate attributable statements.
+
+Private Firestore claim documents and webhook payloads were not supplied or accessible in this run. The live private queue was not read or modified, and no insertion into it is claimed. All new claim records remain private research seeds with blank verdicts; no new public fact-check was published.
+
+Sources accessed 29 November 2026:
+- PUNCH, Shettima's Enugu rally remarks, 28 November: https://punchng.com/2027-atiku-obi-not-contesting-to-win-says-shettima/
+- Vanguard, Shettima's 17-state and six-state claims, 28 November: https://www.vanguardngr.com/2026/11/atiku-obi-relying-on-regional-support-to-win-election-shettima-says/
+- NewsCentral TV, Shettima's Obi 17-state quotation, 28 November: https://newscentraltv.com/my-father-atiku-has-not-visited-one-southern-state-shettima/
+- StatiSense/Parallel Facts, Obi campaign-visit tracker, 8 November: https://parallelfactsnews.com/peter-obi-goes-all-out-2027-race-takes/
+- News Express, Obi town-hall update, 28 November (page access failed): https://newsexpressngr.com/news/336128/update-on-peter-obis-nationwide-town-hall-meetings-taking-the-message-to-the-people
+- THISDAY, Atiku's Sokoto campaign flag-off, 4 November: https://www.thisdaylive.com/2026/11/04/atiku-arrives-sokoto-for-adc-presidential-campaign-flag-off-2/
+- Channels Television, Atiku's Kebbi rally, 5 November: https://www.channelstv.com/2026/11/05/atiku-takes-presidential-campaign-to-kebbi-pledges-to-restore-fuel-subsidy/
+- THISDAY, Atiku's Bauchi and Yobe campaign, 16 November: https://www.thisdaylive.com/2026/11/16/massive-crowd-as-atiku-takes-campaign-to-bauchi-yobe/
+- THISDAY, Atiku's Kogi campaign pledges, 25 November: https://www.thisdaylive.com/2026/11/25/atiku-to-kogi-you-will-be-seen-and-heard-under-my-administration-if-you-elect-me/
+- PUNCH, Tinubu's opposition-party remark, 29 November: https://punchng.com/opposition-parties-no-longer-exist-tinubu/
+- INEC, updated 2027 presidential candidate list: https://www.inecnigeria.org/press/updated-list-of-candidates-for-2027-presidential-election
+- Enugu State Government, Enugu Declaration, 28 November: https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/
+- PUNCH, Mbah's Enugu Declaration, 28 November: https://punchng.com/2027-mbah-unveils-enugu-declaration-urges-south-east-to-back-tinubu/
+- The Nation, South-East governors' Enugu Declaration, 29 November: https://thenationonlineng.net/2027-southeast-govs-unveil-enugu-declaration-back-tinubus-re-election/
+- Vanguard, Otti's response to Uzodimma, 26 July: https://www.vanguardngr.com/2026/07/why-uzodimma-cant-speak-for-every-s-east-gov-on-tinubus-re-election-by-otti/amp/
+- TheCable, Otti's response to Uzodimma: https://www.thecable.ng/you-cant-speak-for-everyone-in-south-east-otti-counters-uzodimma-on-tinubu-re-election-claim/
+- TheCable, Enugu Smart Green Schools investigation, May 2026: https://www.thecable.ng/investigation-in-enugu-smart-schools-get-all-attention-but-concerns-remain-over-work-quality-part-ii/
+- Premium Times, Enugu 260 PHCs and completion status, 25 April 2026: https://www.premiumtimesng.com/news/more-news/874607-were-spending-n24-billion-for-260-new-phcs-in-enugu-official.html
+- OpenPolls Africa, Nigeria 2027 poll catalogue, last updated 15 November: https://openpolls.africa/polls
+- National Assembly profile, Godswill Akpabio: https://nass.gov.ng/mps/single/149
