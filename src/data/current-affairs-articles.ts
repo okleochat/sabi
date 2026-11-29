@@ -161,13 +161,13 @@ export const currentAffairsArticles:StarterArticle[]=[
   "id": "inec-nationwide-mock-accreditation-2026-11-28",
   "slug": "inec-nationwide-mock-accreditation-2026-11-28",
   "title": "INEC's nationwide mock: what the BVAS test can—and cannot—prove",
-  "summary": "INEC's 28 November BVAS test is also an operational security rehearsal. The Chairman says 57,000 new devices and more than 1.41 million ad hoc workers are planned; INEC also reports a voter register above 100 million after a clean-up. Procurement and test outcomes still need evidence.",
+  "summary": "Yiaga’s preliminary review of 300 polling units found late starts, BVAS faults and a 47-area IReV configuration gap. INEC’s chairman described the exercise as satisfactory at a visited site; the national technical audit and reconciliation remain outstanding.",
   "category": "Election administration",
-  "label": "ELECTION READINESS / 28 NOV 2026",
+  "label": "ELECTION READINESS / 29 NOV 2026",
   "author": "The Sabi Desk",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
-  "readTime": "6 min read",
+  "updatedAt": "2026-11-29",
+  "readTime": "8 min read",
   "featured": true,
   "heroArt": "signal",
   "body": [
@@ -193,7 +193,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "heading",
-      "text": "What Sabi will look for after the exercise"
+      "text": "What evidence is needed to assess the exercise"
     },
     {
       "type": "list",
@@ -209,21 +209,68 @@ export const currentAffairsArticles:StarterArticle[]=[
       "type": "paragraph",
       "text": "At the INEC–Office of the National Security Adviser Strategic Election Security Conference in Abuja on 26 November, Amupitan also described the mock as a full-scale operational rehearsal for technology and security coordination. Vanguard reported on 28 November that he urged Resident Electoral Commissioners and state Commissioners of Police to test communication lines, response times, logistics and security blind spots. The Commission's own explanation places particular importance on collation-centre failures identified in its post-2023 review. A polling-unit mock can test accreditation and upload workflows, but it cannot alone demonstrate that all collation-centre controls, network conditions, logistics and election-day contingencies will work in January 2027."
     },
-{
-  "type": "paragraph",
-  "text": "Vanguard also reported that Amupitan said INEC expects to deploy more than 1.41 million ad hoc personnel and 57,000 newly procured BVAS devices, calibrated at a reduced threshold of 850 voters per machine. Daily Post reported the same headline staffing and device figures after the 26 November conference. These are reported official claims, not independently verified inventory or deployment counts: 57,000 describes newly procured devices, not necessarily the Commission's total stock. Procurement awards, delivery certificates, device serials, state allocations, training records and the approved staffing model are still needed."
-},
+    {
+      "type": "paragraph",
+      "text": "Vanguard also reported that Amupitan said INEC expects to deploy more than 1.41 million ad hoc personnel and 57,000 newly procured BVAS devices, calibrated at a reduced threshold of 850 voters per machine. Daily Post reported the same headline staffing and device figures after the 26 November conference. These are reported official claims, not independently verified inventory or deployment counts: 57,000 describes newly procured devices, not necessarily the Commission's total stock. Procurement awards, delivery certificates, device serials, state allocations, training records and the approved staffing model are still needed."
+    },
     {
       "type": "paragraph",
       "text": "At the 25 November meeting with Resident Electoral Commissioners, Amupitan also said three phases of Continuous Voter Registration had added more than 10.77 million registrants and that an Automated Biometric Identification System and statutory claims-and-objections review removed more than 1.6 million invalid, duplicate or deceased records. He said the verified register now exceeded 100 million and included 232,658 persons with disabilities. Channels Television reported that he also put the number of complaints received during claims and objections at about 311,000, with roughly 232,000 found to be genuine. These are INEC-reported totals; a reconciled state-by-state audit and breakdown of the removed categories were not located. They should not be described as independently audited figures."
     },
     {
-      "type": "callout",
-      "text": "A successful mock is evidence that the tested workflows functioned under test conditions. It is not proof that every election-day risk has been solved."
+      "type": "heading",
+      "text": "What observers found on 28 November"
     },
     {
       "type": "paragraph",
-      "text": "At the 09:16 WAT research cut-off on 28 November, the exercise was scheduled to run until 2:30 p.m. and Sabi had not located a post-exercise results report. We therefore report it as scheduled, not as completed or successful. The next update should be based on INEC's published results and independent observation, not on the announcement alone."
+      "text": "Yiaga Africa said before the exercise that it would deploy 347 trained citizen observers and 60 data clerks, using its Process and Results Verification for Transparency (PRVT) methodology and Election Results Analysis Dashboard (ERAD 2.0). Its preliminary post-exercise findings covered 300 sampled polling units. Yiaga said BVAS functioned optimally in most of the units it observed, while identifying operational, technical and procedural problems. This is an observer sample, not a census of every selected polling unit, and the findings remain preliminary."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yiaga reported that 36 per cent of the polling units it observed had commenced by 9:30 a.m., rising to 64 per cent by 10:00 a.m. It said accreditation took one to two minutes in 68 per cent of observed units, three to five minutes in 27 per cent, and six to ten minutes in four per cent. The percentages total 99 per cent because of rounding. The group cited late arrivals at specific sites, including officials arriving at Fadan Karshi I in Kaduna at 1:40 p.m. and no officials at Wanikade Playground in Cross River as of 1:30 p.m."
+    },
+    {
+      "type": "paragraph",
+      "text": "The observer group reported a BVAS malfunction in Gumbi/Wajake Yar Abba, Wamakko LGA, Sokoto State, which halted accreditation for about an hour before the device resumed after its MTN SIM card was replaced with an Airtel SIM. It also reported a malfunction involving one of two devices at a polling unit in Ijero, Ekiti, and a Kano incident in which a presiding officer reportedly directed observers to an INEC office rather than scan and upload the practice result at the polling unit. Yiaga said some officials relied on personal mobile-phone hotspots for connectivity. These are attributed observer reports; device logs, incident reports and INEC's account are still needed."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yiaga identified two separate geographic-data discrepancies. It said INEC's official figure of 177,299 polling units differed from the 176,846 listed on IReV, a gap of 453. It also said the exercise was designed to cover 8,838 Registration Areas but the IReV backend contained 8,791, a shortfall of 47. Yiaga further reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue. The 453-polling-unit and 47-Registration-Area figures are not interchangeable; Sabi has not independently reconciled either against INEC's master lists or backend export."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vanguard reported that about 1,995 of 17,614 expected results in the presidential mock had been uploaded by 3:09:11 p.m. on 28 November, with the portal displaying 11.33 per cent more than 30 minutes after the scheduled 2:30 p.m. close. This is a time-stamped media snapshot, not a final official audit of all three mock exercises. Sabi has not located a reconciled national upload log with the expected denominator, successful uploads, failed attempts, retries and timestamps."
+    },
+    {
+      "type": "paragraph",
+      "text": "INEC Chairman Joash Amupitan described the exercise and turnout as impressive while visiting a site in Jos, according to Vanguard. That is the Chairman's assessment at a visited location, not a nationwide performance audit. Vanguard also reported low turnout in parts of Lagos, Katsina, Abia and Bayelsa and BVAS difficulties in Ondo. The two accounts should be kept side by side rather than treated as mutually exclusive."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yiaga also reported alleged distribution of ₦3,000 to voters in Ibeno, Akwa Ibom, and at Akwanga Central School, as well as an alleged attempt to influence a presiding officer to inflate figures in Ibeno; the officer reportedly rejected the attempt. It also reported that a person was arrested after tearing a practice ballot in Oyo. These are preliminary observer allegations and reported incidents, not findings of criminal guilt or proof of a wider scheme. Police records, INEC incident reports and responses from the affected officials are needed."
+    },
+    {
+      "type": "heading",
+      "text": "What remains unresolved"
+    },
+    {
+      "type": "list",
+      "items": [
+        "INEC's full national technical audit and written response to Yiaga's 453-polling-unit and 47-Registration-Area discrepancies",
+        "Dated official polling-unit and Registration-Area master lists, IReV backend exports, code tables and a documented reconciliation",
+        "A complete results-upload log for the presidential, senatorial and House mock exercises, including denominators, failures, retries and timestamps",
+        "BVAS inventory, device-level fault logs, network records, technical support response times and corrective actions",
+        "The complete signed Yiaga preliminary statement and final observer report, including the sample design and any later revisions",
+        "Police and INEC records, plus right-of-reply, for the reported vote-inducement and Oyo ballot-tearing incidents"
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "A successful mock proves only that the workflows tested worked under those test conditions. It does not prove that every polling unit, network, collation centre or election-day contingency will work in January 2027."
+    },
+    {
+      "type": "paragraph",
+      "text": "As at the 29 November 2026 research cut-off, preliminary independent-observer findings are public, but no consolidated INEC national technical report or reconciliation of the geographic-data discrepancies was located. The Chairman's positive assessment at a visited site is not a substitute for that report. Sabi therefore records the exercise as completed with preliminary issues identified, not as a pass/fail verdict on the 2027 election system."
     }
   ],
   "sources": [
@@ -284,6 +331,36 @@ export const currentAffairsArticles:StarterArticle[]=[
       "publisher": "Daily Post",
       "publishedAt": "2026-11-26",
       "url": "https://dailypost.ng/2026/11/26/inec-security-agencies-move-to-strengthen-collaboration-ahead-of-2027-elections/"
+    },
+    {
+      "title": "Press Statement: Nationwide Mock Accreditation Activation",
+      "publisher": "Yiaga Africa",
+      "publishedAt": "2026-11-27",
+      "url": "https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation"
+    },
+    {
+      "title": "Yiaga Africa flags BVAS glitches, delays, vote-buying in INEC mock election",
+      "publisher": "TheCable",
+      "publishedAt": "2026-11-29",
+      "url": "https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/"
+    },
+    {
+      "title": "Mock Accreditation: Yiaga Africa Questions INEC’s Preparedness As BVAS Glitches, Data Discrepancies Emerge",
+      "publisher": "Channels Television",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/"
+    },
+    {
+      "title": "INEC Mock Election Scorecard: Low turnouts, poor awareness, BVAS glitches mar exercise",
+      "publisher": "Vanguard",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.vanguardngr.com/2026/11/inec-mock-election-scorecard-12-results-uploaded-low-turnouts-bvas-issues-in-ondo/"
+    },
+    {
+      "title": "INEC’s November 28 Mock Accreditation: Polling-Unit List and Test",
+      "publisher": "Okay News",
+      "publishedAt": "2026-11-13",
+      "url": "https://www.okaynews.com/inec-november-28-2026-mock-vote-explainer/"
     }
   ]
 },
