@@ -1,6 +1,6 @@
 # Sabi research evidence register
 
-**Research cut-off:** 26 November 2026  
+**Research cut-off:** 29 November 2026  
 **Purpose:** source-linked evidence queue for Sabi editors. This is not a scorecard and does not authorise automatic publication.
 
 ## 1A. Initial state-impact benchmark and promise-ledger references
@@ -572,3 +572,79 @@ No post-exercise performance report was located at the 08:50 WAT cut-off. The mo
 Sources:
 - Vanguard, 28 Nov 2026: https://www.vanguardngr.com/2026/11/inec-tests-bvas-result-portal-today/
 - Daily Post, 26 Nov 2026: https://dailypost.ng/2026/11/26/inec-security-agencies-move-to-strengthen-collaboration-ahead-of-2027-elections/
+
+
+## 1J. 29 November 2026 — INEC mock exercise: post-exercise evidence and denominator reconciliation
+
+### What changed since the pre-exercise snapshot
+
+The 28 November nationwide mock accreditation/result-upload exercise has now taken place. The earlier 28 November 08:50 WAT note above remains a dated pre-exercise snapshot; its statement that no post-exercise report had yet been located was accurate at that time and is superseded by this section.
+
+Yiaga Africa said before the exercise that it would deploy 347 trained citizen observers and 60 data clerks, using its Process and Results Verification for Transparency (PRVT) methodology and Election Results Analysis Dashboard (ERAD 2.0). Its preliminary post-exercise findings, reported by Channels Television on 28 November and TheCable on 29 November, cover 300 sampled polling units. Yiaga said BVAS functioned optimally in most of the observed units, while identifying operational, technological and procedural problems. The observer sample is not a census of every selected polling unit; findings are preliminary. The signed post-exercise statement itself was not located in Yiaga's public press archive by this access cut-off.
+
+### Selected polling-unit list: 20-unit difference established
+
+INEC's 17 November exercise announcement says the test would cover two polling units in each of 8,838 Registration Areas. The arithmetic is 2 × 8,838 = 17,676.
+
+The updated official 803-page polling-unit PDF ends at serial number 17,656 on its final page. This confirms a 20-unit difference between the announced design arithmetic and the final serial number in the published list. It matches Vanguard's 23 November report of 17,656, while Punch and Channels reported 17,676 based on the announced design. The reason for the 20-unit difference is not established. Possible explanations must not be guessed: obtain INEC's reconciled final list, any scope change, and a written explanation of whether every Registration Area was meant to contribute exactly two selected units. This is a discrepancy in the selected test list, not proof that 20 units are missing from the national polling-unit register or that any area was deliberately excluded.
+
+### Post-exercise observer findings — attributed, not independently verified
+
+Yiaga's preliminary statement, as reproduced by Channels Television (28 November) and TheCable (29 November), reports:
+- Only 36% of observed polling units had commenced by 9:30 a.m.; 64% by 10:00 a.m.
+- Accreditation took 1–2 minutes in 68% of observed units, 3–5 minutes in 27%, and 6–10 minutes in 4%. The percentages total 99% because of rounding.
+- A BVAS malfunction at Gumbi/Wajake Yar Abba, Wamakko LGA, Sokoto State, reportedly halted accreditation for about an hour; operations resumed after the device's MTN SIM was replaced with an Airtel SIM.
+- A separate device malfunction was reported at a polling unit in Ijero, Ekiti State. Yiaga said one of two devices malfunctioned and that 512 registered voters were assigned to it; this is not a count of voters who actually turned up.
+- In Tsanyawa LGA, Kano State, a presiding officer reportedly directed observers to an INEC office instead of scanning and uploading the practice result at the polling unit. Whether a later upload occurred remains unclear.
+- Some officials reportedly relied on personal mobile-phone hotspots for connectivity.
+- Yiaga reported alleged ₦3,000 payments to voters in Ibeno, Akwa Ibom, and at Akwanga Central School; an alleged attempt to influence a presiding officer to inflate figures in Ibeno, which the officer reportedly rejected; and an arrest after a person tore a practice ballot in Oyo.
+
+These are attributed observer reports and allegations. They are not findings of criminal guilt, proof of a coordinated scheme, or a national estimate of prevalence. Seek the full signed statement, observer incident forms, police records, INEC records and responses from the affected officials before any verdict or legal characterisation.
+
+### IReV geography: separate 47-RA and 453-PU discrepancies
+
+Yiaga reported that INEC's stated total was 177,299 polling units while IReV listed 176,846, a difference of 453. Separately, it said the mock was designed to cover 8,838 Registration Areas while the IReV backend contained 8,791, a shortfall of 47. Yiaga also reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue.
+
+The 453-polling-unit and 47-Registration-Area counts are distinct; do not assume one explains the other. The raw IReV export, official master lists, code tables, backend configuration log and INEC's written reconciliation have not been reviewed. Do not infer deliberate exclusion or manipulation.
+
+### Upload counter: public snapshots do not reconcile
+
+Vanguard's 28 November report says approximately 1,995 of 17,614 expected presidential mock results had been uploaded by 3:09:11 p.m., with the portal showing 11.33% more than 30 minutes after the scheduled 2:30 p.m. close.
+
+The search-indexed INEC Election Results Sheet Viewing Module, accessed 29 November, displayed three mock contests, 17,704 expected results for each (53,112 total), and two uploads overall: one presidential, one senatorial and zero House of Representatives. The presidential detail page displayed 1 of 17,704. Direct access to these INEC pages returned HTTP 403 during this review, and the indexed snapshot did not expose a reliable timestamp. It may be stale, reflect a different stage, or use a different definition of expected/complete results.
+
+The 17,614 and 17,704 denominators differ by 90. Vanguard's 1,995 presidential uploads and the indexed INEC page's one upload also differ sharply. No final upload rate is published. Obtain a timestamped official export, database refresh time, expected-result definitions, successful/failed/retried submission logs and an INEC explanation before reconciling the counts.
+
+### INEC's counter-position and limits
+
+Vanguard reported on 28 November that INEC Chairman Joash Amupitan described turnout and conduct as impressive while visiting a site in Jos. This is a statement about a visited location, not a nationwide technical audit. Vanguard also reported low turnout in parts of Lagos, Katsina, Abia and Bayelsa and BVAS difficulties in Ondo. These observations can coexist and should not be collapsed into a single pass/fail verdict.
+
+No consolidated INEC national technical report or written response to Yiaga's 47-RA and 453-PU findings was located by 29 November. A successful mock can demonstrate that some workflows functioned under test conditions; it cannot establish that every polling unit, network, collation centre or election-day contingency will work in January 2027.
+
+### Research leads and required records
+
+1. **Selected-unit denominator:** obtain the reconciled 17,656/17,676 list and explanation for the 20-unit difference.
+2. **IReV geography:** obtain dated 177,299 and 176,846 polling-unit master lists, the 8,838/8,791 Registration Area configuration, full codes and backend logs.
+3. **Upload counters:** obtain a common timestamped export for all three mock contests and definitions of expected, uploaded, completed, failed and retried submissions.
+4. **Device and network faults:** obtain BVAS inventory, serial-level fault logs, network records, support tickets and corrective-action register.
+5. **Observer report:** obtain Yiaga's complete signed preliminary statement and final report, including sampling design, incident forms and any corrections.
+6. **Reported inducement/interference:** obtain police and INEC incident records and responses; do not infer guilt from observer allegations or an arrest alone.
+
+### New Sabi research-queue payloads
+
+The code-based research seed catalogue adds three Sabi-origin research leads:
+- Yiaga's reported 47-Registration-Area IReV configuration gap and separate 453-polling-unit discrepancy.
+- The 20-unit difference between INEC's stated design arithmetic and the final serial number in its updated selected-unit PDF.
+- The conflicting public upload counters and expected-result denominators.
+
+The public fact-check archive and code-based queue payloads were searched for exact and related duplicates. One related pre-existing INEC validation-assurance lead was found; the new entries cover distinct post-exercise data. Private Firestore claims were not read or modified, so insertion into the live private queue is not confirmed.
+
+Sources accessed 29 November 2026:
+- INEC exercise announcement, published 17 November 2026: https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise
+- INEC updated selected-unit PDF, 803 pages; final serial 17,656: https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf
+- Yiaga Africa pre-exercise observer deployment statement, 27 November 2026: https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation
+- Channels Television, post-exercise Yiaga findings, 28 November 2026: https://www.channelstv.com/2026/11/28/mock-accreditation-yiaga-africa-questions-inecs-preparedness-as-bvas-glitches-data-discrepancies-emerge/
+- TheCable, post-exercise Yiaga findings, 29 November 2026: https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/
+- Vanguard, upload snapshot and state observations, 28 November 2026: https://www.vanguardngr.com/2026/11/inec-mock-election-scorecard-12-results-uploaded-low-turnouts-bvas-issues-in-ondo/
+- INEC Election Results Sheet Viewing Module, indexed snapshot accessed 29 November 2026 (direct fetch blocked): https://cvr.inecnigeria.org/the_election_results/
+- INEC presidential mock detail, indexed snapshot accessed 29 November 2026 (direct fetch blocked): https://cvr.inecnigeria.org/the_election_results/viewElection/3018
