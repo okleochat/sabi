@@ -1006,5 +1006,120 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "originLabel": "Sabi newsroom research",
   "alertStatus": "not_applicable",
   "seedVersion": 1
+},
+{
+  "id": "sabi-research-inec-mock-selected-pu-count-2026-11-28",
+  "claim": "INEC said the mock would cover two polling units in each of 8,838 Registration Areas, implying 17,676 units; the updated official selected-unit PDF ends at serial number 17,656.",
+  "claimType": "statistics",
+  "assessmentType": "Official mock-exercise denominator / polling-unit list reconciliation",
+  "subject": "INEC",
+  "subjectKey": "inec",
+  "subjectType": "public-agency",
+  "impact": "negative",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "Sabi newsroom comparison of INEC’s 17 November 2026 exercise announcement and the Commission’s updated 803-page polling-unit PDF, accessed 29 November 2026. This is a comparison of two primary records, not a verbatim statement by one speaker.",
+  "context": "INEC’s stated design of two selected units in each of 8,838 Registration Areas implies 17,676. The final serial number in the updated official PDF is 17,656. The cause of the 20-unit difference has not been explained.",
+  "sourceUrl": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+  "supportingUrls": [
+    "https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf",
+    "https://www.vanguardngr.com/2026/11/mock-accreditation-inec-publishes-17656-selected-pus-across-36-states-fct/amp/",
+    "https://punchng.com/inec-selects-17676-polling-units-for-mock-bvas-exercise/"
+  ],
+  "researchNotes": "Sabi newsroom research update, accessed 29 November 2026. INEC’s exercise announcement says two polling units in each of 8,838 Registration Areas; 2 × 8,838 = 17,676. The updated official 803-page PDF is sequentially numbered and its final listed entry is serial 17,656 (page 803, final page). Vanguard reported 17,656 on 23 November; Punch and Channels reported 17,676 based on the design arithmetic. The primary list's final serial confirms a 20-unit difference from the stated design. A full row-by-row automated audit was not possible in this run, so do not claim the reason or identify specific missing units. Obtain INEC's signed final list count, any revised scope/RA denominator, a list of removed or omitted entries, and an explanation of whether every Registration Area was meant to have exactly two selected units. Do not describe this as missing polling units from the national register or intentional exclusion without evidence.",
+  "reviewSummary": "The 20-unit discrepancy between INEC’s stated design arithmetic (17,676) and the final serial number in its updated selected-unit PDF (17,656) is established by the two official records. The reason is unresolved; no verdict is assigned.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "INEC sets 28th November, 2026 for nationwide mock accreditation exercise",
+      "publisher": "INEC, 17 November 2026",
+      "url": "https://www.inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise",
+      "sourceType": "official-exercise-announcement"
+    },
+    {
+      "title": "PUs for Nationwide Mock Exercise (Updated)",
+      "publisher": "INEC, updated PDF accessed 29 November 2026",
+      "url": "https://www.inecnigeria.org/documents/uploads/2026/11/6170edfd-8b68-4134-8c00-810987ac3330-pus-for-nationwide-mock-exercise-updated-1-selected-pus.pdf",
+      "sourceType": "official-polling-unit-list"
+    },
+    {
+      "title": "Mock accreditation: INEC publishes 17,656 selected PUs across 36 states, FCT",
+      "publisher": "Vanguard, 23 November 2026",
+      "url": "https://www.vanguardngr.com/2026/11/mock-accreditation-inec-publishes-17656-selected-pus-across-36-states-fct/amp/",
+      "sourceType": "independent-reporting"
+    },
+    {
+      "title": "INEC selects 17,676 polling units for mock BVAS exercise",
+      "publisher": "Punch, 24 November 2026",
+      "url": "https://punchng.com/inec-selects-17676-polling-units-for-mock-bvas-exercise/",
+      "sourceType": "independent-reporting"
+    }
+  ],
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:16:00.000Z",
+  "updatedAt": "2026-11-29T08:16:00.000Z",
+  "submittedAt": "2026-11-29T08:16:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-inec-mock-upload-counter-reconciliation-2026-11-28",
+  "claim": "Vanguard reported 1,995 of 17,614 expected presidential mock results uploaded by 3:09:11 p.m. on 28 November, while INEC’s indexed results module accessed on 29 November showed one presidential upload against 17,704 expected.",
+  "claimType": "statistics",
+  "assessmentType": "IReV public module upload-counter reconciliation",
+  "subject": "INEC",
+  "subjectKey": "inec",
+  "subjectType": "public-agency",
+  "impact": "negative",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "Sabi newsroom comparison of Vanguard’s 28 November 2026 report and the search-indexed INEC Election Results Sheet Viewing Module accessed 29 November 2026. This is a comparison of two public data snapshots, not a verbatim statement by one speaker.",
+  "context": "Vanguard reported a 11.33% presidential mock upload rate using 17,614 as the expected denominator at 3:09:11 p.m. on 28 November. INEC’s indexed module snapshot lists 17,704 expected for the presidential mock and one uploaded result, and two uploads across all three mock contests. The module's snapshot timestamp is not exposed and direct page access returned 403 during this review.",
+  "sourceUrl": "https://cvr.inecnigeria.org/the_election_results/",
+  "supportingUrls": [
+    "https://cvr.inecnigeria.org/the_election_results/viewElection/3018",
+    "https://cvr.inecnigeria.org/the_election_results/viewElection/3019",
+    "https://cvr.inecnigeria.org/the_election_results/viewElection/3020",
+    "https://www.vanguardngr.com/2026/11/inec-mock-election-scorecard-12-results-uploaded-low-turnouts-bvas-issues-in-ondo/"
+  ],
+  "researchNotes": "Sabi newsroom research lead, accessed 29 November 2026. Vanguard’s 28 November report says approximately 1,995 of 17,614 expected presidential mock results had been uploaded by 3:09:11 p.m., with the page showing 11.33%. The search-indexed INEC results module page accessed on 29 November lists three mock contests, 17,704 expected for each (53,112 total), and two uploads overall: one presidential, one senatorial and zero House of Representatives. The presidential detail page similarly shows 1/17,704. The direct INEC pages returned 403 when opened, and the indexed snapshot exposes no timestamp; it may be stale, refreshed at a different time, or use a different definition of expected/complete result. The 17,614 and 17,704 denominators differ by 90, and the one-versus-1,995 presidential upload counts are not reconciled. Do not publish either as the final national upload rate or assume data manipulation. Request timestamped API exports, database refresh time, expected-result definitions, successful/failed/retried submission logs, and INEC’s explanation of the different denominators and counters. Compare the full three-contest totals only after INEC provides a common timestamp and metric.",
+  "reviewSummary": "Two public snapshots report materially different expected denominators and presidential upload counts. The INEC module could not be directly fetched and its indexed snapshot has no timestamp, so the discrepancy is a research lead rather than a verified failure or verdict.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Election Results Sheet Viewing Module",
+      "publisher": "INEC, indexed snapshot accessed 29 November 2026",
+      "url": "https://cvr.inecnigeria.org/the_election_results/",
+      "sourceType": "official-public-data-snapshot"
+    },
+    {
+      "title": "2026 Nationwide Presidential Mock Exercise — Result Sheets",
+      "publisher": "INEC, indexed snapshot accessed 29 November 2026",
+      "url": "https://cvr.inecnigeria.org/the_election_results/viewElection/3018",
+      "sourceType": "official-public-data-snapshot"
+    },
+    {
+      "title": "INEC Mock Election Scorecard: 12% results uploaded, low turnouts, BVAS issues in Ondo",
+      "publisher": "Vanguard, 28 November 2026",
+      "url": "https://www.vanguardngr.com/2026/11/inec-mock-election-scorecard-12-results-uploaded-low-turnouts-bvas-issues-in-ondo/",
+      "sourceType": "independent-reporting"
+    }
+  ],
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:17:00.000Z",
+  "updatedAt": "2026-11-29T08:17:00.000Z",
+  "submittedAt": "2026-11-29T08:17:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
 }
 ];
