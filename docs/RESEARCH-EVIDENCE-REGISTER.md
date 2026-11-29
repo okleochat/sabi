@@ -770,3 +770,23 @@ Sources accessed 29 November 2026:
 - Premium Times, Enugu 260 PHCs and completion status, 25 April 2026: https://www.premiumtimesng.com/news/more-news/874607-were-spending-n24-billion-for-260-new-phcs-in-enugu-official.html
 - OpenPolls Africa, Nigeria 2027 poll catalogue, last updated 15 November: https://openpolls.africa/polls
 - National Assembly profile, Godswill Akpabio: https://nass.gov.ng/mps/single/149
+
+
+## 29 November 2026 — INEC disavows NEIS candidate-linked mock figures
+
+A new PUNCH report published at 7:30 pm on 29 November quotes INEC Chief Press Secretary and Media Adviser Adedayo Oketola as saying that neis.ng was not affiliated with, authorised by or connected to INEC, and that the candidate-linked figures displayed on the site were false and misleading. INEC said its own 28 November mock exercise did not feature real political parties or candidates; it used pseudo names on dummy ballot papers and was designed to test technology, processes and logistics rather than produce candidate results.
+
+This is a material correction to reports and social posts that described Peter Obi as leading or winning an “INEC mock election”. The figures being circulated were from a separate NEIS platform simulation. NEIS's own website states that it is independent of INEC and that INEC declares official results. Pen Agency News reports that NEIS described its own 28 November event as a dynamically changing stress test of its infrastructure, not an endorsement of a candidate or party. NEIS's simulation is not actual votes, a representative opinion poll, candidate vote intention or an official result. Sabi must not import its leaderboard into polling data or use it to generate rankings or win probabilities.
+
+The primary INEC Sunday statement was not located directly in the Commission's press-release archive during this run. PUNCH quotes the statement and names the spokesperson; INEC's official 17 November announcement independently confirms that the planned 28 November exercise was a mock accreditation and electronic-result-transmission test. The NEIS website independently confirms its non-INEC status. Before public publication, retrieve the original INEC statement or verified social post and retain a copy in the evidence pack.
+
+A related claim by Deputy Speaker Benjamin Kalu was also recorded: PUNCH paraphrased him as saying Tinubu had done much for the South-East, citing infrastructure projects and the establishment of the South East Development Commission. This is an evaluative performance claim, not a vote-intention measure. Verify the SEDC Act, board, appropriations, released funds, delivered projects and completion records separately. Tinubu's statement that “all the political heavyweights” in the South-East supported him is also recorded as an attributed, overbroad assertion; no exhaustive list or definition of “heavyweights” was provided.
+
+Sources:
+- PUNCH, INEC disowns neis.ng, 29 November 2026: https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/
+- INEC, official mock accreditation announcement, 17 November 2026: https://inecnigeria.org/press/inec-sets-28th-november-2026-for-nationwide-mock-accreditation-exercise
+- NEIS, official website and independence disclaimer: https://neis.ng/
+- Pen Agency News, NEIS simulation details and disclaimer: https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/
+- PUNCH, Tinubu and South-East rally statements, 29 November 2026: https://punchng.com/opposition-parties-no-longer-exist-tinubu/
+- TheCable, all five South-East governors at the airport reception, 28 November 2026: https://www.thecable.ng/all-five-south-east-governors-welcome-tinubu-to-enugu-for-apc-campaign-rally/
+- Abia State Government Chief Press Secretary, Otti's airport reception and return to Abia, 28 November 2026: https://abiaradiostations.com.ng/news/governor-alex-c-otti-wife-join-south-east-governors-to-receive-president-tinubu-in-enugu/
