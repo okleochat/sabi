@@ -247,7 +247,7 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "The claim that INEC had never responded to the earlier allegation needs qualification. On 5 November, INEC Deputy Director of Information and Publicity Wilfred Osilama Ifogah told Trust TV that changes in affected electoral areas were linked to court judgments restoring constituencies in Kogi, Benue and Delta, requiring corresponding adjustments to wards and polling units. He denied that the exercise was secret and said details would follow internal processes. TheStar reported that he did not confirm the 453 figure or identify the affected units. INEC's public notices reported 22 restored State constituencies in June and four more in August, but no official polling-unit/Registration-Area crosswalk ties those orders to all 453 records. A 9 November Mundx Analytics comparison of INEC's public CVR portal with an August 10 baseline counted 177,299 unique polling-unit records, including 453 newly present portal IDs, all in Delta: Warri North 175, Warri South 97 and Warri South-West 181. It found 29 additional Registration-Area codes (8,838 versus 8,809) and no missing baseline polling-unit IDs. Mundx says 'added' describes a snapshot difference, not a confirmed creation date; its baseline is a community-maintained snapshot, not an INEC-issued bulk release. INEC's current overview page still displays 176,846 polling units and 8,809 Registration Areas. The comparison corroborates a portal-data difference but does not establish when or why the records were added or prove secret creation. No written INEC reconciliation of the 28 November mock findings or response to ADC's 29 November 14-day demand was located."
+      "text": "The claim that INEC had never responded to the earlier allegation needs qualification. On 5 November, INEC Deputy Director of Information and Publicity Wilfred Osilama Ifogah told Trust TV that changes in affected electoral areas were linked to court judgments restoring constituencies in Kogi, Benue and Delta, requiring corresponding adjustments to wards and polling units. He denied that the exercise was secret and said details would follow internal processes. TheStar reported that he did not confirm the 453 figure or identify the affected units. INEC's public notices reported 22 restored State constituencies in June and four more in August, but no official polling-unit/Registration-Area crosswalk ties those orders to all 453 records. A 9 November Mundx Analytics comparison of INEC's public CVR portal with an August 10 baseline counted 177,299 unique polling-unit records, including 453 newly present portal IDs, all in Delta: Warri North 175, Warri South 97 and Warri South-West 181. It found 29 additional unique ward/Registration-Area codes (8,838 versus 8,809), 1,584 existing records with changes to names, wards, LGAs or codes (including 366 code changes), and no missing baseline polling-unit IDs. The report also records 8,839 ward entries representing 8,838 unique codes, including one known empty duplicate entry in Benue. Mundx says 'added' describes a snapshot difference, not a confirmed creation date; its baseline is a community-maintained snapshot, not an INEC-issued bulk release. INEC's current overview page still displays 176,846 polling units and 8,809 Registration Areas. The comparison corroborates a portal-data difference but does not establish when or why the records were added or prove secret creation. No written INEC reconciliation of the 28 November mock findings or response to ADC's 29 November 14-day demand was located."
     },
     {
       "type": "paragraph",
@@ -438,7 +438,13 @@ export const currentAffairsArticles:StarterArticle[]=[
       "title": "INEC Announces Restoration of Constituencies in Delta, Kogi",
       "publisher": "INEC statement reported by THISDAY",
       "publishedAt": "2026-08-15",
-      "url": "https://www.thisdaylive.com/2026/08/15/inec-announces-restoration-of-constituencies-in-delta-kogi/"
+      "url": "https://www.inecnigeria.org/press/restoration-of-constituencies-in-delta-and-kogi-states"
+    },
+    {
+      "title": "Press Releases & Speeches — Restoration of Constituencies in Delta and Kogi States",
+      "publisher": "INEC, 14 August 2026",
+      "publishedAt": "2026-08-14",
+      "url": "https://www.inecnigeria.org/press/restoration-of-constituencies-in-delta-and-kogi-states"
     },
     {
       "title": "Polling Units Directory",
