@@ -185,15 +185,11 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "The exercise is intended to test BVAS functionality, accreditation procedures and the electronic upload of test data to the INEC Result Viewing Portal (IReV). It is not a contest between candidates and cannot produce a winner or an election result. INEC has asked registered voters in the selected units to participate so the Commission can observe the process under simulated conditions.
+      "text": "The exercise is intended to test BVAS functionality, accreditation procedures and the electronic upload of test data to the INEC Result Viewing Portal (IReV). It is not a contest between candidates and cannot produce a winner or an election result. INEC has asked registered voters in the selected units to participate so the Commission can observe the process under simulated conditions."
     },
     {
       "type": "paragraph",
       "text": "A separate candidate-linked leaderboard circulated from the Nigeria Election Intelligence System (NEIS) was also misattributed online to INEC's mock. INEC spokesperson Adedayo Oketola, in a Sunday statement reported by PUNCH and Tribune, said neis.ng was not affiliated with or authorised by the Commission and that INEC's own mock used pseudonyms rather than real political parties or candidates. NEIS's own website says it is independent of INEC and that INEC alone declares official results; Pen Agency News describes NEIS's 28 November exercise as a dynamically changing technology stress test, not an endorsement. Its simulated figures are not INEC results, actual votes, a representative opinion poll or evidence of candidate support. The original INEC Sunday statement was not located directly in the Commission's press archive, so the disavowal remains an attributed statement reported by media."
-    },
-    {
-      "type": "paragraph",
-      "text": ""
     },
     {
       "type": "paragraph",
@@ -243,15 +239,11 @@ export const currentAffairsArticles:StarterArticle[]=[
     },
     {
       "type": "paragraph",
-      "text": "Yiaga identified two separate geographic-data discrepancies. It said INEC's official figure of 177,299 polling units differed from the 176,846 listed on IReV, a gap of 453. It also said the exercise was designed to cover 8,838 Registration Areas but the IReV backend contained 8,791, a shortfall of 47. Yiaga further reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue. The 453-polling-unit and 47-Registration-Area figures are not interchangeable; Sabi has not independently reconciled either against INEC's master lists or backend export.
+      "text": "Yiaga identified two separate geographic-data discrepancies. It said INEC's official figure of 177,299 polling units differed from the 176,846 listed on IReV, a gap of 453. It also said the exercise was designed to cover 8,838 Registration Areas but the IReV backend contained 8,791, a shortfall of 47. Yiaga further reported that 18 existing Registration Areas across 11 states and 29 additional areas in Delta were not reflected, and that Oju and Ohimini LGA codes appeared interchanged in Benue. The 453-polling-unit and 47-Registration-Area figures are not interchangeable; Sabi has not independently reconciled either against INEC's master lists or backend export."
     },
     {
       "type": "paragraph",
       "text": "On 29 November, ADC National Publicity Secretary Bolaji Abdullahi cited the reported 453-polling-unit difference and 47-Registration-Area shortfall, gave INEC 14 days to reconcile and publish the records, and said the findings supported ADC's earlier allegation that INEC secretly created new polling units without informing political parties. The numerical discrepancy does not establish that allegation of deliberate creation or concealment. The underlying INEC master lists, timestamped IReV export and original ADC statement have not been independently reviewed, and no written INEC response to the 14-day demand was located. The party's allegation is therefore recorded separately from Yiaga's preliminary numerical observation."
-    },
-    {
-      "type": "paragraph",
-      "text": ""
     },
     {
       "type": "paragraph",
