@@ -161,7 +161,7 @@ export const currentAffairsArticles:StarterArticle[]=[
   "id": "inec-nationwide-mock-accreditation-2026-11-28",
   "slug": "inec-nationwide-mock-accreditation-2026-11-28",
   "title": "INEC's nationwide mock: what the BVAS test can—and cannot—prove",
-  "summary": "The official selected-unit PDF ends 20 entries below INEC’s stated design arithmetic. Yiaga’s preliminary review found BVAS faults and a 47-area IReV gap; public upload counters still conflict and need INEC reconciliation.",
+  "summary": "The official selected-unit PDF's final serial is 20 below INEC’s stated design arithmetic. Yiaga’s preliminary review found BVAS faults and a 47-area IReV gap; public upload counters still conflict and need INEC reconciliation.",
   "category": "Election administration",
   "label": "ELECTION READINESS / 29 NOV 2026",
   "author": "The Sabi Desk",
