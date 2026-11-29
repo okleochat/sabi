@@ -74,7 +74,16 @@ const subjectAliases: Record<string, { key: string; label: string; type: string 
   "osun government": { key: "osun-state-government", label: "Osun State Government", type: "public-agency" },
   "joash amupitan": { key: "joash-amupitan", label: "Joash Amupitan", type: "public-official" },
   "inec chairman amupitan": { key: "joash-amupitan", label: "Joash Amupitan", type: "public-official" },
-  "yiaga africa": { key: "yiaga-africa", label: "Yiaga Africa", type: "civil-society-organisation" }
+  "yiaga africa": { key: "yiaga-africa", label: "Yiaga Africa", type: "civil-society-organisation" },
+  "coalition for democracy": { key: "opposition-coalition-2027", label: "Coalition for Democracy", type: "political-coalition" },
+  "peoples democratic party": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "people\u0027s democratic party": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "pdp": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "sunday steve karimi": { key: "sunday-steve-karimi", label: "Sunday Steve Karimi", type: "elected-official" },
+  "senator sunday karimi": { key: "sunday-steve-karimi", label: "Sunday Steve Karimi", type: "elected-official" },
+  "nscdc jigawa state command": { key: "nscdc-jigawa-state-command", label: "Nigeria Security and Civil Defence Corps, Jigawa State Command", type: "public-agency" },
+  "nigeria security and civil defence corps": { key: "nscdc", label: "Nigeria Security and Civil Defence Corps", type: "public-agency" },
+  "nscdc": { key: "nscdc", label: "Nigeria Security and Civil Defence Corps", type: "public-agency" }
 };
 
 export function resolveClaimSubject(value: unknown, preferredType = ""): { subject: string; subjectKey: string; subjectType: string } {
