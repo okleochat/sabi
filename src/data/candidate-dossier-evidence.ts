@@ -68,7 +68,45 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
       {title:"INEC's 31 October final presidential list",publisher:"Independent National Electoral Commission",url:"https://inecnigeria.org/documents/uploads/2026/10/b5af9099-864c-4d5e-924d-e1a2c771c529-final-list-presidential.pdf",position:"The list names Atiku Abubakar and Rotimi Amaechi for ADC. It predates the 5 November judgment; the continued presence of the PDF on INEC's website is not a post-judgment determination of the nomination's legal status.",publishedAt:"2026-10-31"}
     ],
     disputeStatusNote:"The 5 November Federal High Court judgment set aside the David Mark-led ADC leadership process and actions taken under it. Reuters described the ruling as voiding Atiku's nomination; ADC's lawyer argued that Atiku was not expressly named in the operative orders. ADC filed an appeal and sought interim restraint. On 19 November, Arise News quoted an unnamed senior INEC source saying a Notice of Appeal and Stay of Execution were subsisting, but the report did not publish the order or identify its scope. INEC's 31 October candidate list still names Atiku and Rotimi Amaechi, but it predates the judgment and cannot settle the later dispute. The earlier note saying no stay had been located is corrected: a media report of a stay exists, but the order itself has not been independently verified. Obtain the certified judgment, notice of appeal, stay order, Court of Appeal docket and formal INEC decision. No final appellate merits judgment was located by 28 November.",
-    checkedAt:"2026-11-28",sourceUrl:tracker,manifestoSourceUrl:manifestos,
+    recentDevelopments:[
+      {
+        "id": "atiku-kogi-road-promise-2026-11-24",
+        "date": "2026-11-24",
+        "speaker": "Atiku Abubakar",
+        "wording": "The Kabba to Egbe road cannot remain an endless promise. We will complete it and make travel and trade easier for the communities along its route.",
+        "context": "Kogi campaign rally. This is a future pledge; no route scope, funding, responsible authority or deadline was published.",
+        "impact": "positive",
+        "status": "Campaign pledge; feasibility and delivery not assessed",
+        "publisher": "THISDAY",
+        "title": "Atiku to Kogi: You Will Be Seen and Heard Under My Administration",
+        "url": "https://www.thisdaylive.com/2026/11/25/atiku-to-kogi-you-will-be-seen-and-heard-under-my-administration-if-you-elect-me/"
+      },
+      {
+        "id": "shettima-atiku-six-state-claim-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "Vice-President Kashim Shettima",
+        "wording": "My brother Atiku Abubakar, he has so far visited six states in the Federation. He has not visited one state in Southern Nigeria. He has concentrated purely in the North.",
+        "context": "Enugu APC rally. Five states are documented in reports located; a sixth is not identified. No Southern-state visit was found by 28 November, but the full official itinerary is unavailable.",
+        "impact": "negative",
+        "status": "Attributed itinerary claim; six-state total unconfirmed, Southern-state absence provisionally supported",
+        "publisher": "Vanguard",
+        "title": "Atiku, Obi relying on regional support to win election, Shettima says",
+        "url": "https://www.vanguardngr.com/2026/11/atiku-obi-relying-on-regional-support-to-win-election-shettima-says/"
+      },
+      {
+        "id": "shettima-atiku-motive-allegation-2026-11-28",
+        "date": "2026-11-28",
+        "speaker": "Vice-President Kashim Shettima",
+        "wording": "Atiku Abubakar was not in the 2027 contest to win, but was in it principally to make money and foment mischief after losing the election.",
+        "context": "Enugu APC rally. This is an accusation about private motive; the report supplies no evidence of intent.",
+        "impact": "negative",
+        "status": "Attributed political allegation; no evidence offered, no truth verdict",
+        "publisher": "PUNCH",
+        "title": "2027: Atiku, Obi not contesting to win, says Shettima",
+        "url": "https://punchng.com/2027-atiku-obi-not-contesting-to-win-says-shettima/"
+      }
+    ],
+    checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:manifestos,
   },
   sdp:{
     reviewedRecords:12,documentedCampaignEvents:6,financeRecords:0,activityStatus:"records-listed",
@@ -135,9 +173,11 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
       {id:"obi-10000-phcs-40000-classroom-blocks-2026-11-20",date:"2026-11-20",speaker:"Peter Obi",wording:"Establish 10,000 primary healthcare centres and construct 40,000 primary school blocks nationwide if elected.",context:"Onitsha town-hall pledge. No costed implementation plan, site schedule, staffing plan or procurement programme was located in the reports reviewed.",impact:"positive",status:"Campaign pledge; feasibility and delivery not assessed",publisher:"PUNCH / TheCable",title:"Obi promises 10,000 PHCs, 40,000 classroom blocks",url:"https://www.thecable.ng/obi-promises-construction-of-10000-phcs-40000-classroom-blocks-nationwide-if-elected-president/"},
 
       {id:"ok-movement-withdrawal-2026-11-27",date:"2026-11-27",speaker:"John Ozyl Ughulu, National Director-General of the OK Movement",wording:"Following this development, the National Leadership of the OK Movement has resolved to officially discontinue all campaign, mobilisation and operational support for the NDC Party, effective immediately.",context:"Ughulu said the group had been informed that Obi and NDC had ended their relationship with it. He claimed ward, local-government and state structures were withdrawn; membership, leadership authority and scale have not been independently verified.",impact:"unclear",status:"Group statement; organisational authority disputed",publisher:"PUNCH / The Sun",title:"OK Movement faction withdraws support for Obi, NDC",url:"https://punchng.com/ok-movement-faction-withdraws-support-for-obi-ndc/",supportingSources:[{publisher:"The Sun",title:"2027: OK Movement announces withdrawal of support for Obi, Kwankwaso, NDC",url:"https://thesun.ng/2027-ok-movement-announces-withdrawal-of-support-for-obi-kwankwaso-ndc/"}]},
-      {id:"ndc-rebuttal-ok-movement-2026-11-27",date:"2026-11-27",speaker:"Osa Director, NDC National Publicity Secretary",wording:"There are several rogue elements masquerading as members of the OK Movement. The real OK Movement leadership and members are still supporting Peter Obi and the NDC.",context:"The NDC rejected Ughulu's authority to speak for the movement. Peter Obi's spokesman Idris Zekeri separately said the campaign did not recognise Ughulu's group and identified the Obidient and Kwankwasiyya movements as recognised support organisations.",impact:"neutral",status:"Party rebuttal; competing organisational claims unresolved",publisher:"PUNCH",title:"OK Movement faction withdraws support for Obi, NDC",url:"https://punchng.com/ok-movement-faction-withdraws-support-for-obi-ndc/"}
+      {id:"ndc-rebuttal-ok-movement-2026-11-27",date:"2026-11-27",speaker:"Osa Director, NDC National Publicity Secretary",wording:"There are several rogue elements masquerading as members of the OK Movement. The real OK Movement leadership and members are still supporting Peter Obi and the NDC.",context:"The NDC rejected Ughulu's authority to speak for the movement. Peter Obi's spokesman Idris Zekeri separately said the campaign did not recognise Ughulu's group and identified the Obidient and Kwankwasiyya movements as recognised support organisations.",impact:"neutral",status:"Party rebuttal; competing organisational claims unresolved",publisher:"PUNCH",title:"OK Movement faction withdraws support for Obi, NDC",url:"https://punchng.com/ok-movement-faction-withdraws-support-for-obi-ndc/"},
+      {"id":"shettima-obi-17-state-claim-2026-11-28","date":"2026-11-28","speaker":"Vice-President Kashim Shettima","wording":"My friend, Peter Gregory Obi, he has visited 17 states of the federation so far. He has visited all the states of the South-East. He has visited all the states of the South-South except Rivers. He has visited one state in Northern Nigeria, Kaduna, and he went only to Lagos in the South-West.","context":"Enugu APC rally. Public activity lists reviewed document multiple states but not a complete official itinerary; the 17-state count remains unverified.","impact":"negative","status":"Attributed itinerary claim; complete campaign register needed","publisher":"NewsCentral TV / Vanguard","title":"Shettima: Obi Visited 17 States, Atiku Only Six","url":"https://newscentraltv.com/my-father-atiku-has-not-visited-one-southern-state-shettima/"},
+      {"id":"shettima-obi-motive-allegation-2026-11-28","date":"2026-11-28","speaker":"Vice-President Kashim Shettima","wording":"Peter Obi was not in the 2027 contest to win, but was in it principally to make money and foment mischief after losing the election.","context":"Enugu APC rally. This is an allegation about private motive; the reports provide no supporting evidence.","impact":"negative","status":"Attributed political allegation; no evidence offered, no truth verdict","publisher":"PUNCH","title":"2027: Atiku, Obi not contesting to win, says Shettima","url":"https://punchng.com/2027-atiku-obi-not-contesting-to-win-says-shettima/"}
     ],
-    checkedAt,sourceUrl:tracker,manifestoSourceUrl:manifestos,
+    checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:manifestos,
   },
   nrm:{
     reviewedRecords:3,documentedCampaignEvents:2,financeRecords:0,activityStatus:"records-listed",
@@ -275,9 +315,12 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
             "url": "https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en"
           }
         ]
-      }
+      },
+      {"id":"tinubu-opposition-parties-rhetoric-2026-11-28","date":"2026-11-28","speaker":"President Bola Ahmed Tinubu","wording":"The other parties, they don't exist, they don't have plans, they don't know the road.","context":"Enugu APC rally. The remark is political rhetoric; a literal reading conflicts with INEC's multi-party candidate list, but the intended meaning may be political irrelevance.","impact":"negative","status":"Attributed campaign rhetoric; intended meaning ambiguous","publisher":"PUNCH","title":"Opposition parties no longer exist – Tinubu","url":"https://punchng.com/opposition-parties-no-longer-exist-tinubu/"},
+      {"id":"uzodimma-regional-endorsement-2026-11-28","date":"2026-11-28","speaker":"Hope Uzodimma, Governor of Imo State","wording":"We have resolved that the entire South-East and indeed Ndigbo will vote massively for President Bola Ahmed Tinubu.","context":"Uzodimma said he was speaking on behalf of South-East governors. A signed resolution or individual confirmation from all five governors was not located; Otti had previously said Uzodimma could not speak for everyone and left before the rally.","impact":"positive","status":"Regional endorsement asserted; scope and authority unresolved, not a voter-intention measure","publisher":"PUNCH / Enugu State Government","title":"Opposition parties no longer exist – Tinubu","url":"https://punchng.com/opposition-parties-no-longer-exist-tinubu/"},
+      {"id":"akpabio-southeast-eight-year-assurance-2026-11-28","date":"2026-11-28","speaker":"Senate President Godswill Akpabio","wording":"When it is the turn of Ndigbo, Nigeria will support the South-East for eight years.","context":"Enugu APC rally. A political assurance about a hypothetical future presidency; no constitutional guarantee or binding party agreement was identified.","impact":"positive","status":"Attributed political assurance; not a legally enforceable guarantee","publisher":"Enugu State Government","title":"Gov Mbah Leads 'Enugu Declaration' as S'East Backs Tinubu's Re-election","url":"https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"}
     ],
-    checkedAt,sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
+    checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
   },
   app:{
     reviewedRecords:2,documentedCampaignEvents:0,financeRecords:0,activityStatus:"records-listed",
