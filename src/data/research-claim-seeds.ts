@@ -2455,7 +2455,7 @@ export const starterResearchClaims: Array<Record<string, any>> = [
 },
   {
   "id": "sabi-research-wike-ahoada-road-contract-and-delivery-2026-11-29",
-  "claim": "Wike said his administration engaged Julius Berger for the Ahoada-Omoku and Emohua-Kalabari road projects, financed them through Rivers State internally generated revenue, completed the first phase of Ahoada-Omoku Road and awarded the second phase to reach Omoku.",
+  "claim": "Wike said his administration engaged Julius Berger for the Ahoada-Omoku and Emohua-Kalabari roads, financed the projects through Rivers State internally generated revenue, completed the first Ahoada-Omoku phase and awarded the second phase; he said the agreement was ₦5 billion per month for 14 months and that the contractor received ₦70 billion.",
   "claimType": "public-statement",
   "assessmentType": "Former-governor infrastructure delivery and financing claim",
   "subject": "Nyesom Wike",
@@ -2463,14 +2463,14 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "subjectType": "public-official",
   "impact": "positive",
   "claimSource": "Nyesom Wike, FCT Minister and former Rivers State Governor, at a Rainbow Coalition town hall in Ahoada East, Rivers State, 29 November 2026; reported by Tribune and Independent.",
-  "context": "Wike challenged Amaechi to identify projects delivered for the Ekpeye people and cited his own administration's road and education projects. Tribune reported his direct quote: “I did not bring a political contractor. I brought Julius Berger. I completed the first phase and awarded the second phase to get to Omoku.” Financing through IGR is reported as a paraphrase, not a direct quotation.",
-  "sourceUrl": "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/",
+  "context": "Wike challenged Amaechi to identify projects delivered for the Ekpeye people and cited his own administration's road and education projects. Independent reported his direct quote: “I did not bring a political contractor. I brought Julius Berger. I completed the first phase and awarded the second phase to get to Omoku. I gave it to Julius Berger.” He also said: “I signed an agreement with Julius Berger to collect N5 billion every month from our IGR. The contract had 14 months completion period and in that 14 months, the contractor got N70 billion.”",
+  "sourceUrl": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
   "supportingUrls": [
     "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
     "https://newsfocusng.com/2027-wike-dares-amaechi-to-name-projects-executed-in-ahoada-east-faults-his-record-as-rivers-governor/"
   ],
-  "researchNotes": "The event and quotation are reported by Tribune and Independent, but no original video/transcript, contract award, project scope, phase-completion certificate, payment schedule, IGR ledger or independent engineering verification was located. Obtain Rivers State procurement and budget records, Julius Berger contract disclosures, payment vouchers, project milestones and site evidence. Distinguish the Ahoada-Omoku project from the separate Emohua-Kalabari Road. No verdict is assigned.",
-  "reviewSummary": "Wike's road-delivery and financing claims are recorded as attributed statements. Contract, funding, completion and scope evidence remains outstanding; no verdict is assigned.",
+  "researchNotes": "The event and quotation are reported by Independent and Tribune, but no original video/transcript, contract award, project scope, phase-completion certificate, payment schedule, IGR ledger or independent engineering verification was located. The arithmetic is internally consistent: ₦5 billion per month × 14 months = ₦70 billion. That confirms only the multiplication, not that the contract was signed, paid in full or completed as described. Obtain Rivers State procurement and budget records, Julius Berger contract disclosures, payment vouchers, project milestones and site evidence. Distinguish the Ahoada-Omoku project from the separate Emohua-Kalabari Road. No verdict is assigned.",
+  "reviewSummary": "Wike's road-delivery and financing claims are recorded as attributed statements. The ₦5bn × 14-month arithmetic equals ₦70bn, but contract, payment, funding, completion and scope evidence remains outstanding; no verdict is assigned.",
   "evidence": [
     {
       "title": "2027: Show your record in Rivers, Wike dares Amaechi",
