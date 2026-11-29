@@ -1132,4 +1132,209 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "alertStatus": "not_applicable",
   "seedVersion": 1
 }
+,
+{
+  "id": "sabi-research-tinubu-eastern-gas-pipeline-2026-11-28",
+  "claim": "President Bola Ahmed Tinubu said: “The Eastern gas pipeline will work.”",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "President Bola Ahmed Tinubu at the APC Presidential Campaign Rally in Enugu, 28 November 2026, as transcribed in the State House press release signed by Bayo Onanuga.",
+  "context": "The statement was made during the 2027 campaign rally. The State House release does not identify a project number, route, funding package or whether this is the same initiative as the South-East gas distribution network announced by SEDC and project partners in October.",
+  "sourceUrl": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+  "supportingUrls": [
+    "https://www.thecable.ng/tinubu-approves-eastern-gas-pipeline-rail-line/",
+    "https://www.thisdaylive.com/2026/10/29/fg-to-begin-execution-of-south-easts-400km-gas-pipeline-project/"
+  ],
+  "researchNotes": "Sabi-origin research lead; not a verdict. The State House wording is “The Eastern gas pipeline will work.” TheCable described the announcement as an approval, but the official release does not say that a new approval was issued. THISDAY reported that an investment agreement for a 400-kilometre South-East gas distribution network was signed on 27 October 2026; the initial phase was estimated at US$100 million and SEDC committed US$3 million. The project promoter said procurement had begun, financing was moving towards financial close, construction was intended to start in Q1 2027 and first gas was projected for Q2 2028, subject to requirements. It is not established that this is the same project referred to at the rally. Obtain the signed investment agreement, route map, environmental and community approvals, financing-close notice, procurement award, funding commitments and a formal statement identifying the project. Do not describe a pipeline as operating or construction as complete.",
+  "reviewSummary": "The President's statement is confirmed, but the exact project, approval status, financing and construction status are not reconciled. No truth verdict is assigned.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+      "publisher": "The State House, 28 November 2026",
+      "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+      "sourceType": "primary-presidential-statement"
+    },
+    {
+      "title": "FG to begin execution of South-East's 400km gas pipeline project",
+      "publisher": "THISDAY, 29 October 2026",
+      "url": "https://www.thisdaylive.com/2026/10/29/fg-to-begin-execution-of-south-easts-400km-gas-pipeline-project/",
+      "sourceType": "project-promoter-statements-reported"
+    },
+    {
+      "title": "Tinubu approves Eastern gas pipeline, rail line",
+      "publisher": "TheCable, 28 November 2026",
+      "url": "https://www.thecable.ng/tinubu-approves-eastern-gas-pipeline-rail-line/",
+      "sourceType": "independent-reporting"
+    }
+  ],
+  "state": "South-East",
+  "contact": "",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:49:00.000Z",
+  "submittedAt": "2026-11-29T08:49:00.000Z",
+  "updatedAt": "2026-11-29T08:49:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-tinubu-eastern-rail-line-status-2026-11-28",
+  "claim": "The State House said President Tinubu described the Eastern Nigerian rail line as under construction and said the Federal Government was working with Enugu Governor Peter Mbah to advance it.",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "claimSource": "The State House press release on the APC Presidential Campaign Rally in Enugu, 28 November 2026.",
+  "context": "The statement concerns an unspecified Eastern Nigerian rail project. The release does not identify the alignment, gauge, contract, contractor, funding source or section said to be under construction.",
+  "sourceUrl": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+  "supportingUrls": [
+    "https://nrc.gov.ng/eastern-district/",
+    "https://businessday.ng/news/article/eastern-rail-line-may-be-ready-before-2027-nrc-md/",
+    "https://dailypost.ng/2025/07/09/nigerian-government-begins-reconstruction-of-eastern-rail-line/"
+  ],
+  "researchNotes": "Sabi-origin research lead; not a verdict. The Nigerian Railway Corporation's Eastern District page identifies a narrow-gauge network serving Enugu, Port Harcourt, Aba and Umuahia. In April 2025, NRC Managing Director Kayode Opeifa said plans existed for work on the Port Harcourt–Onne and Aba–Enugu sections but gave no timeline because of weather and funding. In July 2025, the Eastern District manager said trains were operating between Port Harcourt and Aba while work from Aba through Umuahia to Enugu had been suspended. These are dated 2025 status reports and do not establish the position in November 2026. Obtain the current project definition, contract and contractor, 2026 budget and releases, progress certificates, site reports and a section-by-section timetable. Do not infer that the entire Eastern corridor is under construction from a general campaign statement.",
+  "reviewSummary": "The State House attribution is confirmed; current section-by-section construction status is not. The project scope is unspecified and no truth verdict is assigned.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+      "publisher": "The State House, 28 November 2026",
+      "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+      "sourceType": "primary-presidential-statement"
+    },
+    {
+      "title": "Eastern District — routes and stations",
+      "publisher": "Nigerian Railway Corporation",
+      "url": "https://nrc.gov.ng/eastern-district/",
+      "sourceType": "official-route-description"
+    },
+    {
+      "title": "Eastern rail line may be ready before 2027 — NRC MD",
+      "publisher": "BusinessDay, 18 April 2025",
+      "url": "https://businessday.ng/news/article/eastern-rail-line-may-be-ready-before-2027-nrc-md/",
+      "sourceType": "reported-NRC-management-statement"
+    },
+    {
+      "title": "Nigerian government begins reconstruction of Eastern rail line",
+      "publisher": "Daily Post, 9 July 2025",
+      "url": "https://dailypost.ng/2025/07/09/nigerian-government-begins-reconstruction-of-eastern-rail-line/",
+      "sourceType": "reported-NRC-district-statement"
+    }
+  ],
+  "state": "South-East",
+  "contact": "",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:49:00.000Z",
+  "submittedAt": "2026-11-29T08:49:00.000Z",
+  "updatedAt": "2026-11-29T08:49:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-tinubu-farmer-interest-free-loans-2026-11-28",
+  "claim": "President Bola Ahmed Tinubu told farmers: “They will receive money; interest-free loans. We will relieve them of the burden of famine.”",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "standard",
+  "claimSource": "President Bola Ahmed Tinubu at the APC Presidential Campaign Rally in Enugu, 28 November 2026, as transcribed in the State House press release.",
+  "context": "A forward-looking campaign promise to farmers. The statement does not name a scheme or distinguish a new programme from existing agricultural credit initiatives.",
+  "sourceUrl": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+  "supportingUrls": [],
+  "researchNotes": "Sabi-origin research lead; not a verdict. The State House release confirms the words but gives no programme name, target beneficiaries, loan size, eligibility, repayment conditions, collateral policy, delivery institution, budget, application route or disbursement timetable. Compare the pledge with existing federal agricultural-credit programmes and obtain the relevant ministry, Bank of Agriculture, CBN or other implementing-agency records before describing a new scheme as launched or funded.",
+  "reviewSummary": "The pledge is attributable, but there are no published programme terms or disbursement records in the material reviewed. No truth verdict is assigned.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "Tinubu pledges investment in youth, power, agriculture, supports Eastern gas pipeline, rail line",
+      "publisher": "The State House, 28 November 2026",
+      "url": "https://statehouse.gov.ng/tinubu-pledges-investment-in-youth-power-agriculture-supports-eastern-gas-pipeline-rail-line/",
+      "sourceType": "primary-presidential-statement"
+    }
+  ],
+  "state": "National",
+  "contact": "",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T08:49:00.000Z",
+  "submittedAt": "2026-11-29T08:49:00.000Z",
+  "updatedAt": "2026-11-29T08:49:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+{
+  "id": "sabi-research-tinubu-bioenergy-implementation-2026-11-28",
+  "claim": "President Bola Ahmed Tinubu said: “I expect the Commission to translate Nigeria's membership of the Partnership into investments, new industries and more affordable energy for Nigerians.”",
+  "claimType": "public-statement",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-tinubu",
+  "subjectType": "elected-official",
+  "impact": "positive",
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "standard",
+  "claimSource": "President Bola Ahmed Tinubu, State House statement welcoming Nigeria's admission to the Global Bioenergy Partnership, 28 November 2026.",
+  "context": "A forward-looking expectation attached to Nigeria's Partner Country status in the Global Bioenergy Partnership. Membership was confirmed by FAO; the statement does not give a domestic plant target, budget or deadline.",
+  "sourceUrl": "https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/",
+  "supportingUrls": [
+    "https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en",
+    "https://guardian.ng/news/fec-approves-revised-national-biotechnology-policy-targets-global-bio-economy/"
+  ],
+  "researchNotes": "Sabi-origin research lead; not a verdict. FAO's 10 November 2026 report says GBEP partners welcomed Nigeria, previously an Observer, as a Partner at the 32nd Steering Committee meeting on 5 November; the current FAO partners page lists Nigeria among the Partners. The State House says FEC approved the Nigeria Bioenergy Partnership Strategic Plan and directs the Energy Commission to work with private investors, while protecting food security. No full approved plan, costed implementation schedule, project sites, production targets, private-investment agreements, feedstock rules or verified domestic biofuel output were located. Seek those records and track measurable energy, employment, farmer-income, land-use and food-security outcomes. Do not treat membership or the President's expectation as proof of lower energy prices or operating plants.",
+  "reviewSummary": "Nigeria's GBEP Partner status is verified by FAO. The domestic investment, plant, jobs and affordability outcomes remain future expectations without published targets or implementation evidence.",
+  "findings": "",
+  "verdict": "",
+  "evidence": [
+    {
+      "title": "President Tinubu welcomes Nigeria's admission into Global Bioenergy Partnership, tasks Energy Commission on local biofuel production",
+      "publisher": "The State House, 28 November 2026",
+      "url": "https://statehouse.gov.ng/president-tinubu-welcomes-nigerias-admission-into-global-bioenergy-partnership-tasks-energy-commission-on-local-biofuel-production/",
+      "sourceType": "primary-presidential-statement"
+    },
+    {
+      "title": "Twenty years of working together for sustainable bioenergy: FAO hosts GBEP members to reflect on past work and plan future projects",
+      "publisher": "FAO, 10 November 2026",
+      "url": "https://www.fao.org/in-action/global-bioenergy-partnership/news-and-events/news/news-detail/twenty-years-of-working-together-for-sustainable-bioenergy--fao-hosts-gbep-members-to-reflect-on-past-work-and-plan-future-projects/en",
+      "sourceType": "international-organisation-record"
+    },
+    {
+      "title": "FEC approves revised national biotechnology policy, targets global bio-economy",
+      "publisher": "The Guardian, 20 August 2026",
+      "url": "https://guardian.ng/news/fec-approves-revised-national-biotechnology-policy-targets-global-bio-economy/",
+      "sourceType": "reported-FEC-decision"
+    }
+  ],
+  "state": "National",
+  "contact": "",
+  "isTimeSensitive": false,
+  "createdAt": "2026-11-29T08:49:00.000Z",
+  "submittedAt": "2026-11-29T08:49:00.000Z",
+  "updatedAt": "2026-11-29T08:49:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+}
 ];
