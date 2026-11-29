@@ -106,6 +106,74 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
         "url": "https://punchng.com/2027-atiku-obi-not-contesting-to-win-says-shettima/"
       },
       {id:"opposition-summit-atiku-2026-11-29",date:"2026-11-29",speaker:"Salihu Moh Lukman, Head of the Coalition Secretariat, in an interview with The Nation",wording:"Lukman said the coalition expected all invited delegates: “Very, very, very, very, very. All of them. All of them.” He also said formal step-down declarations were not part of the scheduled proceedings.",context:"The Nation named Atiku Abubakar among five presidential flagbearers expected at the 30 November Abuja summit and said participating party and presidential-campaign representatives would sign three cooperation instruments. Lukman said: “Why don’t you wait? We can’t determine what they are going to talk about there? We don’t dictate to them.” This is a reported programme clarification, not proof of a final common ticket or candidate withdrawal. Attendance and signatures remain pending.",impact:"neutral",status:"Summit programme reported; candidate attendance and signatures pending 30 November; no formal step-down agenda reported",publisher:"The Nation",title:"Opposition Summit: Lukman keeps mum on consensus candidate",url:"https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/",supportingSources:[{publisher:"BusinessDay",title:"Opposition coalition to adopt 3 key documents at Monday summit",url:"https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/"}]}
+,
+      {
+        "id": "wike-atiku-33-year-ambition-2026-11-26",
+        "date": "2026-11-26",
+        "speaker": "Nyesom Wike, FCT Minister",
+        "wording": "Atiku is 80 years old today. Atiku started running for president at the age of 47. Thirty-three years ago, he started running for president. From the age of 47 to 80 years, one man has been running for president every four years.",
+        "context": "Wike made the remarks at a Rainbow Coalition town hall in Okrika, Rivers State. He listed Atiku's presidential bids/primary attempts from 1993 through 2027. The 1993 episode was an SDP primary, not a general-election candidacy; the 'every four years' phrasing omits the 1993–2003 gap. This is a verified political criticism, not a Sabi verdict.",
+        "impact": "negative",
+        "status": "Attributed political criticism verified; chronology wording under research; no truth verdict",
+        "publisher": "Voice of Nigeria",
+        "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
+        "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+        "supportingSources": [
+          {
+            "publisher": "TheCable",
+            "title": "REWIND: In 1993, Atiku supported Muslim-Muslim ticket when he wanted to be Abiola’s running mate",
+            "url": "https://www.thecable.ng/rewind-in-1993-atiku-supported-muslim-muslim-ticket-when-he-wanted-to-be-abiolas-running-mate/"
+          }
+        ]
+      },
+      {
+        "id": "wike-atiku-101-privatisation-claim-2026-11-26",
+        "date": "2026-11-26",
+        "speaker": "Nyesom Wike, FCT Minister",
+        "wording": "He was vice-president under Obasanjo. He was in charge of every company under privatisation. Ask me about Ajaokuta and the others; which one today can you say is standing? He sold all the companies, 101 companies.",
+        "context": "Okrika Rainbow Coalition town hall. Wike criticised Atiku's role in the National Council on Privatisation. The claim about 101 companies and the division of responsibility between NCP and BPE is under review; it is not an established finding.",
+        "impact": "negative",
+        "status": "Attributed allegation verified; transaction count and role allocation unresolved",
+        "publisher": "Voice of Nigeria",
+        "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
+        "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+        "supportingSources": [
+          {
+            "publisher": "Bureau of Public Enterprises",
+            "title": "FG Generates N1tn from Sale of Public Assets",
+            "url": "https://www.bpe.gov.ng/fg-generates-n1tn-from-sale-of-public-assets/"
+          },
+          {
+            "publisher": "Vanguard",
+            "title": "BPE privatises 149 firms",
+            "url": "https://www.vanguardngr.com/2010/05/bpe-privatises-149-firms/"
+          }
+        ]
+      },
+      {
+        "id": "wike-amaechi-project-spending-allegations-2026-11-26",
+        "date": "2026-11-26",
+        "speaker": "Nyesom Wike, FCT Minister",
+        "wording": "Wike alleged that Amaechi's administration spent $10 million on mosquito control and fumigation, $39 million on the proposed 1,000-bed Justice Adolphus Karibi-Whyte Specialist Hospital without laying a foundation, and ₦68 billion on the Rivers State monorail.",
+        "context": "Okrika Rainbow Coalition town hall. These are allegations by a political opponent; no contract, payment, audit or completion record was presented in the report. Similar figures were repeated at later events and remain in Sabi's private research queue.",
+        "impact": "negative",
+        "status": "Attributed allegations verified as statements; underlying spending and project delivery unverified",
+        "publisher": "Voice of Nigeria",
+        "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
+        "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+        "supportingSources": [
+          {
+            "publisher": "PUNCH",
+            "title": "Wike urges INEC to sanction Amaechi over Tinubu remarks",
+            "url": "https://punchng.com/wike-urges-inec-to-sanction-amaechi-over-tinubu-supporters-remarks/"
+          },
+          {
+            "publisher": "Channels Television",
+            "title": "Alliance with Tinubu has benefited Rivers, must continue beyond 2027 — Wike",
+            "url": "https://www.channelstv.com/2026/11/23/alliance-with-tinubu-has-benefited-rivers-must-continue-beyond-2027-wike/"
+          }
+        ]
+      }
     ],
     checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:manifestos,
   },
@@ -331,6 +399,31 @@ export const candidateDossierEvidence:Record<string,CandidateDossierEvidence> = 
       {"id":"akpabio-southeast-eight-year-assurance-2026-11-28","date":"2026-11-28","speaker":"Senate President Godswill Akpabio","wording":"When it is the turn of Ndigbo, Nigeria will support the South-East for eight years.","context":"Enugu APC rally. A political assurance about a hypothetical future presidency; no constitutional guarantee or binding party agreement was identified.","impact":"positive","status":"Attributed political assurance; not a legally enforceable guarantee","publisher":"Enugu State Government","title":"Gov Mbah Leads 'Enugu Declaration' as S'East Backs Tinubu's Re-election","url":"https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"},
       {"id":"tinubu-all-southeast-heavyweights-2026-11-28","date":"2026-11-28","speaker":"President Bola Ahmed Tinubu","wording":"Tinubu said all the political heavyweights in the South-East were on his side and supporting the APC.","context":"PUNCH reported that he named Orji Kalu, Arthur Eze, Anyim Pius Anyim and Deputy Speaker Benjamin Kalu. The phrase 'all political heavyweights' is undefined; attendance at the airport or rally is not proof of endorsement.","impact":"positive","status":"Attributed statement; scope unverified and no exhaustive list supplied","publisher":"PUNCH","title":"Opposition parties no longer exist – Tinubu","url":"https://punchng.com/opposition-parties-no-longer-exist-tinubu/"},
       {"id":"kalu-tinubu-southeast-performance-claim-2026-11-28","date":"2026-11-28","speaker":"Benjamin Kalu, Deputy Speaker of the House of Representatives","wording":"Kalu said Tinubu had done much for the South-East, citing infrastructure projects and the establishment of the South East Development Commission.","context":"PUNCH paraphrased Kalu's remarks at the Enugu rally. Verify the SEDC's legal establishment separately from its funding and delivered projects; this is not evidence of regional voter preference.","impact":"positive","status":"Reported paraphrase; infrastructure and SEDC delivery require separate evidence","publisher":"PUNCH","title":"Opposition parties no longer exist – Tinubu","url":"https://punchng.com/opposition-parties-no-longer-exist-tinubu/"}
+,
+      {
+        "id": "ahoada-monarchs-endorsement-2026-11-29",
+        "date": "2026-11-29",
+        "speaker": "King Noble Friday Uwoh, Supreme Monarch of the Ancient Ahoada Kingdom IV",
+        "wording": "On behalf of my kingdom and the Ekpeye people of Ahoada East, we are assuring you that whatever be your wish, we will work with you.",
+        "context": "The monarch pledged support for Tinubu's re-election and Kingsley Chinda's governorship ambition during Wike's palace visit in Ahoada East. This is an attributed endorsement by one traditional ruler, not a representative poll or evidence of the preference of every resident.",
+        "impact": "positive",
+        "status": "Public endorsement verified as a statement; not a voter-preference measure",
+        "publisher": "Independent",
+        "title": "Ahoada Monarchs Back Tinubu, Chinda for 2027, Pledge Support For Wike",
+        "url": "https://independent.ng/ahoada-monarchs-back-tinubu-chinda-for-2027-pledge-support-for-wike/",
+        "supportingSources": [
+          {
+            "publisher": "Tribune Online",
+            "title": "2027: Wike visits Ahoada Kingdom, seeks royal blessings for Tinubu, Rainbow Coalition candidates",
+            "url": "https://tribuneonlineng.com/2027-wike-visits-ahoada-kingdom-seeks-royal-blessings-for-tinubu-rainbow-coalition-candidates/"
+          },
+          {
+            "publisher": "ThisTimes",
+            "title": "2027: Rivers Traditional Rulers Back Tinubu, Chinda, Assure Wike Of Total Support",
+            "url": "https://www.thistimes.com.ng/2026/11/29/2027-rivers-traditional-rulers-back-tinubu-chinda-assure-wike-of-total-support/"
+          }
+        ]
+      }
     ],
     checkedAt:"2026-11-29",sourceUrl:tracker,manifestoSourceUrl:"https://www.apc.com.ng/apc-2027-manifesto.pdf",
   },
