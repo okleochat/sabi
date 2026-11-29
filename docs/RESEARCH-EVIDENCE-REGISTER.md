@@ -790,3 +790,70 @@ Sources:
 - PUNCH, Tinubu and South-East rally statements, 29 November 2026: https://punchng.com/opposition-parties-no-longer-exist-tinubu/
 - TheCable, all five South-East governors at the airport reception, 28 November 2026: https://www.thecable.ng/all-five-south-east-governors-welcome-tinubu-to-enugu-for-apc-campaign-rally/
 - Abia State Government Chief Press Secretary, Otti's airport reception and return to Abia, 28 November 2026: https://abiaradiostations.com.ng/news/governor-alex-c-otti-wife-join-south-east-governors-to-receive-president-tinubu-in-enugu/
+
+
+## 29 November 2026 — post-run developments and private research queue
+
+### INEC mock: ADC's 453-polling-unit allegation
+
+On 29 November, ADC National Publicity Secretary Bolaji Abdullahi said the party's review of Yiaga Africa's preliminary findings showed 176,846 polling units on IReV against INEC's stated 177,299, a difference of 453. He gave INEC 14 days to publish a reconciled register and said: “This finding supports our earlier allegation that INEC secretly created new polling units without informing political parties. When we first raised the issue, the commission failed to respond.” Daily Post reports the statement and reproduces the quotation; Vanguard independently reports the demand. The original ADC release/recording was not located.
+
+The numerical difference is straightforward: 177,299 − 176,846 = 453. It does not establish the separate allegation of secret creation, concealment or deliberate manipulation. Yiaga's other finding—8,838 Registration Areas expected versus 8,791 configured, a difference of 47—is a different unit and must not be conflated with the 453 polling-unit count. The underlying INEC master lists, timestamped IReV export, configuration logs and code tables remain unavailable. No written INEC reconciliation or response to ADC's 14-day demand was located. The existing Yiaga discrepancy seed was updated; a separate private lead was added for ADC's allegation of intent. Both remain unproven and unpublished.
+
+Sources:
+- Daily Post, ADC gives INEC 14 days to explain 453 missing polling units, 29 November: https://dailypost.ng/2026/11/29/adc-gives-inec-14-days-to-explain-453-missing-polling-units-2/
+- Vanguard, Where are 453 polling units? ADC spokesman challenges INEC, 29 November: https://www.vanguardngr.com/2026/11/2027-where-are-453-polling-units-adc-spokesman-challenges-inec/
+- TheCable, Yiaga Africa flags BVAS glitches, delays, vote-buying in INEC mock election, 29 November: https://www.thecable.ng/yiaga-africa-flags-bvas-glitches-delays-vote-buying-in-inec-mock-election/
+- Yiaga Africa, pre-exercise methodology, 27 November: https://yiaga.org/news/press-statement-nationwide-mock-accreditation-activation
+
+### NEIS simulation: INEC disavowal
+
+PUNCH and Tribune reported on 29 November that INEC spokesperson Adedayo Oketola said neis.ng was not affiliated with or authorised by INEC, and that INEC's official mock used pseudonyms rather than real political parties or candidates. NEIS's own website states that it is independent of INEC; Pen Agency News described its 28 November activity as a changing technology stress test. The candidate-linked leaderboard is not an INEC result, actual votes, a representative opinion poll or a valid measure of candidate support. The original INEC Sunday statement was not located directly in the Commission's press archive or verified official social channel. The existing NEIS misattribution lead was updated with Tribune's report; no verdict has been published pending the primary statement.
+
+Sources:
+- PUNCH, INEC disowns neis.ng, 29 November: https://punchng.com/inec-disowns-website-warns-against-fake-mock-election-results/
+- Tribune Online, INEC disowns neis.ng, 29 November: https://tribuneonlineng.com/inec-disowns-neis-ng-warns-against-fake-mock-election-results/amp/
+- NEIS: https://neis.ng/
+- Pen Agency News, NEIS simulation report, 28 November: https://www.penagencynews.com/obi-leads-neis-mock-presidential-election-simulation/
+
+### 30 November opposition summit: membership and programme are contested
+
+The Nation's 29 November report says the Abuja summit is scheduled for 30 November and names five presidential flagbearers expected to attend and sign three cooperation instruments: Atiku Abubakar (ADC), Seyi Makinde (APM), Peter Obi (NDC), Donald Duke (PRP) and Prince Adewole Adebayo (SDP). It reports that the programme includes the National Covenant for Democratic Renewal, Framework for Opposition Unity and National Reform Programme. Coalition Secretariat head Salihu Moh Lukman said he expected all invited delegates, answering: “Very, very, very, very, very. All of them. All of them.” Asked whether candidates would be asked to step down for a consensus candidate, he replied: “Why don’t you wait? We can’t determine what they are going to talk about there? We don’t dictate to them.” The Nation interpreted this as indicating formal step-down declarations are not part of the scheduled proceedings. This does not rule out later negotiations or voluntary decisions.
+
+There is a material qualification: the PDP National Publicity Secretary, Jungudo Mohammed, said in a statement reported by PUNCH on 22 November that the party was not part of the coalition, would not attend and had not authorised anyone to represent it. PUNCH quotes the party as saying the individuals presented as its representatives were expelled former members whose leadership claims had suffered judicial defeats. The coalition's summit programme nevertheless lists Kabiru Tanimu Turaki as PDP National Chairman and refers to a PDP faction. The original PDP statement and the cited certified court orders have not been independently retrieved. The defensible description is that the coalition reports participation by a PDP faction while the party's National Publicity Secretary disputes that representation; do not describe the whole PDP as a confirmed member.
+
+The existing published research update sabi-research-opposition-unity-summit-november-2026 is a related record, not an exact duplicate of the PDP disavowal or Lukman's 29 November attendance expectation. The existing Makinde step-down allegation seed was updated with Lukman's programme clarification as counter-evidence. New private leads were added for the PDP's denial and the coalition's 100 per cent attendance expectation. Recheck the actual attendance, signatories, adopted texts, communiqué and any later candidate withdrawal after the summit; no common ticket is established as at this cutoff.
+
+Sources:
+- The Nation, Opposition Summit: Lukman keeps mum on consensus candidate, 29 November: https://thenationonlineng.net/opposition-summit-lukman-keeps-mum-on-consensus-candidate/
+- PUNCH, PDP rejects coalition link, threatens legal action, 22 November: https://punchng.com/pdp-rejects-coalition-link-threatens-legal-action/
+- Daily Post, We have not joined your coalition — PDP to Lukman, 21 November: https://dailypost.ng/2026/11/21/we-have-not-joined-your-coalition-pdp-to-lukman/
+- BusinessDay, Opposition coalition to adopt 3 key documents at Monday summit, 26 November: https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/
+
+### Kogi West: Senator Karimi's candidate-status and AI-image claims
+
+On 29 November, Senator Sunday Steve Karimi said he remained the “authentic, duly nominated and validly elected” APC candidate for Kogi West and said a circulating picture alleging a meeting with opposition figures was AI-generated. Independent Newspaper reports both statements and quotes him as saying: “I have not met the people in the picture for the last 12 years. The picture in circulation is AI-generated.”
+
+The candidate-status statement is in tension with a Federal High Court ruling reported on 5 November as nullifying Karimi's nomination and ordering APC to submit Samuel Bamidele Aro's name. The Guardian reports that Karimi said he would appeal; the official INEC Kogi candidate PDF still names Karimi but was published on 31 October, before the judgment. No appeal docket, stay order, appellate ruling or post-judgment INEC update was located in this scan. The claim is therefore a high-priority legal-status lead, not a verdict: obtain the certified judgment, appeal notice, interim/stay orders, APC compliance and current INEC position.
+
+The separate AI-image claim cannot be assessed because the image, original post, date and identities of the pictured people were not located. No forensic analysis or authenticated comparison was performed. Keep both leads private and unproven.
+
+Sources:
+- Independent Newspaper, Senator Karimi insists he remains authentic APC candidate, says viral pictures AI-generated, 29 November: https://independent.ng/senator-karimi-insists-he-remains-authentic-candidate-of-apc-says-viral-pictures-ai-generated/
+- The Guardian, Kogi West APC Ticket: Court rules for Aro as Karimi heads to appeal, 5 November: https://guardian.ng/news/kogi-west-apc-ticket-court-rules-for-aro-as-karimi-heads-to-appeal/
+- INEC, final Kogi senatorial candidate list, 31 October (predates the judgment): https://www.inecnigeria.org/documents/uploads/2026/10/d75b042d-95c0-49d8-b470-4244e736980a-final-list-kogi-senatorial-districts.pdf
+
+### Jigawa NSCDC: preliminary reprisal and mobilisation intelligence
+
+PUNCH reported on 26 November that NSCDC Jigawa PRO ASC Badaruddeen Tijjani attributed five deaths and six injuries in the Gurjiya Village attack to an incident under investigation. The spokesperson said preliminary investigation suggested a possible reprisal linked to an earlier confrontation and that reports of more than 100 camel riders allegedly mobilised remained under verification. The figure of 100-plus riders is not established fact. PUNCH dates the attack to early Wednesday 25 November while Channels describes it as about 1 a.m. Thursday 26 November; the exact incident date needs confirmation. The original signed NSCDC command statement, police incident log, hospital records and follow-up intelligence were not located. A private agency-claim lead was added; no blame or motive verdict is assigned.
+
+Sources:
+- PUNCH, Five killed, six injured in Jigawa attack, 26 November: https://punchng.com/five-killed-six-injured-in-jigawa-attack/
+- Channels Television, Five killed, six injured in attack on Jigawa community, 27 November: https://www.channelstv.com/2026/11/27/five-killed-six-injured-in-attack-on-jigawa-community/
+- The Nation, Five dead, six injured as suspected herdsmen attack Jigawa community, 26 November: https://thenationonlineng.net/five-dead-six-injured-as-suspected-herdsmen-attack-jigawa-community/
+
+### Polling-source review and duplicate check
+
+No new nationally representative candidate vote-intention poll was identified in this scan. The OpenPolls Nigeria 2027 catalogue still showed 15 November as its last update; NOIPolls' 13 November item measures governance approval, not candidate vote intention; Yiaga's 7 October NVIS 3.0 study has a separate population and question frame. NEIS is excluded from all poll and candidate-support series. Party preference, vote intention, favourability/approval and turnout intention remain separate; no candidate win probabilities, rankings or predictions were produced.
+
+Duplicate search covered the public fact-check.ts and approved-claim-factchecks.ts archives and the branch's claim-research-updates.ts, research-claim-seeds.ts and claim-discovery.ts payloads. No exact public fact-check duplicate was found for the new ADC intent allegation, PDP disavowal, Lukman attendance expectation, Karimi claims or NSCDC lead. Related records identified and retained rather than duplicated: the existing Yiaga 47-RA/453-PU seed, the NEIS misattribution seed, the Lere Olayinka/Makinde step-down seed, and the published opposition-unity summit update. Private Firestore claim payloads were not supplied or accessed; no assertion is made about private duplicates.
