@@ -2275,4 +2275,297 @@ export const starterResearchClaims: Array<Record<string, any>> = [
     "seedVersion": 1
   },
 
+  {
+  "id": "sabi-research-wike-atiku-33-year-presidential-ambition-2026-11-26",
+  "claim": "At a Rainbow Coalition town hall in Okrika, Nyesom Wike said Atiku Abubakar was 80, began pursuing the presidency at 47 in 1993, and had been seeking the office “every four years” for 33 years.",
+  "claimType": "public-statement",
+  "assessmentType": "Candidate chronology / political criticism",
+  "subject": "Atiku Abubakar",
+  "subjectKey": "atiku-abubakar",
+  "subjectType": "presidential-candidate",
+  "impact": "negative",
+  "claimSource": "Nyesom Wike, FCT Minister, at a Rainbow Coalition town hall in Okrika LGA, Rivers State, 26 November 2026; reported by Voice of Nigeria.",
+  "context": "Wike listed Atiku's presidential bids under the SDP in 1993, PDP in 2003 and 2011, AC in 2007, APC in 2015, and PDP in 2019 and 2023, and referred to a planned 2027 ADC bid. The quoted phrase is political criticism. It must distinguish party-primary attempts from general-election candidacies.",
+  "sourceUrl": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+  "supportingUrls": [
+    "https://www.thecable.ng/rewind-in-1993-atiku-supported-muslim-muslim-ticket-when-he-wanted-to-be-abiolas-running-mate/",
+    "https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-of-opposition-adcs-atiku-2027-election-2026-11-05/",
+    "https://tribuneonlineng.com/atiku-has-pursued-presidency-for-33-years-amaechi-mismanaged-rivers-funds-%E2%80%95-wike/"
+  ],
+  "researchNotes": "The VON report is the source for Wike's exact wording and the list of years. TheCable's 2022 review cites Atiku's autobiography and reports that he contested the SDP presidential primary in Adamawa in March 1993, reached the national convention and withdrew in support of Abiola; this was a party-primary contest, not a general-election presidential candidacy. Wike's phrase 'every four years' is not accurate if applied continuously from 1993: the listed interval from 1993 to 2003 is ten years, while the listed attempts from 2003 onward are four years apart. Verify the 2003 and 2011 entries as primary attempts rather than general-election candidacies, confirm Atiku's date of birth from an authoritative biography, and distinguish the 2027 nomination dispute from a completed candidacy. Do not include Wike's prediction that Atiku will lose; Sabi does not publish candidate predictions. No verdict is assigned.",
+  "reviewSummary": "Wike's statement is verified as an attributed political criticism. The 1993 attempt is documented as an SDP primary, and the 'every four years' wording omits the 1993–2003 gap. Full chronology and age records still require primary-source review; no verdict is assigned.",
+  "evidence": [
+    {
+      "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
+      "publisher": "Voice of Nigeria, 26 November 2026",
+      "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+      "sourceType": "reported-public-statement"
+    },
+    {
+      "title": "REWIND: In 1993, Atiku supported Muslim-Muslim ticket when he wanted to be Abiola’s running mate",
+      "publisher": "TheCable, 31 July 2022",
+      "url": "https://www.thecable.ng/rewind-in-1993-atiku-supported-muslim-muslim-ticket-when-he-wanted-to-be-abiolas-running-mate/",
+      "sourceType": "memoir-based-historical-account"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+  {
+  "id": "sabi-research-wike-atiku-101-privatised-enterprises-2026-11-26",
+  "claim": "Nyesom Wike said Atiku Abubakar was in charge of every company under the Obasanjo-era privatisation programme and that “He sold all the companies, 101 companies.”",
+  "claimType": "public-statement",
+  "assessmentType": "Historical public-enterprise privatisation claim",
+  "subject": "Atiku Abubakar",
+  "subjectKey": "atiku-abubakar",
+  "subjectType": "former-vice-president-and-presidential-candidate",
+  "impact": "negative",
+  "claimSource": "Nyesom Wike, FCT Minister, at a Rainbow Coalition town hall in Okrika LGA, Rivers State, 26 November 2026; reported by Voice of Nigeria.",
+  "context": "Wike was criticising Atiku's record as Vice-President and his role in the National Council on Privatisation during the Obasanjo administration. The statement combines a claim about institutional responsibility with a numerical assertion about enterprises sold.",
+  "sourceUrl": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+  "supportingUrls": [
+    "https://www.bpe.gov.ng/ncp-members/",
+    "https://www.bpe.gov.ng/fg-generates-n1tn-from-sale-of-public-assets/",
+    "https://www.vanguardngr.com/2010/05/bpe-privatises-149-firms/",
+    "https://assets.publishing.service.gov.uk/media/57a08d2240f0b64974001686/PrivatisationImpactFinalReport.pdf",
+    "https://nigeriareposit.nln.gov.ng/handle/20.500.14186/3028"
+  ],
+  "researchNotes": "Atiku chaired the National Council on Privatisation, but the Bureau of Public Enterprises served as the Council's secretariat and implemented the programme. The BPE's reported 2010 breakdown says 149 enterprises were privatised from 1999 to 2009: 40 in 1999–2004, 69 in 2005–2006, 39 in 2007–2008 and one in 2009. This aggregate covers a longer period than Atiku's vice-presidency and does not by itself prove or disprove the 101 figure. The 2000 BPE/NCP Privatisation Handbook and UK government evaluation provide historical institutional context, including Atiku's NCP chairmanship and BPE's operational role. Definitions differ across sales, share flotations, concessions, liquidations and commercialisations; obtain the original BPE transaction register, NCP minutes, dates, transaction types and list of 101 alleged assets. No transaction-by-transaction reconciliation or response from Atiku was located. No verdict is assigned.",
+  "reviewSummary": "Atiku's NCP leadership is supported by historical records, but Wike's claim that he personally sold 101 companies and was in charge of every company is not established by the sources reviewed. BPE's aggregate count uses a different time window and definitions. No verdict is assigned.",
+  "evidence": [
+    {
+      "title": "National Council on Privatisation Members",
+      "publisher": "Bureau of Public Enterprises",
+      "url": "https://www.bpe.gov.ng/ncp-members/",
+      "sourceType": "official-institutional-record-current-membership"
+    },
+    {
+      "title": "FG Generates N1tn from Sale of Public Assets",
+      "publisher": "Bureau of Public Enterprises, 13 July 2021",
+      "url": "https://www.bpe.gov.ng/fg-generates-n1tn-from-sale-of-public-assets/",
+      "sourceType": "official-agency-aggregate"
+    },
+    {
+      "title": "BPE privatises 149 firms",
+      "publisher": "Vanguard, 20 May 2010, reporting BPE Director-General",
+      "url": "https://www.vanguardngr.com/2010/05/bpe-privatises-149-firms/",
+      "sourceType": "reported-agency-statistics"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+  {
+  "id": "sabi-research-wike-amaechi-project-spending-allegations-2026-11-26",
+  "claim": "Wike alleged that the Amaechi administration spent $10 million on mosquito control and fumigation, $39 million on the proposed 1,000-bed Justice Adolphus Karibi-Whyte Specialist Hospital without laying a foundation, and ₦68 billion on the Rivers State monorail.",
+  "claimType": "public-allegation",
+  "assessmentType": "Former-governor public spending and project-delivery allegations",
+  "subject": "Rotimi Amaechi",
+  "subjectKey": "rotimi-amaechi",
+  "subjectType": "former-governor-and-presidential-running-mate",
+  "impact": "negative",
+  "claimSource": "Nyesom Wike, FCT Minister, at a Rainbow Coalition town hall in Okrika LGA, Rivers State, 26 November 2026; reported by Voice of Nigeria. Similar allegations were reported by PUNCH on 9 October and Channels Television on 23 November.",
+  "context": "Wike questioned the delivery and spending of three projects during Amaechi's 2007–2015 governorship. At a separate Ahoada East event on 29 November, Independent reported the mosquito-control amount as ₦14 billion rather than $10 million. The two amounts may be approximate currency equivalents but no exchange-rate date or conversion was supplied. The allegations are not findings of a court or audit.",
+  "sourceUrl": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+  "supportingUrls": [
+    "https://punchng.com/wike-urges-inec-to-sanction-amaechi-over-tinubu-supporters-remarks/",
+    "https://www.channelstv.com/2026/11/23/alliance-with-tinubu-has-benefited-rivers-must-continue-beyond-2027-wike/",
+    "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+    "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/"
+  ],
+  "researchNotes": "These are allegations by a political opponent, not established spending or delivery findings. PUNCH's 9 October report records Wike's earlier claims about $10m fumigation, ₦68bn monorail and a $308m gas-turbine transaction; Channels' 23 November report repeats the $39m hospital, $10m fumigation and ₦68bn monorail allegations; VON's 26 November report includes the hospital and monorail details; Independent's 29 November report describes the mosquito-control amount as ₦14bn. Do not silently treat $10m and ₦14bn as identical without recording the exchange rate and date. Obtain Rivers State budgets and audited accounts for 2007–2015, project-specific appropriation and payment records, procurement/contract files, hospital and monorail engineering reports, mosquito-control contract and completion evidence, the relevant judicial panel report and Amaechi's response. No verdict is assigned.",
+  "reviewSummary": "Wike's allegations are verified as statements, not as facts about expenditure or project delivery. Multiple reports repeat similar figures, but no primary financial or completion records have been reviewed. The mosquito-control amount varies between $10m and ₦14bn in reports. No verdict is assigned.",
+  "evidence": [
+    {
+      "title": "FCT Minister Challenges Atiku, Amaechi Over Their Records in Government",
+      "publisher": "Voice of Nigeria, 26 November 2026",
+      "url": "https://von.gov.ng/fct-minister-challenges-atiku-amaechi-over-their-records-in-government/",
+      "sourceType": "reported-public-allegation"
+    },
+    {
+      "title": "Wike urges INEC to sanction Amaechi over Tinubu remarks",
+      "publisher": "PUNCH, 9 October 2026",
+      "url": "https://punchng.com/wike-urges-inec-to-sanction-amaechi-over-tinubu-supporters-remarks/",
+      "sourceType": "earlier-reported-allegation"
+    },
+    {
+      "title": "Alliance with Tinubu has benefited Rivers, must continue beyond 2027 — Wike",
+      "publisher": "Channels Television, 23 November 2026",
+      "url": "https://www.channelstv.com/2026/11/23/alliance-with-tinubu-has-benefited-rivers-must-continue-beyond-2027-wike/",
+      "sourceType": "earlier-reported-allegation"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+  {
+  "id": "sabi-research-wike-ahoada-road-contract-and-delivery-2026-11-29",
+  "claim": "Wike said his administration engaged Julius Berger for the Ahoada-Omoku and Emohua-Kalabari road projects, financed them through Rivers State internally generated revenue, completed the first phase of Ahoada-Omoku Road and awarded the second phase to reach Omoku.",
+  "claimType": "public-statement",
+  "assessmentType": "Former-governor infrastructure delivery and financing claim",
+  "subject": "Nyesom Wike",
+  "subjectKey": "nyesom-wike",
+  "subjectType": "public-official",
+  "impact": "positive",
+  "claimSource": "Nyesom Wike, FCT Minister and former Rivers State Governor, at a Rainbow Coalition town hall in Ahoada East, Rivers State, 29 November 2026; reported by Tribune and Independent.",
+  "context": "Wike challenged Amaechi to identify projects delivered for the Ekpeye people and cited his own administration's road and education projects. Tribune reported his direct quote: “I did not bring a political contractor. I brought Julius Berger. I completed the first phase and awarded the second phase to get to Omoku.” Financing through IGR is reported as a paraphrase, not a direct quotation.",
+  "sourceUrl": "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/",
+  "supportingUrls": [
+    "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+    "https://newsfocusng.com/2027-wike-dares-amaechi-to-name-projects-executed-in-ahoada-east-faults-his-record-as-rivers-governor/"
+  ],
+  "researchNotes": "The event and quotation are reported by Tribune and Independent, but no original video/transcript, contract award, project scope, phase-completion certificate, payment schedule, IGR ledger or independent engineering verification was located. Obtain Rivers State procurement and budget records, Julius Berger contract disclosures, payment vouchers, project milestones and site evidence. Distinguish the Ahoada-Omoku project from the separate Emohua-Kalabari Road. No verdict is assigned.",
+  "reviewSummary": "Wike's road-delivery and financing claims are recorded as attributed statements. Contract, funding, completion and scope evidence remains outstanding; no verdict is assigned.",
+  "evidence": [
+    {
+      "title": "2027: Show your record in Rivers, Wike dares Amaechi",
+      "publisher": "Tribune Online, 29 November 2026",
+      "url": "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/",
+      "sourceType": "reported-public-statement"
+    },
+    {
+      "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+      "publisher": "Independent, 29 November 2026",
+      "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+      "sourceType": "reported-public-statement"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "Rivers",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+  {
+  "id": "sabi-research-wike-tinubu-subsidy-removal-allocation-claim-2026-11-29",
+  "claim": "Wike argued that President Tinubu's removal of the fuel subsidy had increased revenue available to state and local governments for infrastructure and other development.",
+  "claimType": "public-statement",
+  "assessmentType": "Economic reform impact / intergovernmental allocation claim",
+  "subject": "Bola Ahmed Tinubu",
+  "subjectKey": "bola-ahmed-tinubu",
+  "subjectType": "president",
+  "impact": "positive",
+  "claimSource": "Nyesom Wike, FCT Minister, at a Rainbow Coalition town hall in Ahoada East, Rivers State, 29 November 2026; reported by Independent and Tribune.",
+  "context": "Wike urged support for Tinubu's re-election and argued that subsidy removal had increased allocations available to state and local governments. The report provides no numerical comparison or period.",
+  "sourceUrl": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+  "supportingUrls": [
+    "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/",
+    "https://www.bpe.gov.ng/fg-generates-n1tn-from-sale-of-public-assets/"
+  ],
+  "researchNotes": "This is a causal policy-performance claim. FAAC nominal allocations after May 2023 may rise for several reasons, including subsidy accounting changes, exchange-rate movements, oil production/prices, inflation and revenue collection. Compare monthly FAAC distributions to states and local governments before and after the reform, distinguish gross allocations from net receipts after deductions, and calculate real per-capita values. Do not attribute all nominal growth to subsidy removal without isolating other drivers. Obtain FAAC communiqués, Office of the Accountant-General releases, RMAFC records and state/LGA receipt data. No verdict is assigned.",
+  "reviewSummary": "The statement is verified as an attributed campaign argument. No quantified, inflation-adjusted allocation series or causal analysis has been reviewed; no verdict is assigned.",
+  "evidence": [
+    {
+      "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+      "publisher": "Independent, 29 November 2026",
+      "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+      "sourceType": "reported-policy-claim"
+    },
+    {
+      "title": "2027: Show your record in Rivers, Wike dares Amaechi",
+      "publisher": "Tribune Online, 29 November 2026",
+      "url": "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/",
+      "sourceType": "reported-policy-claim"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+},
+  {
+  "id": "sabi-research-wike-rivers-lga-monthly-allocation-claim-2026-11-29",
+  "claim": "Wike said that during his tenure as Rivers State Governor, some local governments received as little as ₦10 million monthly after deductions, while others received no allocation.",
+  "claimType": "public-statement",
+  "assessmentType": "Local-government finance and deductions claim",
+  "subject": "Nyesom Wike's record as Rivers State Governor",
+  "subjectKey": "nyesom-wike",
+  "subjectType": "former-governor",
+  "impact": "negative",
+  "claimSource": "Nyesom Wike at a Rainbow Coalition town hall in Ahoada East, Rivers State, 29 November 2026; reported by Independent.",
+  "context": "Wike used the statement to contrast allocations during his governorship with the resources available to state and local governments under Tinubu's reforms. The report does not identify the affected local governments, months, gross allocation, deductions or net receipts.",
+  "sourceUrl": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+  "supportingUrls": [
+    "https://tribuneonlineng.com/2027-show-your-record-in-rivers-wike-dares-amaechi/"
+  ],
+  "researchNotes": "The claim is not independently verifiable without a named month and LGA. Obtain FAAC allocation schedules for Rivers LGAs during Wike's 2015–2023 governorship, State Joint Local Government Account statements, deduction schedules, bank receipts and local-government audited accounts. Compare gross allocation, statutory deductions, state-level deductions and actual net transfers. The 2024 Supreme Court local-government autonomy ruling is later than Wike's governorship and must not be used to infer the earlier transfer process. No verdict is assigned.",
+  "reviewSummary": "Wike's statement is recorded as an attributed claim about his own tenure. No LGA, month or primary allocation record is identified; no verdict is assigned.",
+  "evidence": [
+    {
+      "title": "2027: Wike Challenges Amaechi To Account For Eight Years As Rivers Governor, Defends Tinubu’s Reforms",
+      "publisher": "Independent, 29 November 2026",
+      "url": "https://independent.ng/2027-wike-challenges-amaechi-to-account-for-eight-years-as-rivers-governor-defends-tinubus-reforms/",
+      "sourceType": "reported-public-statement"
+    }
+  ],
+  "status": "researching",
+  "reviewStatus": "researching",
+  "reviewPriority": "high",
+  "findings": "",
+  "verdict": "",
+  "state": "National",
+  "isTimeSensitive": true,
+  "createdAt": "2026-11-29T19:12:00.000Z",
+  "updatedAt": "2026-11-29T19:12:00.000Z",
+  "submittedAt": "2026-11-29T19:12:00.000Z",
+  "origin": "sabi-research",
+  "originLabel": "Sabi newsroom research",
+  "alertStatus": "not_applicable",
+  "seedVersion": 1
+}
 ];
