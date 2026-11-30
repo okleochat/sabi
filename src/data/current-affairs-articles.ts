@@ -1123,4 +1123,35 @@ export const currentAffairsArticles:StarterArticle[]=[
   {title:"Kano Governor Commissions 9km Road to Boost Market Linkages in Rogo",publisher:"Kano State Government",publishedAt:"2025-01-31",url:"https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/"}
  ]
 }
+,
+{
+  id:"chatham-house-apc-official-miscaption-2026-11-30",
+  slug:"chatham-house-apc-official-miscaption-2026-11-30",
+  title:"The Chatham House photograph was miscaptioned — what Reuters verified",
+  summary:"Reuters identified the man in an APC cap outside Chatham House as the UK branch's party chairman, not an INEC official. That corrects a specific image-based claim; it does not settle wider questions about electoral impartiality.",
+  category:"Election integrity and misinformation",
+  label:"ELECTION INTEGRITY / 30 NOV 2026",
+  author:"The Sabi Desk",
+  publishedAt:"2026-11-30",
+  updatedAt:"2026-11-30",
+  readTime:"4 min read",
+  featured:false,
+  heroArt:"signal",
+  body:[
+    {type:"paragraph",text:"Posts circulated in mid-November claiming that a man wearing an All Progressives Congress cap outside London’s Chatham House was an electoral official accompanying INEC Chairman Joash Amupitan. The posts used the photograph to suggest that Nigeria’s electoral commission was politically aligned with the ruling party."},
+    {type:"paragraph",text:"Reuters Fact Check reported on 30 November that the man was Tunde Doherty, chairman of the APC’s UK branch. Reuters said it identified him using videos posted by APC UK and footage of Doherty wearing the same cap at another party event. Doherty confirmed to Reuters that he attended as APC UK chairman and wore the cap to show his political identity, not in an INEC capacity."},
+    {type:"heading",text:"What the eyewitness account adds"},
+    {type:"paragraph",text:"Cheta Nwanze, who participated in the Chatham House panel, had written on 14 November that Doherty did not arrive with or leave alongside the INEC delegation. Reuters reported this account and said Chatham House declined to disclose guest details. Reuters also said INEC did not respond to its request for comment."},
+    {type:"heading",text:"What this finding does — and does not — establish"},
+    {type:"paragraph",text:"The available reporting contradicts the specific identification of the pictured man as an INEC official. It supports describing the photograph-based claim as miscaptioned. It does not prove that INEC is impartial in every aspect of its work, nor does it resolve other questions about the Commission’s conduct, safeguards or independence. Those issues require separate evidence."},
+    {type:"callout",text:"Status: Reuters rated the photograph claim miscaptioned. Sabi records this as a research lead pending its own editorial review; no Sabi Check verdict is assigned in this update."}
+  ],
+  sources:[
+    {title:"Nigerian ruling party official misidentified as electoral staff",publisher:"Reuters Fact Check",publishedAt:"2026-11-30",url:"https://www.reuters.com/fact-check/nigerian-ruling-party-official-misidentified-electoral-staff-2026-11-30/"},
+    {title:"What I saw at Chatham House vs what people are claiming",publisher:"Cheta Nwanze",publishedAt:"2026-11-14",url:"https://chxta1.substack.com/p/what-i-saw-at-chatham-house-vs-what"},
+    {title:"Archived APC UK response",publisher:"APC UK / Perma.cc",url:"https://perma.cc/USE4-TVPF"},
+    {title:"Archived original social-media posts",publisher:"Perma.cc archive",url:"https://perma.cc/HN2R-MH8Y"}
+  ]
+}
+
 ];

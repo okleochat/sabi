@@ -179,10 +179,11 @@ const nationalIndicators: PublicIndicator[] = [
   {
     id: "headline-inflation-2026-10", category: "national-economy",
     label: "Headline inflation (year-on-year)", value: 14.06, unit: "%",
-    displayValue: "14.06%", period: "October 2026", sourceLabel: "Monetary Policy Communiqué No. 165",
-    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
-    publishedAt: "24 November 2026",
-    comparison: { displayValue: "18.97%", period: "October 2025", note: "Year-on-year headline inflation in the same month a year earlier, as reported by the Federal Ministry of Finance macro dashboard." },
+    displayValue: "14.06%", period: "October 2026", sourceLabel: "October 2026 Consumer Price Index Report",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
+    secondarySourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "16 November 2026",
+    comparison: { displayValue: "14.63%", period: "September 2026", note: "Year-on-year headline inflation in the preceding month, as reported by NBS and repeated in CBN Monetary Policy Communiqué No. 165." },
     note: "National consumer-price measure. The comparison shows a lower year-on-year inflation rate, not a fall in the overall price level. It cannot by itself isolate the effect of any one officeholder.",
   },
   {
@@ -197,18 +198,45 @@ const nationalIndicators: PublicIndicator[] = [
   {
     id: "food-inflation-2026-10", category: "national-economy",
     label: "Food inflation (year-on-year)", value: 19.13, unit: "%",
-    displayValue: "19.13%", period: "October 2026", sourceLabel: "Monetary Policy Communiqué No. 165",
-    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
-    publishedAt: "24 November 2026",
+    displayValue: "19.13%", period: "October 2026", sourceLabel: "October 2026 Consumer Price Index Report",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/154/related-materials",
+    secondarySourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "16 November 2026",
     note: "National annual food-price inflation. It is distinct from headline inflation and does not show that food prices themselves declined.",
   },
   {
-    id: "external-reserves-2026-10", category: "national-economy",
-    label: "Gross external reserves", value: 55.2, unit: "US$ billion",
-    displayValue: "US$55.2bn", period: "30 October 2026", sourceLabel: "Nigeria Macro Dashboard",
-    publisher: "Federal Ministry of Finance", sourceUrl: "https://finance.gov.ng/?page_id=26",
-    publishedAt: "November 2026",
-    note: "National gross external reserves stock, as reported by the Finance Ministry dashboard. This is not a household-welfare measure or a state-level indicator.",
+    id: "core-inflation-2026-10", category: "national-economy",
+    label: "Core inflation (year-on-year)", value: 10.78, unit: "%",
+    displayValue: "10.78%", period: "October 2026", sourceLabel: "Monetary Policy Communiqué No. 165",
+    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "24 November 2026",
+    comparison: { displayValue: "12.95%", period: "September 2026", note: "Year-on-year core inflation in the preceding month." },
+    note: "National core consumer-price inflation. This is distinct from headline and food inflation.",
+  },
+  {
+    id: "pmi-2026-10", category: "national-economy",
+    label: "Composite Purchasing Managers' Index", value: 53.2, unit: "index points",
+    displayValue: "53.2", period: "October 2026", sourceLabel: "Monetary Policy Communiqué No. 165",
+    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "24 November 2026",
+    comparison: { displayValue: "53.0", period: "September 2026", note: "Composite PMI in the preceding month." },
+    note: "The CBN reported continued expansion in the composite PMI. This is a monthly activity diffusion index, not a direct measure of GDP growth or employment.",
+  },
+  {
+    id: "monetary-policy-rate-2026-11", category: "national-economy",
+    label: "Monetary Policy Rate", value: 23, unit: "%",
+    displayValue: "23%", period: "23–24 November 2026 MPC meeting", sourceLabel: "Monetary Policy Communiqué No. 165",
+    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "24 November 2026",
+    note: "The Monetary Policy Committee retained the policy rate at 23%. This records the policy setting, not a direct assessment of credit affordability or transmission.",
+  },
+  {
+    id: "external-reserves-2026-11-17", category: "national-economy",
+    label: "Gross external reserves", value: 54.02, unit: "US$ billion",
+    displayValue: "US$54.02bn", period: "17 November 2026", sourceLabel: "Monetary Policy Communiqué No. 165",
+    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf",
+    publishedAt: "24 November 2026",
+    note: "CBN reported gross external reserves of US$54.02bn as of 17 November 2026, sufficient for 10.26 months of imports of goods and services. This is a national reserve stock, not a measure of household welfare or state-level performance.",
   },
   {
     id: "public-debt-2026-q2", category: "national-economy",
@@ -705,7 +733,7 @@ export function getPublicRecordScores(person: { name: string; office: string; st
 export function describePublicRecord(person: { name: string; office: string; state?: string }) {
   const record = getPublicRecordIndicators(person);
   if (person.office === "President") {
-    return "The national record reports headline inflation of 14.06% and food inflation of 19.13% year-on-year in October 2026, alongside real GDP growth of 4.43% in Q2 2026. Headline inflation was 18.97% in October 2025, while real GDP growth was 4.23% in Q2 2025. Gross external reserves were US$55.2bn on 30 October 2026 and total public debt was ₦166.7tn in Q2 2026. The NDHS 2023–24 survey reported that 39% of children aged 12–23 months nationally had received all basic antigens. These figures measure different parts of public life and do not, by themselves, establish how much change was caused by the President. Each is linked to its source and period.";
+    return "The national record reports headline inflation of 14.06%, food inflation of 19.13% and core inflation of 10.78% year-on-year in October 2026, alongside a composite PMI of 53.2 and real GDP growth of 4.43% in Q2 2026. Headline inflation was 14.63% in September 2026. The Monetary Policy Rate was retained at 23% at the 23–24 November 2026 MPC meeting. Gross external reserves were US$54.02bn on 17 November 2026, with 10.26 months of import cover, while total public debt was ₦166.7tn in Q2 2026. The NDHS 2023–24 survey reported that 39% of children aged 12–23 months nationally had received all basic antigens. These figures measure different parts of public life and do not, by themselves, establish how much change was caused by the President. Each is linked to its source and period.";
   }
   const area = person.state || "the relevant jurisdiction";
   const facts = record.indicators.map(item => `${item.label.toLowerCase()}: ${item.displayValue} (${item.period})`);
