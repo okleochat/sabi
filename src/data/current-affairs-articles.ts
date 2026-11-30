@@ -695,19 +695,23 @@ export const currentAffairsArticles:StarterArticle[]=[
 {
  id:"opposition-summit-november-30-2026",
  slug:"opposition-summit-november-30-2026",
- title:"Opposition summit set for 30 November — but no joint ticket is agreed",
- summary:"Six opposition groupings plan to consider three cooperation documents. Makinde confirms talks with Atiku and Obi, while his campaign denies a reported step-down deal. Atiku’s court challenge remains unresolved; Arise reports an INEC source citing a stay, but the order is not public.",
+ title:"Opposition summit: draft framework sets route to one candidate; ticket unresolved",
+ summary:"A draft framework reported by Vanguard sets out staged cooperation, joint vote protection and a path to common candidates. The summit is scheduled for 30 November; adoption, signatures, a consensus ticket and a separate run-off proposal remain unverified.",
  category:"2027 election watch",
- label:"ELECTION WATCH / 28 NOV 2026",
+ label:"ELECTION WATCH / 30 NOV 2026",
  author:"The Sabi Desk",
  publishedAt:"2026-11-27",
- updatedAt:"2026-11-28",
+ updatedAt:"2026-11-30",
  readTime:"6 min",
  featured:false,
  heroArt:"ink",
  body:[
   {type:"paragraph",text:"A second summit of opposition political parties is scheduled for Monday, 30 November 2026, at the NAF Conference Centre in Abuja. The Coalition for Democracy says the participating groups are the African Democratic Congress (ADC), Allied Peoples Movement (APM), Nigeria Democratic Congress (NDC), a faction of the Peoples Democratic Party, the Peoples Redemption Party (PRP) and the Social Democratic Party (SDP). The Sun reports that the PDP group is the Tanimu Turaki-led faction."},
-  {type:"paragraph",text:"Expected presidential candidates include Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewole Adebayo (SDP), alongside party leaders. The coalition says the summit will consider three documents: the National Covenant for Democratic Renewal, the Framework for Opposition Unity and the National Reform Programme. They were developed by working groups after the first summit on 31 August. These are documents for consideration at a future meeting; they have not been shown as adopted in the sources reviewed."},
+  {type:"paragraph",text:"Expected presidential candidates include Atiku Abubakar (ADC), Peter Obi (NDC), Seyi Makinde (APM), Donald Duke (PRP) and Adewole Adebayo (SDP), alongside party leaders. The coalition says the summit will consider three documents: the National Covenant for Democratic Renewal, the Framework for Opposition Unity and the National Reform Programme. They were developed by working groups after the first summit on 31 August. These are documents for consideration; the sources reviewed do not show them as adopted."},
+  {type:"heading",text:"A draft framework — not yet an adopted pact"},
+  {type:"paragraph",text:"A 30 November Vanguard report says it obtained a draft Framework for Opposition Unity. The document reportedly starts with continued dialogue and a commitment not to attack one another, then joint vote protection at polling units, shared resources and a joint campaign, followed by a common reform programme, a single presidential candidate and unified candidates for every seat. Vanguard's headline calls it a seven-step plan, but its article describes an eighth and final tier. The original draft was not available to Sabi; the report describes a proposal, not a signed agreement."},
+  {type:"heading",text:"A possible run-off alliance is a separate, anonymous-source report"},
+  {type:"paragraph",text:"Vanguard also reports that unnamed sources say candidates are considering running independently in the first round and supporting one opposition candidate if a constitutional run-off occurs. That proposal is separate from the written draft, and no named candidate has publicly confirmed agreement. Vanguard says the draft itself does not specify how a consensus candidate would be selected."},
   {type:"heading",text:"Makinde confirms a loose arrangement — not a merger"},
   {type:"paragraph",text:"In an interview with Chude Jideonwo published on 25–26 November, Oyo Governor and APM presidential candidate Seyi Makinde said there would be an arrangement involving himself, Atiku and Obi to challenge President Tinubu. He also said it would not be a formal party merger like the 2015 APC formation. The interview and his remarks were reported by TheCable and quoted by PUNCH. Neither report provides a signed agreement, a candidate-selection mechanism or a settled joint ticket."},
   {type:"heading",text:"The reported Makinde step-down deal is disputed"},
@@ -717,13 +721,15 @@ export const currentAffairsArticles:StarterArticle[]=[
   {type:"paragraph",text:"The Federal High Court’s 5 November judgment set aside the David Mark-led ADC leadership process and actions taken under it. PUNCH reported that the orders affected the primary process and nominations; Reuters described the ruling as voiding Atiku’s nomination. ADC lawyer Kalu Kalu argued on 11 November that the judgment did not expressly name or disqualify Atiku; that is the party’s legal position, not a court finding. ADC filed a 17-ground appeal and asked the Court of Appeal to restrain INEC from altering party records. On 19 November, Arise News quoted an unnamed senior INEC source saying a Notice of Appeal and Stay of Execution were subsisting and explaining why Atiku remained listed on the Commission’s website. Arise did not publish the stay order or identify its scope; the source said INEC would state its position in due course. INEC’s 31 October candidate list still names Atiku and Rotimi Amaechi, but it predates the judgment and cannot settle the later dispute. No certified stay order or final appellate merits judgment was located by 28 November. The legal effect of the judgment on the nomination therefore remains unresolved."},
   {type:"heading",text:"What is known — and what is not"},
   {type:"list",items:[
-   "Known: a six-group opposition summit is scheduled for 30 November, with three cooperation documents listed for consideration.",
+   "Known: six political groups were preparing a 30 November summit and three cooperation documents were listed for consideration.",
+   "Newly reported: Vanguard describes a staged draft framework with seven levels and an eighth final tier; the original document and adoption signatures remain unavailable.",
+   "Separately reported: an anonymous-source proposal would let candidates run independently and coordinate behind one candidate in a run-off; no named candidate has confirmed it.",
    "Known: Makinde publicly confirmed discussions with Atiku and Obi and described a loose arrangement rather than a formal merger.",
    "Disputed: the claim that Makinde has agreed to withdraw for Atiku and seek an SGF appointment. His campaign denies any decision to withdraw.",
    "Not established: a consensus presidential candidate, a signed pact, a formal merger, a final ticket, or a confirmed withdrawal by any candidate.",
    "Still open: the authority of each participating party or faction to bind its candidates and members; the precise scope and effect of the reported stay; a formal INEC decision; and the final appellate outcome."
   ]},
-  {type:"callout",text:"The 30 November summit is a scheduled political event, not a completed coalition. Sabi will update this record only when the documents, signatories, party decisions and any candidate changes can be verified."}
+  {type:"callout",text:"As of 08:33 WAT on 30 November, the summit was scheduled for later today. Sabi has not verified attendance, adoption, signed documents, party ratification or a consensus ticket."}
  ],
  sources:[
   {title:"2027: APC unfazed as Atiku, Obi, Makinde meet Monday",publisher:"PUNCH",publishedAt:"2026-11-27",url:"https://punchng.com/2027-apc-unfazed-as-atiku-obi-makinde-meet-monday/"},
@@ -735,7 +741,8 @@ export const currentAffairsArticles:StarterArticle[]=[
   {title:"ADC files appeal against Lifu’s judgment, seeks to stop INEC from altering party records",publisher:"TheCable",publishedAt:"2026-11-18",url:"https://www.thecable.ng/adc-files-appeal-against-lifus-judgment-seeks-to-stop-inec-from-altering-party-records/"},
   {title:"ADC Crisis: INEC Explains Why Atiku Remains Presidential Candidate on Website, Questions Bala Gombe’s Chairmanship Claim",publisher:"Arise News",publishedAt:"2026-11-19",url:"https://www.arise.tv/adc-crisis-inec-explains-why-atiku-remains-presidential-candidate-on-website-questions-bala-gombes-chairmanship-claim/"},
   {title:"INEC updated final presidential candidate list",publisher:"Independent National Electoral Commission",publishedAt:"2026-10-31",url:"https://inecnigeria.org/documents/uploads/2026/10/b5af9099-864c-4d5e-924d-e1a2c771c529-final-list-presidential.pdf"},
-  {title:"Nigerian court voids candidacy of opposition ADC’s Atiku for 2027 election",publisher:"Reuters",publishedAt:"2026-11-05",url:"https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/"}
+  {title:"Nigerian court voids candidacy of opposition ADC’s Atiku for 2027 election",publisher:"Reuters",publishedAt:"2026-11-05",url:"https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/"},
+  {title:"2027: Opposition unveils seven-step plan to produce consensus candidate",publisher:"Vanguard",publishedAt:"2026-11-30",url:"https://www.vanguardngr.com/2026/11/2027-opposition-unveils-seven-step-plan-to-produce-consensus-candidate/"}
  ]
 }
 ,
@@ -1007,5 +1014,110 @@ export const currentAffairsArticles:StarterArticle[]=[
       "url": "https://guardian.ng/news/fec-approves-revised-national-biotechnology-policy-targets-global-bio-economy/"
     }
   ]
+}
+
+,
+{
+ id:"voter-intimidation-ebonyi-delta-2026-11-30",
+ slug:"voter-intimidation-ebonyi-delta-2026-11-30",
+ title:"Election intimidation claims in Ebonyi and Delta need separate scrutiny",
+ summary:"A video from Nwifuru’s 27 November Amasiri rally drew Amnesty’s call for investigation; a separate Delta video attributed to Henry Franklin is disputed by him as AI-generated. Neither is a criminal finding.",
+ category:"Election security and voter rights",
+ label:"VOTER SAFETY / 30 NOV 2026",
+ author:"The Sabi Desk",
+ publishedAt:"2026-11-30",
+ updatedAt:"2026-11-30",
+ readTime:"6 min read",
+ featured:true,
+ heroArt:"court",
+ body:[
+  {type:"paragraph",text:"These are two separate incidents. Sabi has found no evidence linking them, and neither allegation is a court finding. The newsroom is recording the reported statements, denials and calls for investigation without deciding criminal liability."},
+  {type:"heading",text:"Ebonyi: Nwifuru’s Amasiri remarks"},
+  {type:"paragraph",text:"Daily Post and P.M. News report that Governor Francis Nwifuru spoke at an APC campaign rally in Amasiri, Afikpo North LGA, on 27 November. Both publish an English rendering of remarks delivered in a local dialect, including: “If you don’t vote for APC, I will deal with you people.” Amnesty International said a video from the rally showed the governor threatening to deal with residents if they did not vote APC, and called on the police, DSS, INEC and NHRC to investigate. P.M. News reported that the governor and APC had not issued an official response as of 28 November. Sabi has not located the full unedited recording or an independent transcript and translation."},
+  {type:"heading",text:"Delta: Franklin’s video and denial"},
+  {type:"paragraph",text:"TheCable reported on 28 November that a video attributed to Henry Ufuoma Franklin, known as Henryland, warned opposition supporters in Ndokwa to stay away from polling units. The report quotes him telling people who would not vote for his principals to “keep away from the election.” Franklin later released a denial video, claiming the original footage was AI-generated and his social-media accounts had been hacked. TheCable said its language and vehicle-interior checks found no apparent signs of AI manipulation and reported a Deploy Detect result that the video was not likely to contain AI-generated or deepfake content. Those checks are not conclusive forensic authentication. Amnesty International called for an investigation in a post reported by PUNCH on 30 November."},
+  {type:"paragraph",text:"The Delta police investigation into the separate 23 November Uduere campaign attack is not evidence of an investigation into Franklin’s video, and Sabi has found no established link between Franklin and that attack. No public police or APC response specifically addressing the video was located in this review."},
+  {type:"heading",text:"What the law says — and what it does not decide"},
+  {type:"paragraph",text:"Section 97(1) of the Electoral Act 2026 says a party, candidate, aspirant, person or group must not directly or indirectly threaten a person with force or violence during a political campaign to compel support for, or opposition to, a party or candidate. Whether either set of reported remarks meets the statutory test is for competent authorities and, if charged, a court to determine. Sabi is not making a legal finding."},
+  {type:"heading",text:"Evidence still needed"},
+  {type:"list",items:[
+   "The earliest original video uploads, unedited files, timestamps and platform metadata for both incidents.",
+   "A full event recording and independent local-language transcript/translation of Nwifuru’s remarks, plus a response from the governor, state government and APC.",
+   "For Franklin, an independent forensic examination, the full denial video and any evidence of account compromise or hacking.",
+   "Specific police, DSS, INEC or NHRC complaint and investigation records for each incident, kept separate from the Uduere killings."
+  ]},
+  {type:"callout",text:"Status: documented research leads; no criminal finding or final verdict. Voter safety requires an evidence-led response, not speculation."}
+ ],
+ sources:[
+  {title:"2027: 'I'll deal with you if you don’t vote APC’ – Nwifuru threatens Ebonyi community",publisher:"Daily Post",publishedAt:"2026-11-28",url:"https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/"},
+  {title:"Vote for me or face persecution – Ebonyi state governor tells residents",publisher:"P.M. News",publishedAt:"2026-11-28",url:"https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/"},
+  {title:"Amnesty condemns Ebonyi governor over fresh threats against Amasiri residents",publisher:"The Whistler",publishedAt:"2026-11-28",url:"https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/"},
+  {title:"Outrage as Delta youth leader threatens to kill voters who fail to vote for APC",publisher:"TheCable",publishedAt:"2026-11-28",url:"https://www.thecable.ng/outrage-as-delta-youth-leader-threatens-to-kill-voters-who-fail-to-vote-for-apc/"},
+  {title:"2027: Amnesty demands action over Delta youth leader’s threat to kill non-APC voters",publisher:"PUNCH",publishedAt:"2026-11-30",url:"https://punchng.com/2027-amnesty-demands-action-over-delta-youth-leaders-threat-to-kill-non-apc-voters/"},
+  {title:"‘I’ll make you widows, widowers, orphans’: Delta youth leader says video is AI",publisher:"Vanguard",publishedAt:"2026-11-30",url:"https://www.vanguardngr.com/2026/11/ill-make-you-widows-widowers-orphans-delta-youth-leader-says-video-is-ai/"},
+  {title:"Electoral Act, 2026 — section 97",publisher:"National Assembly of Nigeria",publishedAt:"2026-03-02",url:"https://nass.gov.ng/documents/download/11248"}
+ ]
+},
+{
+ id:"nrs-2026-revenue-collections-2026-11-30",
+ slug:"nrs-2026-revenue-collections-2026-11-30",
+ title:"NRS says collections reached ₦38.87tn; the receipt trail is still needed",
+ summary:"The agency reports 95.5% of its ₦40.71tn target by 25 November. The arithmetic checks out, but Sabi has not seen the underlying collection schedule or audit.",
+ category:"Public finance",
+ label:"PUBLIC FINANCE / 30 NOV 2026",
+ author:"The Sabi Desk",
+ publishedAt:"2026-11-30",
+ updatedAt:"2026-11-30",
+ readTime:"5 min read",
+ featured:false,
+ heroArt:"signal",
+ body:[
+  {type:"paragraph",text:"The Nigeria Revenue Service says it collected ₦38.87tn between January and 25 November 2026, equal to 95.5 per cent of its ₦40.71tn full-year target. NRS Chairman Zacch Adedeji disclosed the figure at a Lagos engagement over the weekend; he was represented by the service’s Group Director, Policy Advisory Group, Sunday Okeowo. PUNCH published the figures on 30 November."},
+  {type:"heading",text:"The published arithmetic"},
+  {type:"list",items:[
+   "₦38.87tn divided by ₦40.71tn is 95.48 per cent, which rounds to 95.5 per cent.",
+   "The reported gap to the annual target is ₦1.84tn.",
+   "The three categories — ₦21.34tn non-oil tax, ₦7.08tn oil tax and ₦10.45tn non-tax revenue — sum to ₦38.87tn.",
+   "Non-tax revenue of ₦10.45tn against an ₦8.57tn target is about 121.9 per cent; the ₦1.88tn difference rounds to the ₦1.89tn reported by PUNCH."
+  ]},
+  {type:"paragraph",text:"These checks show that the published numbers reconcile with one another. They do not independently establish that the reported amounts were received in cash, correctly classified, fully reconciled or audited. The total includes non-tax revenue, so it should not be described as tax collections alone."},
+  {type:"heading",text:"What Sabi still needs"},
+  {type:"paragraph",text:"The report does not attach a monthly collection schedule, original presentation, category-level transaction data or audit. The NRS lists a public revenue-performance dashboard and annual reports, but the accessible dashboard did not expose a downloadable November schedule during this review. Sabi needs the approved target document, monthly receipts by category, cash and assessment reconciliations, audit evidence and the relevant Federation Account/FAAC reconciliation before treating the collection total as independently verified."},
+  {type:"callout",text:"Status: NRS-reported performance; published arithmetic is internally consistent; underlying collections are not independently verified."}
+ ],
+ sources:[
+  {title:"NRS collects N38.87tn, hits 95.5% of 2026 revenue target",publisher:"PUNCH",publishedAt:"2026-11-30",url:"https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/"},
+  {title:"NRS collects N38.87tn, hits 95.5% of 2026 target",publisher:"Vanguard",publishedAt:"2026-11-30",url:"https://www.vanguardngr.com/2026/11/nrs-collects-n38-87tn-hits-95-5-of-2026-target/amp/"},
+  {title:"Revenue Performance Dashboard",publisher:"Nigeria Revenue Service",url:"https://www.nrs.gov.ng/transparency/revenue-performance-dashboard"},
+  {title:"Annual Reports",publisher:"Nigeria Revenue Service",url:"https://www.nrs.gov.ng/transparency/annual-reports"}
+ ]
+},
+{
+ id:"kano-yusuf-rogo-projects-2026-11-30",
+ slug:"kano-yusuf-rogo-projects-2026-11-30",
+ title:"Kano’s ₦30bn Rogo project package needs an itemised ledger",
+ summary:"The governor’s 29 November campaign visit included completed, ongoing and foundation-stage works; at least one named road had a 2025 state approval.",
+ category:"State governance and public projects",
+ label:"KANO / 30 NOV 2026",
+ author:"The Sabi Desk",
+ publishedAt:"2026-11-30",
+ updatedAt:"2026-11-30",
+ readTime:"5 min read",
+ featured:false,
+ heroArt:"signal",
+ body:[
+  {type:"paragraph",text:"Kano Governor Abba Kabir Yusuf opened his 2027 re-election campaign in Rogo on 29 November. PUNCH reported on 30 November that the state put the value of projects inaugurated, inspected or launched during the visit at more than ₦30bn. The statement was issued by Commissioner for Information and Internal Affairs Sunusi Tofa."},
+  {type:"paragraph",text:"The reported package included a five-kilometre road, the Rogo–Bari–Falgore–Mahangi road, foundation-laying for a School of Health Science and Technology, inspection of the ongoing Rogo–Gwangwan–Sundu Bridge, and other education, health and community works. The report therefore describes a mixture of completed works, ongoing infrastructure and a new foundation — not ₦30bn of completed projects."},
+  {type:"heading",text:"One of the named roads already had a 2025 approval"},
+  {type:"paragraph",text:"Kano State Government announced on 30 January 2025 that it had approved reconstruction of the Rogo–Bari–Falgore–Mahangi road for ₦13.350bn and that preliminary work had begun. The same official statement said a five-kilometre dualised road in Rogo was being reviewed for reassignment to another contractor. The 2026 campaign report may refer to the same projects, but it provides no contract identifiers to prove that the references match or to show when each work was completed."},
+  {type:"heading",text:"What the ₦30bn figure does not yet establish"},
+  {type:"paragraph",text:"No itemised schedule gives each project's cost, contract number, contractor, funding source, payment status, start date, completion date or certificate of completion. The state’s aggregate figure should not be treated as a fresh ₦30bn commitment or as proof that all the works are complete. The next check is a project-by-project reconciliation against the procurement register, payment certificates and independent site inspections."},
+  {type:"callout",text:"Status: attributed state-government project claim; the total, project identities and completion stages remain unverified."}
+ ],
+ sources:[
+  {title:"2027: Yusuf kicks off re-election campaign with N30bn projects",publisher:"PUNCH",publishedAt:"2026-11-30",url:"https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/"},
+  {title:"Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement",publisher:"Kano State Government",publishedAt:"2025-01-30",url:"https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/"},
+  {title:"Kano Governor Commissions 9km Road to Boost Market Linkages in Rogo",publisher:"Kano State Government",publishedAt:"2025-01-31",url:"https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/"}
+ ]
 }
 ];
