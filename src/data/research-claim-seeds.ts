@@ -2587,4 +2587,103 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   "alertStatus": "not_applicable",
   "seedVersion": 1
 }
+
+,
+{
+  id:"sabi-research-nwifuru-amasiri-voter-threat-2026-11-30",
+  claim:"Francis Nwifuru was reported as saying at an APC campaign rally in Amasiri, “If you don’t vote for APC, I will deal with you people. I will definitely win, and when I do, I will deal with you in the worst way possible.”",
+  claimType:"public-statement",assessmentType:"Campaign speech / voter intimidation allegation",subject:"Francis Nwifuru",subjectKey:"francis-nwifuru",subjectType:"governor",impact:"negative",
+  claimSource:"Francis Nwifuru, Governor of Ebonyi State, at an APC campaign rally in Amasiri, Afikpo North LGA, 27 November 2026; reported English rendering published by Daily Post and P.M. News on 28 November.",
+  context:"The reports say Nwifuru spoke in a local dialect and reproduce an English rendering of the remarks. Amnesty International said a video from the campaign flag-off showed the governor threatening to deal with residents if they did not vote APC. The governor and the APC had not issued an official response in the reports reviewed.",
+  sourceUrl:"https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/",
+  supportingUrls:["https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/","https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/","https://nass.gov.ng/documents/download/11248"],
+  researchNotes:"Sabi newsroom research lead. No verdict is assigned. Obtain the original unedited event recording, a transcript by an independent Igbo/Ebonyi-language translator, the full speech and event context, and any response from Nwifuru, Ebonyi State Government or the APC. Seek police, DSS, INEC and NHRC records of any complaint or investigation. Electoral Act 2026 section 97 prohibits threats of force or violence during a political campaign intended to compel political support, but Sabi is not deciding whether the reported words satisfy the legal elements of an offence. Do not infer criminal liability or intent from media paraphrases.",
+  reviewSummary:"The reported remark and Amnesty's call for investigation are documented; the original recording, independent translation, full context and official response remain outstanding.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"Vote for me or face persecution – Ebonyi state governor tells residents",publisher:"P.M. News, 28 November 2026",url:"https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/",sourceType:"reported-video-and-translation"},
+    {title:"2027: 'I'll deal with you if you don’t vote APC’ – Nwifuru threatens Ebonyi community",publisher:"Daily Post, 28 November 2026",url:"https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/",sourceType:"reported-video-and-translation"},
+    {title:"Amnesty condemns Ebonyi governor over fresh threats against Amasiri residents",publisher:"The Whistler, 28 November 2026",url:"https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/",sourceType:"human-rights-organisation-statement"},
+    {title:"Electoral Act, 2026 — section 97",publisher:"National Assembly of Nigeria",url:"https://nass.gov.ng/documents/download/11248",sourceType:"primary-law"}
+  ],
+  contact:"",state:"Ebonyi",isTimeSensitive:true,createdAt:"2026-11-30T07:30:00.000Z",submittedAt:"2026-11-30T07:30:00.000Z",updatedAt:"2026-11-30T07:30:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+},
+{
+  id:"sabi-research-henry-franklin-delta-voter-threat-video-2026-11-30",
+  claim:"A video attributed by media reports to Henry Ufuoma Franklin, known as Henryland, warned non-APC voters in Ndokwa to keep away from polling units, saying: “This is a straight warning: if you know you are not going to vote for my principals from top to bottom, Tinubu, Senator Okowa, Governor Sheriff, keep away from the election.”",
+  claimType:"public-statement",assessmentType:"Viral video / threat and authenticity dispute",subject:"Henry Ufuoma Franklin",subjectKey:"henry-ufuoma-franklin",subjectType:"reported-youth-leader",impact:"negative",
+  claimSource:"A video circulated on social media on 27–28 November 2026 and was attributed by TheCable to Henry Ufuoma Franklin; Amnesty International identified him by name in a 30 November post. TheCable reported the original video and Franklin's subsequent denial.",
+  context:"Franklin later denied responsibility for the remarks, claimed the original video was AI-generated and alleged that his social-media accounts had been hacked. TheCable reported finding no apparent signs of AI manipulation and described language and vehicle-interior comparisons; this is not conclusive forensic authentication. The separate 23 November Uduere campaign attack is not evidence of any connection to Franklin.",
+  sourceUrl:"https://www.thecable.ng/outrage-as-delta-youth-leader-threatens-to-kill-voters-who-fail-to-vote-for-apc/",
+  supportingUrls:["https://punchng.com/2027-amnesty-demands-action-over-delta-youth-leaders-threat-to-kill-non-apc-voters/","https://www.vanguardngr.com/2026/11/ill-make-you-widows-widowers-orphans-delta-youth-leader-says-video-is-ai/","https://www.sotwe.com/AmnestyNigeria"],
+  researchNotes:"Sabi newsroom research lead. No verdict is assigned. Obtain the earliest original upload, the raw video file and platform metadata, the full unedited recording, and an independent forensic examination. Obtain Franklin's full denial and any evidence of account compromise or hacking. Seek a response from the Delta State Police Command, DSS and the APC, and establish whether any formal complaint or investigation exists. Do not treat an AI detector's output or visual/language similarities as proof of authenticity. Do not connect Franklin to the Uduere killings without evidence.",
+  reviewSummary:"The video, Franklin's AI/hacking denial and TheCable's limited authenticity checks are reported; the original file, independent forensic authentication and official police/party responses remain outstanding.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"Outrage as Delta youth leader threatens to kill voters who fail to vote for APC",publisher:"TheCable, 28 November 2026",url:"https://www.thecable.ng/outrage-as-delta-youth-leader-threatens-to-kill-voters-who-fail-to-vote-for-apc/",sourceType:"reported-viral-video-and-response"},
+    {title:"2027: Amnesty demands action over Delta youth leader’s threat to kill non-APC voters",publisher:"PUNCH, 30 November 2026",url:"https://punchng.com/2027-amnesty-demands-action-over-delta-youth-leaders-threat-to-kill-non-apc-voters/",sourceType:"human-rights-organisation-statement"},
+    {title:"‘I’ll make you widows, widowers, orphans’: Delta youth leader says video is AI",publisher:"Vanguard, 30 November 2026",url:"https://www.vanguardngr.com/2026/11/ill-make-you-widows-widowers-orphans-delta-youth-leader-says-video-is-ai/",sourceType:"reported-denial-and-secondary-authenticity-check"}
+  ],
+  contact:"",state:"Delta",isTimeSensitive:true,createdAt:"2026-11-30T07:30:00.000Z",submittedAt:"2026-11-30T07:30:00.000Z",updatedAt:"2026-11-30T07:30:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+},
+{
+  id:"sabi-research-nrs-2026-collections-target-2026-11-30",
+  claim:"The Nigeria Revenue Service said it collected ₦38.87tn between January and 25 November 2026, equal to 95.5 per cent of its ₦40.71tn full-year target.",
+  claimType:"statistics",assessmentType:"Public revenue / agency performance claim",subject:"Nigeria Revenue Service",subjectKey:"nigeria-revenue-service",subjectType:"public-agency",impact:"positive",
+  claimSource:"NRS Executive Chairman Zacch Adedeji, represented by Group Director Sunday Okeowo at a Lagos engagement over the weekend; figures reported by PUNCH on 30 November 2026.",
+  context:"The reported total includes ₦21.34tn non-oil tax revenue, ₦7.08tn oil tax revenue and ₦10.45tn non-tax revenue. These categories sum to ₦38.87tn. The underlying collection schedule, original presentation and audited receipts were not located.",
+  sourceUrl:"https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/",
+  supportingUrls:["https://www.vanguardngr.com/2026/11/nrs-collects-n38-87tn-hits-95-5-of-2026-target/amp/","https://www.nrs.gov.ng/transparency/revenue-performance-dashboard","https://www.nrs.gov.ng/transparency/annual-reports"],
+  researchNotes:"Sabi newsroom research lead. The arithmetic is internally consistent: 38.87/40.71 = 95.48%, which rounds to 95.5%; 40.71 - 38.87 = ₦1.84tn; and 21.34 + 7.08 + 10.45 = 38.87. Non-tax collections of ₦10.45tn against an ₦8.57tn target equal about 121.9%; the difference is ₦1.88tn before rounding. These checks validate only the published arithmetic, not the underlying collections. Obtain monthly category schedules, cash/assessment reconciliations, the approved target document, audit evidence and reconciliation to Federation Account/FAAC records. Do not describe all ₦38.87tn as tax alone or as revenue retained by the Federal Government. No verdict is assigned.",
+  reviewSummary:"The NRS-reported figures reconcile arithmetically, but the underlying collection records and audited schedule have not been independently verified.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"NRS collects N38.87tn, hits 95.5% of 2026 revenue target",publisher:"PUNCH, 30 November 2026",url:"https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/",sourceType:"reported-agency-briefing"},
+    {title:"NRS collects N38.87tn, hits 95.5% of 2026 target",publisher:"Vanguard, 30 November 2026",url:"https://www.vanguardngr.com/2026/11/nrs-collects-n38-87tn-hits-95-5-of-2026-target/amp/",sourceType:"independent-reporting"},
+    {title:"Revenue Performance Dashboard",publisher:"Nigeria Revenue Service",url:"https://www.nrs.gov.ng/transparency/revenue-performance-dashboard",sourceType:"official-data-portal"}
+  ],
+  contact:"",state:"National",isTimeSensitive:false,createdAt:"2026-11-30T07:30:00.000Z",submittedAt:"2026-11-30T07:30:00.000Z",updatedAt:"2026-11-30T07:30:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+},
+{
+  id:"sabi-research-abba-yusuf-rogo-n30bn-projects-2026-11-30",
+  claim:"Kano State Government said projects worth more than ₦30bn were inaugurated, inspected or launched during Abba Kabir Yusuf’s 29 November 2026 visit to Rogo LGA.",
+  claimType:"statistics",assessmentType:"Public project value / completion-status claim",subject:"Abba Kabir Yusuf",subjectKey:"abba-yusuf",subjectType:"governor",impact:"positive",
+  claimSource:"Sunusi Tofa, Kano Commissioner for Information and Internal Affairs, in a state statement on the governor’s Rogo visit; reported by PUNCH on 30 November 2026.",
+  context:"The report combines an inaugurated road, an ongoing bridge inspection and a foundation-laying for a proposed School of Health Science and Technology. The ₦30bn figure is not itemised. Kano State had announced a ₦13.35bn approval for the Rogo–Bari–Falgore–Mahangi road in January 2025 and said preliminary work had begun; the same official statement said a five-kilometre dualised road in Rogo was being reviewed for reassignment. Project identities and current stages need reconciliation.",
+  sourceUrl:"https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/",
+  supportingUrls:["https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/","https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/"],
+  researchNotes:"Sabi newsroom research lead. Do not present ₦30bn as the value of completed projects. Obtain the complete project schedule, contract IDs, approved budgets, procurement notices, contractors, contract variations, payment certificates, completion certificates, geotagged sites and independent engineering verification. Match the 2025 ₦13.35bn road approval and the five-kilometre road previously under reassignment against the 2026 inauguration statement before deciding whether the items are new, completed or re-presented. No verdict is assigned.",
+  reviewSummary:"The state-reported ₦30bn package is a checkable lead; its itemisation and project stages are unclear, and at least one named route had a documented 2025 approval.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"2027: Yusuf kicks off re-election campaign with N30bn projects",publisher:"PUNCH, 30 November 2026",url:"https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/",sourceType:"reported-state-government-statement"},
+    {title:"Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement",publisher:"Kano State Government, 30 January 2025",url:"https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/",sourceType:"primary-state-project-announcement"},
+    {title:"Kano Governor Commissions 9km Road to Boost Market Linkages in Rogo",publisher:"Kano State Government, 31 January 2025",url:"https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/",sourceType:"primary-state-project-announcement"}
+  ],
+  contact:"",state:"Kano",isTimeSensitive:true,createdAt:"2026-11-30T07:30:00.000Z",submittedAt:"2026-11-30T07:30:00.000Z",updatedAt:"2026-11-30T07:30:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+},
+{
+  id:"sabi-research-opposition-unity-framework-2026-11-30",
+  claim:"The draft Framework for Opposition Unity proposes moving from continued dialogue and non-aggression commitments to joint vote protection, shared resources, a joint campaign, a common reform programme, one presidential candidate and unified candidates for every seat.",
+  claimType:"public-statement",assessmentType:"Political coalition proposal / draft policy document",subject:"Coalition for Democracy",subjectKey:"opposition-coalition-2027",subjectType:"political-coalition",impact:"positive",
+  claimSource:"Coalition for Democracy draft Framework for Opposition Unity, as quoted from a document obtained by Vanguard and reported on 30 November 2026; the original draft was not retrieved by Sabi.",
+  context:"Vanguard's headline calls it a seven-step plan, while the article describes a seventh level for one presidential candidate and an eighth final tier for unified candidates for every seat. The article separately reports an anonymous-source proposal for candidates to contest independently and unite behind one contender in a run-off. That run-off idea is not the same as the written draft and has not been confirmed by named candidates. The summit was scheduled for 30 November; adoption and signatures were not yet verified at the 08:33 WAT research cut-off.",
+  sourceUrl:"https://www.vanguardngr.com/2026/11/2027-opposition-unveils-seven-step-plan-to-produce-consensus-candidate/",
+  supportingUrls:["https://thesun.ng/atiku-obi-others-expected-at-november-30-opposition-summit/","https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/"],
+  researchNotes:"Sabi newsroom research lead. No verdict is assigned. Obtain the original draft Framework, National Covenant and National Reform Programme, the signed final versions, summit attendance register, minutes and communiqué, and evidence of ratification by each participating party. Obtain named responses from each presidential candidate on the proposed consensus and run-off arrangements. Do not treat an anonymously sourced run-off proposal as a coalition decision or infer that any candidate has withdrawn.",
+  reviewSummary:"A draft framework is reported, but the original text, formal adoption, signatures, candidate agreement and run-off mechanism remain unverified.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"2027: Opposition unveils seven-step plan to produce consensus candidate",publisher:"Vanguard, 30 November 2026",url:"https://www.vanguardngr.com/2026/11/2027-opposition-unveils-seven-step-plan-to-produce-consensus-candidate/",sourceType:"reported-draft-document-and-anonymous-sources"},
+    {title:"Atiku, Obi, others expected at November 30 Opposition Summit",publisher:"The Sun, 27 November 2026",url:"https://thesun.ng/atiku-obi-others-expected-at-november-30-opposition-summit/",sourceType:"coalition-statement-as-reported"},
+    {title:"Opposition coalition to adopt 3 key documents at Monday summit",publisher:"BusinessDay, 26 November 2026",url:"https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/",sourceType:"coalition-statement-as-reported"}
+  ],
+  contact:"",state:"National",isTimeSensitive:true,createdAt:"2026-11-30T07:30:00.000Z",submittedAt:"2026-11-30T07:30:00.000Z",updatedAt:"2026-11-30T07:30:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+}
+
 ];
