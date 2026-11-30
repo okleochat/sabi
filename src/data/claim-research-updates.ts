@@ -44,7 +44,7 @@ export const claimResearchUpdates: Record<string, ClaimResearchUpdate> = {
   },
   "opposition-unity-pact-talks": {
     label: "DRAFT FRAMEWORK REPORTED; ADOPTION AND TICKET UNVERIFIED",
-    summary: "Vanguard reports that a draft Framework for Opposition Unity sets out staged cooperation: continued dialogue, non-aggression, joint vote protection, shared resources, a joint campaign, a common reform programme, one presidential candidate and unified candidates for every seat. Its headline calls this a seven-step plan, while the article describes an eighth final tier. Separate anonymous sources describe a possible run-off alliance; no named candidate has confirmed it.",
+    summary: "Vanguard reports that a draft Framework for Opposition Unity sets out staged cooperation: continued dialogue, non-aggression, joint vote protection, shared resources, a joint campaign, a common reform programme, one presidential candidate and unified candidates for every seat. Its headline calls this a seven-step plan, while the article describes an eighth final tier. ADC, SDP and NDC representatives confirmed participation or attendance. The Adebayo-Bugaje campaign says a common candidate is desirable but late, and a formal merger is off the table for Adewole Adebayo while an alliance remains possible. Separate anonymous sources describe a possible run-off alliance.",
     caveat: "The original draft and signed final documents were not retrieved. The summit was scheduled for 30 November; as of the 08:33 WAT research cut-off, adoption, signatories, attendance and any consensus ticket were not independently confirmed. Do not treat the anonymous-source run-off proposal as an agreed coalition position."
   },
   "atiku-withdrawal-after-supporters-endorse-obi": {
@@ -76,6 +76,11 @@ export const claimResearchUpdates: Record<string, ClaimResearchUpdate> = {
     label: "₦30BN STATE CLAIM; PROJECT STAGES AND COSTS UNRESOLVED",
     summary: "Kano's government says projects worth more than ₦30bn were inaugurated, inspected or launched in Rogo. PUNCH describes a mix of completed works, an ongoing bridge and a foundation-laying. A Rogo–Bari–Falgore–Mahangi road approval for ₦13.35bn was already announced by the state in January 2025.",
     caveat: "No itemised project-cost schedule or matched contract IDs were retrieved. The 2025 and 2026 road references may concern the same projects; verify identities, procurement, payments and completion before treating the package as new or delivered."
+  },
+  "adewole-adebayo-opposition-alliance-position-2026-11-30": {
+    label: "CAMPAIGN SUPPORTS ALLIANCE; FORMAL MERGER OFF TABLE",
+    summary: "Mark Adebayo, media adviser to the Adebayo-Bugaje campaign, told Vanguard that a single opposition candidate was desirable but late; he said a formal merger was off the table for Adewole Adebayo while an electoral alliance remained possible.",
+    caveat: "This is an attributed campaign-adviser position, not a direct statement from the candidate, an SDP resolution or a signed coalition agreement. The separate SDP nomination dispute and court case remain unresolved."
   }
 };
 
