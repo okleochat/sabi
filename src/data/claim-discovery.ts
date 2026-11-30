@@ -175,25 +175,25 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
   },
   {
     id: "opposition-unity-pact-talks",
-    title: "Are opposition leaders forming a common ticket—or agreeing only to cooperate?",
-    claim: "Six opposition parties have been consulting presidential candidates including Atiku Abubakar, Peter Obi and Seyi Makinde, with a summit scheduled for 30 November 2026 to discuss a unity pact.",
-    summary: "Public reporting confirms consultations and a planned summit, but does not establish that the parties have agreed a joint presidential candidate or merged into one party. That distinction is central to several claims circulating online.",
+    title: "What does the opposition's draft unity framework actually propose?",
+    claim: "A draft Framework for Opposition Unity reported by Vanguard proposes staged cooperation, from continued dialogue and joint vote protection to shared resources, a common reform programme and eventually unified candidates.",
+    summary: "Vanguard says it obtained the draft and describes seven levels plus an eighth final tier. The summit was scheduled for 30 November; no signed adoption or agreed consensus ticket had been confirmed by the morning review. A separate run-off proposal is based on anonymous sources.",
     topic: "Parties & alliances",
     topicKey: "parties",
-    subject: "ADC / NDC / APM / opposition coalition",
-    sourcePublisher: "Nigeria Info FM",
-    sourceTitle: "Atiku, Obi, Makinde expected to sign opposition unity pact on Monday",
-    sourceUrl: "https://www.nigeriainfo.fm/news/2027-elections/atiku-obi-makinde-expected-to-sign-opposition-unity-pact-on-monday/",
-    sourceDate: "27 Nov 2026",
-    reportedAt: "2026-11-27",
+    subject: "Coalition for Democracy / opposition parties",
+    sourcePublisher: "Vanguard",
+    sourceTitle: "2027: Opposition unveils seven-step plan to produce consensus candidate",
+    sourceUrl: "https://www.vanguardngr.com/2026/11/2027-opposition-unveils-seven-step-plan-to-produce-consensus-candidate/",
+    sourceDate: "30 Nov 2026",
+    reportedAt: "2026-11-30",
     priority: 5,
     featured: true,
-    priorityReason: "The proposed pact could change the opposition's electoral strategy, but its actual terms must be seen before describing it as a merger or joint ticket.",
+    priorityReason: "The proposal could affect the opposition's electoral strategy, but a draft, an adopted pact and a final ticket are different things.",
     claimType: "public-statement",
-    context: "The reported summit is scheduled for Monday, 30 November 2026. Earlier reporting said consultations had occurred but no common ticket or programme had been announced.",
+    context: "The original draft was not retrieved by Sabi. Vanguard's headline says seven steps, but its article describes a seventh level for one presidential candidate and an eighth tier for unified candidates for every seat. Its separate run-off account relies on unnamed sources. The summit was scheduled for later on 30 November; the outcome remains pending at the research cut-off.",
     supportingSources: [
-      { publisher: "Premium Times", title: "PT State of the Race: Atiku–Makinde talks face ballot deadlines, ADC crisis", url: "https://www.premiumtimesng.com/features-and-interviews/925593-pt-state-of-the-race-atiku-makinde-talks-face-ballot-deadlines-adc-crisis.html" },
-      { publisher: "Punch", title: "Makinde confirms ongoing talks on 2027 opposition alliance", url: "https://punchng.com/makinde-confirms-ongoing-talks-on-2027-opposition-alliance/" }
+      { publisher: "The Sun", title: "Atiku, Obi, others expected at November 30 Opposition Summit", url: "https://thesun.ng/atiku-obi-others-expected-at-november-30-opposition-summit/" },
+      { publisher: "Premium Times", title: "PT State of the Race: Atiku–Makinde talks face ballot deadlines, ADC crisis", url: "https://www.premiumtimesng.com/features-and-interviews/925593-pt-state-of-the-race-atiku-makinde-talks-face-ballot-deadlines-adc-crisis.html" }
     ]
   },
   {
@@ -233,6 +233,97 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
     priorityReason: "The scope of a court ruling is often distorted when a procedural decision is presented as a finding on the underlying allegation.",
     claimType: "election-information",
     context: "TheCable reported that the judge rejected proposed amendments as introducing new facts after the defendants had responded. This card is about the scope of that ruling, not the truth of the underlying allegation."
+  },
+  {
+    id: "nwifuru-amasiri-voter-threat-2026-11-27",
+    title: "Did Ebonyi governor Francis Nwifuru threaten Amasiri voters over their APC choice?",
+    claim: "Nwifuru was reported as saying: “If you don’t vote for APC, I will deal with you people. I will definitely win, and when I do, I will deal with you in the worst way possible.”",
+    summary: "The reported English rendering comes from a video of a 27 November campaign rally. Amnesty International called for an investigation; the original unedited recording, independent translation and an official response remain outstanding.",
+    topic: "Election security",
+    topicKey: "security",
+    subject: "Francis Nwifuru",
+    sourcePublisher: "P.M. News",
+    sourceTitle: "Vote for me or face persecution – Ebonyi state governor tells residents",
+    sourceUrl: "https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/",
+    sourceDate: "28 Nov 2026",
+    reportedAt: "2026-11-28",
+    priority: 5,
+    featured: true,
+    priorityReason: "A sitting governor's reported campaign remarks about voters' choices raise a high-priority public-safety and electoral-rights question.",
+    claimType: "public-statement",
+    context: "The governor spoke in a local dialect and media outlets supplied English renderings. This is a reported statement, not a legal finding. The governor and APC response, full event recording and independent transcript are still needed.",
+    supportingSources: [
+      { publisher: "Daily Post", title: "2027: 'I'll deal with you if you don’t vote APC’ – Nwifuru threatens Ebonyi community", url: "https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/" },
+      { publisher: "The Whistler", title: "Amnesty condemns Ebonyi governor over fresh threats against Amasiri residents", url: "https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/" }
+    ]
+  },
+  {
+    id: "henry-franklin-voter-threat-2026-11-28",
+    title: "Did Henry Franklin threaten non-APC voters in Delta—and is the video authentic?",
+    claim: "A video attributed to Henry Ufuoma Franklin warned non-APC voters to keep away from polling units, saying: “This is a straight warning: if you know you are not going to vote for my principals from top to bottom, Tinubu, Senator Okowa, Governor Sheriff, keep away from the election.”",
+    summary: "Franklin later denied responsibility and claimed the footage was AI-generated and his accounts hacked. TheCable reported no apparent signs of AI manipulation, but its checks are not conclusive forensic authentication.",
+    topic: "Election security",
+    topicKey: "security",
+    subject: "Henry Ufuoma Franklin (Henryland)",
+    sourcePublisher: "TheCable",
+    sourceTitle: "Outrage as Delta youth leader threatens to kill voters who fail to vote for APC",
+    sourceUrl: "https://www.thecable.ng/outrage-as-delta-youth-leader-threatens-to-kill-voters-who-fail-to-vote-for-apc/",
+    sourceDate: "28 Nov 2026",
+    reportedAt: "2026-11-28",
+    priority: 5,
+    featured: true,
+    priorityReason: "The claim directly concerns voters' ability to attend polling units safely; the speaker disputes the video's authenticity.",
+    claimType: "public-statement",
+    context: "TheCable described language and vehicle-interior comparisons and reported a Deploy Detect result; none substitutes for an independent examination of the original file and platform metadata. No link to the separate Uduere killings has been established.",
+    supportingSources: [
+      { publisher: "PUNCH", title: "2027: Amnesty demands action over Delta youth leader’s threat to kill non-APC voters", url: "https://punchng.com/2027-amnesty-demands-action-over-delta-youth-leaders-threat-to-kill-non-apc-voters/" },
+      { publisher: "Vanguard", title: "‘I’ll make you widows, widowers, orphans’: Delta youth leader says video is AI", url: "https://www.vanguardngr.com/2026/11/ill-make-you-widows-widowers-orphans-delta-youth-leader-says-video-is-ai/" }
+    ]
+  },
+  {
+    id: "nrs-2026-collections-target",
+    title: "NRS says it collected ₦38.87tn by 25 November—does the total reconcile?",
+    claim: "The Nigeria Revenue Service said collections reached ₦38.87tn between January and 25 November 2026, equal to 95.5 per cent of its ₦40.71tn annual target.",
+    summary: "The reported percentages and category totals reconcile arithmetically. The underlying collection schedule and audited receipts have not been independently verified.",
+    topic: "Public finance",
+    topicKey: "economy",
+    subject: "Nigeria Revenue Service",
+    sourcePublisher: "PUNCH",
+    sourceTitle: "NRS collects N38.87tn, hits 95.5% of 2026 revenue target",
+    sourceUrl: "https://punchng.com/nrs-collects-n38-87tn-hits-95-5-of-2026-revenue-target/",
+    sourceDate: "30 Nov 2026",
+    reportedAt: "2026-11-30",
+    priority: 4,
+    featured: false,
+    priorityReason: "A large public-revenue performance claim should be checked against collection schedules, targets and audited records.",
+    claimType: "statistics",
+    context: "The agency-reported breakdown is ₦21.34tn non-oil tax, ₦7.08tn oil tax and ₦10.45tn non-tax revenue. The last category means the total is not tax alone. Arithmetic consistency does not independently verify cash collection.",
+    supportingSources: [
+      { publisher: "Vanguard", title: "NRS collects N38.87tn, hits 95.5% of 2026 target", url: "https://www.vanguardngr.com/2026/11/nrs-collects-n38-87tn-hits-95-5-of-2026-target/amp/" },
+      { publisher: "Nigeria Revenue Service", title: "Revenue Performance Dashboard", url: "https://www.nrs.gov.ng/transparency/revenue-performance-dashboard" }
+    ]
+  },
+  {
+    id: "abba-yusuf-rogo-projects-2026-11-29",
+    title: "What is included in Kano's ₦30bn Rogo project claim?",
+    claim: "Kano State Government said projects worth more than ₦30bn were inaugurated, inspected or launched during Abba Kabir Yusuf's 29 November visit to Rogo LGA.",
+    summary: "PUNCH describes a mixture of completed works, an ongoing bridge and a foundation-laying. A Rogo–Bari–Falgore–Mahangi road approval for ₦13.35bn was already announced by the state in January 2025.",
+    topic: "Governance & public projects",
+    topicKey: "governance",
+    subject: "Abba Kabir Yusuf",
+    sourcePublisher: "PUNCH",
+    sourceTitle: "2027: Yusuf kicks off re-election campaign with N30bn projects",
+    sourceUrl: "https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/",
+    sourceDate: "30 Nov 2026",
+    reportedAt: "2026-11-30",
+    priority: 3,
+    featured: false,
+    priorityReason: "The project total needs an itemised register and clear distinction between completed, ongoing and newly launched works.",
+    claimType: "statistics",
+    context: "The reported ₦30bn package is not itemised. Contract identifiers are needed to match the 2026 report to the 2025 official road approvals and the earlier five-kilometre road status.",
+    supportingSources: [
+      { publisher: "Kano State Government", title: "Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement", url: "https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/" }
+    ]
   }
 ];
 
