@@ -946,7 +946,7 @@ No new national candidate-vote-intention poll meeting Sabi's final-ballot, proba
 
 #### Duplicate review and access limits
 
-The code-backed published fact-check archive, claim spotlights, claim research summaries and research-seed payloads were searched for exact and related references to Amasiri/Nwifuru, Henry Franklin/Henryland, the NRS collection figure, Abba Yusuf/Rogo and the opposition framework. No exact duplicate was found for the new claims. Existing Nwifuru budget and 2023-election claims are separate subjects; the existing opposition-summit spotlight was updated rather than duplicated.
+The code-backed published fact-check archive, claim spotlights, claim research summaries and research-seed payloads were searched for exact and related references to Amasiri/Nwifuru, Henry Franklin/Henryland, the NRS collection figure, Abba Yusuf/Rogo, the opposition framework and Adewole Adebayo's campaign position. No exact duplicate was found for the new claims. Existing Nwifuru budget and 2023-election claims are separate subjects; the existing opposition-summit spotlight was updated rather than duplicated.
 
 The live published-record collection and private Firestore claims queue were not directly readable through the connected tools in this run. No private queue records or webhook payloads were supplied, so no claim is made that those records were reviewed. A read-only authenticated Firestore records export or webhook/connector exposing the relevant published and queued claim documents is required to complete that duplicate check.
 
