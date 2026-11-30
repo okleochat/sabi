@@ -1220,7 +1220,43 @@ export const officeholderDossierUpdates:OfficeholderDossierUpdate[] = [
         "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
       }
     ]
+  },
+  {
+    id:"nwifuru-amasiri-campaign-remarks-2026-11-27",
+    subjectId:"francis-nwifuru",
+    date:"2026-11-27",
+    speaker:"Francis Nwifuru, Governor of Ebonyi State, at an APC campaign rally in Amasiri, Afikpo North LGA",
+    wording:"Reported English translation: “If you don’t vote for APC, I will deal with you people. I will definitely win, and when I do, I will deal with you in the worst way possible.”",
+    context:"Daily Post and P.M. News reported this English rendering of remarks delivered in a local dialect at an APC campaign event. Amnesty International called for an investigation. The original unedited recording, an independent transcript/translation and the governor's full response were not located by 30 November 2026. This entry records the reported remark, not a legal finding or conclusion about intent.",
+    impact:"negative",
+    status:"Video-reported campaign remark; translation, full context and official response remain to be verified",
+    publisher:"P.M. News / Daily Post",
+    title:"Vote for me or face persecution – Ebonyi state governor tells residents",
+    url:"https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/",
+    supportingSources:[
+      {publisher:"Daily Post",title:"2027: 'I'll deal with you if you don’t vote APC’ – Nwifuru threatens Ebonyi community",url:"https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/"},
+      {publisher:"The Whistler",title:"Amnesty condemns Ebonyi governor over fresh threats against Amasiri residents",url:"https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/"},
+      {publisher:"National Assembly",title:"Electoral Act, 2026, section 97",url:"https://nass.gov.ng/documents/download/11248"}
+    ]
+  },
+  {
+    id:"abba-yusuf-rogo-campaign-projects-2026-11-29",
+    subjectId:"abba-yusuf",
+    date:"2026-11-29",
+    speaker:"Sunusi Tofa, Kano Commissioner for Information and Internal Affairs, in a statement about Governor Abba Kabir Yusuf's Rogo visit",
+    wording:"Reported state-government claim: projects worth more than ₦30bn were inaugurated, inspected or launched during the governor's 29 November visit to Rogo LGA.",
+    context:"PUNCH reported a package including a five-kilometre road, the Rogo–Bari–Falgore–Mahangi road, a foundation-laying for a School of Health Science and Technology, and inspection of the ongoing Rogo–Gwangwan–Sundu Bridge. The reported total is not itemised and combines different project stages. Kano State Government had already announced a ₦13.35bn approval for the Rogo–Bari–Falgore–Mahangi road in January 2025 and said preliminary work had begun; its January 2025 statement also said a five-kilometre dualised road in Rogo was being reviewed for reassignment. The contract identities and current completion status have not been reconciled.",
+    impact:"positive",
+    status:"Attributed state-government project claim; value, project identity and completion status not independently verified",
+    publisher:"PUNCH / Kano State Government",
+    title:"Yusuf kicks off re-election campaign with N30bn projects",
+    url:"https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/",
+    supportingSources:[
+      {publisher:"Kano State Government",title:"Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement",url:"https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/"},
+      {publisher:"Kano State Government",title:"Kano Governor Commissions 9km Road to Boost Market Linkages in Rogo",url:"https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/"}
+    ]
   }
+
 ];
 
 export function getTenureEvidence(person: { id?: string; name?: string; office: string; state?: string; termStart?: string }) {
