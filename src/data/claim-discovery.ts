@@ -177,7 +177,7 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
     id: "opposition-unity-pact-talks",
     title: "What does the opposition's draft unity framework actually propose?",
     claim: "A draft Framework for Opposition Unity reported by Vanguard proposes staged cooperation, from continued dialogue and joint vote protection to shared resources, a common reform programme and eventually unified candidates.",
-    summary: "Vanguard says it obtained the draft and describes seven levels plus an eighth final tier. The summit was scheduled for 30 November; no signed adoption or agreed consensus ticket had been confirmed by the morning review. A separate run-off proposal is based on anonymous sources.",
+    summary: "Vanguard says it obtained the draft and describes seven levels plus an eighth final tier. ADC, SDP and NDC representatives confirmed participation or attendance; the Adebayo campaign says a common candidate is desirable but late and a formal merger is off the table for him. No signed adoption or consensus ticket was confirmed by the morning review.",
     topic: "Parties & alliances",
     topicKey: "parties",
     subject: "Coalition for Democracy / opposition parties",
@@ -190,7 +190,7 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
     featured: true,
     priorityReason: "The proposal could affect the opposition's electoral strategy, but a draft, an adopted pact and a final ticket are different things.",
     claimType: "public-statement",
-    context: "The original draft was not retrieved by Sabi. Vanguard's headline says seven steps, but its article describes a seventh level for one presidential candidate and an eighth tier for unified candidates for every seat. Its separate run-off account relies on unnamed sources. The summit was scheduled for later on 30 November; the outcome remains pending at the research cut-off.",
+    context: "The original draft was not retrieved by Sabi. Vanguard's headline says seven steps, but its article describes a seventh level for one presidential candidate and an eighth tier for unified candidates for every seat. ADC, SDP and NDC representatives confirmed participation or attendance. Mark Adebayo, media adviser to the Adebayo-Bugaje campaign, said a common candidate was desirable but late and a formal merger was off the table for Adewole Adebayo, while an alliance remained possible. The separate run-off account relies on unnamed sources. The summit was scheduled for later on 30 November; the outcome remains pending at the research cut-off.",
     supportingSources: [
       { publisher: "The Sun", title: "Atiku, Obi, others expected at November 30 Opposition Summit", url: "https://thesun.ng/atiku-obi-others-expected-at-november-30-opposition-summit/" },
       { publisher: "Premium Times", title: "PT State of the Race: Atiku–Makinde talks face ballot deadlines, ADC crisis", url: "https://www.premiumtimesng.com/features-and-interviews/925593-pt-state-of-the-race-atiku-makinde-talks-face-ballot-deadlines-adc-crisis.html" }
@@ -274,7 +274,7 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
     featured: true,
     priorityReason: "The claim directly concerns voters' ability to attend polling units safely; the speaker disputes the video's authenticity.",
     claimType: "public-statement",
-    context: "TheCable described language and vehicle-interior comparisons and reported a Deploy Detect result; none substitutes for an independent examination of the original file and platform metadata. No link to the separate Uduere killings has been established.",
+    context: "TheCable described language and vehicle-interior comparisons; these do not substitute for an independent examination of the original file and platform metadata. No link to the separate Uduere killings has been established.",
     supportingSources: [
       { publisher: "PUNCH", title: "2027: Amnesty demands action over Delta youth leader’s threat to kill non-APC voters", url: "https://punchng.com/2027-amnesty-demands-action-over-delta-youth-leaders-threat-to-kill-non-apc-voters/" },
       { publisher: "Vanguard", title: "‘I’ll make you widows, widowers, orphans’: Delta youth leader says video is AI", url: "https://www.vanguardngr.com/2026/11/ill-make-you-widows-widowers-orphans-delta-youth-leader-says-video-is-ai/" }
@@ -323,6 +323,29 @@ const claimSpotlightRecords: ClaimSpotlight[] = [
     context: "The reported ₦30bn package is not itemised. Contract identifiers are needed to match the 2026 report to the 2025 official road approvals and the earlier five-kilometre road status.",
     supportingSources: [
       { publisher: "Kano State Government", title: "Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement", url: "https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/" }
+    ]
+  },
+  {
+    id: "adewole-adebayo-opposition-alliance-position-2026-11-30",
+    title: "What is Adewole Adebayo’s campaign position on an opposition alliance?",
+    claim: "Mark Adebayo, media adviser to the Adebayo-Bugaje campaign, said a single opposition candidate was desirable but the effort was late; he said a formal merger was off the table for Adewole Adebayo while an electoral alliance remained possible.",
+    summary: "This is a campaign spokesperson’s reported position, not a direct statement from Adebayo or a signed coalition commitment. The SDP nomination dispute remains a separate, unresolved court matter.",
+    topic: "Candidates",
+    topicKey: "candidates",
+    subject: "Adewole Adebayo",
+    sourcePublisher: "Vanguard",
+    sourceTitle: "2027: Opposition unveils seven-step plan to produce consensus candidate",
+    sourceUrl: "https://www.vanguardngr.com/2026/11/2027-opposition-unveils-seven-step-plan-to-produce-consensus-candidate/",
+    sourceDate: "30 Nov 2026",
+    reportedAt: "2026-11-30",
+    priority: 3,
+    featured: false,
+    priorityReason: "A presidential campaign's position helps distinguish alliance, merger and candidate-withdrawal claims ahead of the opposition summit.",
+    claimType: "public-statement",
+    context: "Vanguard quoted Mark Adebayo, Chief Media and Communications Adviser to the Adebayo-Bugaje Presidential Campaign. The statement does not establish a formal SDP resolution, a signed pact or a candidate withdrawal. Adebayo's nomination dispute in court remains separate.",
+    supportingSources: [
+      { publisher: "The Sun", title: "Atiku, Obi, others expected at November 30 Opposition Summit", url: "https://thesun.ng/atiku-obi-others-expected-november-30-opposition-summit/" },
+      { publisher: "BusinessDay", title: "Opposition coalition to adopt 3 key documents at Monday summit", url: "https://businessday.ng/politics/article/opposition-coalition-to-adopt-3-key-documents-at-monday-summit/" }
     ]
   }
 ];
