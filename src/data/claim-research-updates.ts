@@ -43,9 +43,9 @@ export const claimResearchUpdates: Record<string, ClaimResearchUpdate> = {
     caveat: "The public statement is not a costed implementation plan. Funding, locations, staffing, equipment, construction standards and delivery dates remain to be demonstrated."
   },
   "opposition-unity-pact-talks": {
-    label: "SUMMIT SCHEDULED; COMMON TICKET NOT YET AGREED",
-    summary: "Organisers said six political groups were preparing for an Abuja summit on 30 November 2026 and had drafted documents for opposition cooperation. The published account does not establish a completed merger or an agreed common presidential candidate.",
-    caveat: "This is the position reported on 27 November, before the scheduled summit. Update the record after the meeting and verify any signed text directly."
+    label: "DRAFT FRAMEWORK REPORTED; ADOPTION AND TICKET UNVERIFIED",
+    summary: "Vanguard reports that a draft Framework for Opposition Unity sets out staged cooperation: continued dialogue, non-aggression, joint vote protection, shared resources, a joint campaign, a common reform programme, one presidential candidate and unified candidates for every seat. Its headline calls this a seven-step plan, while the article describes an eighth final tier. Separate anonymous sources describe a possible run-off alliance; no named candidate has confirmed it.",
+    caveat: "The original draft and signed final documents were not retrieved. The summit was scheduled for 30 November; as of the 08:33 WAT research cut-off, adoption, signatories, attendance and any consensus ticket were not independently confirmed. Do not treat the anonymous-source run-off proposal as an agreed coalition position."
   },
   "atiku-withdrawal-after-supporters-endorse-obi": {
     label: "NO VOLUNTARY WITHDRAWAL CONFIRMED; NOMINATION IS A SEPARATE COURT ISSUE",
@@ -56,6 +56,26 @@ export const claimResearchUpdates: Record<string, ClaimResearchUpdate> = {
     label: "PROCEDURAL APPLICATION DISMISSED; CERTIFICATE ALLEGATION NOT DECIDED",
     summary: "On 20 November, the Federal High Court rejected Atiku and ADC's application to amend their pre-election suit over Tinubu's NYSC certificate. The judge said the proposed changes introduced new facts outside the strict pre-election timetable and directed the parties to the substantive case.",
     caveat: "The amendment ruling did not establish that the certificate was forged or genuine. The substantive allegation remained unresolved; reporting said the hearing was fixed for 2 December 2026."
+  },
+  "nwifuru-amasiri-voter-threat-2026-11-27": {
+    label: "REPORTED CAMPAIGN REMARK; FULL RECORDING AND RESPONSE PENDING",
+    summary: "Daily Post and P.M. News report an English rendering of remarks attributed to Ebonyi Governor Francis Nwifuru at an Amasiri campaign rally on 27 November. Amnesty International called for an investigation.",
+    caveat: "The original unedited video, independent transcript/translation, full context and an official response were not retrieved. Section 97 of the Electoral Act 2026 prohibits threats of force or violence to compel political support, but no legal finding has been made about this incident."
+  },
+  "henry-franklin-voter-threat-2026-11-28": {
+    label: "VIDEO ATTRIBUTION DISPUTED; INDEPENDENT FORENSICS PENDING",
+    summary: "TheCable reported a video attributed to Henry Ufuoma Franklin and his later denial that the footage was authentic; he claimed AI generation and account hacking. TheCable reported no apparent signs of AI manipulation, but its checks are not conclusive forensic authentication.",
+    caveat: "The earliest original upload, raw file and platform metadata are unavailable. Seek independent forensic analysis, Franklin's evidence of account compromise, and a specific police/party response. Do not link him to the separate Uduere killings without evidence."
+  },
+  "nrs-2026-collections-target": {
+    label: "AGENCY FIGURES RECONCILE; RECEIPTS NOT INDEPENDENTLY VERIFIED",
+    summary: "NRS-reported collections of ₦38.87tn equal 95.48% of the ₦40.71tn target, which rounds to 95.5%. The reported oil-tax, non-oil-tax and non-tax categories sum to ₦38.87tn.",
+    caveat: "This is an arithmetic check of figures reported by the agency through a media briefing, not an audit of collections. Obtain the underlying monthly schedule, approved target document, cash reconciliation and audited records; do not describe the full amount as tax alone."
+  },
+  "abba-yusuf-rogo-projects-2026-11-29": {
+    label: "₦30BN STATE CLAIM; PROJECT STAGES AND COSTS UNRESOLVED",
+    summary: "Kano's government says projects worth more than ₦30bn were inaugurated, inspected or launched in Rogo. PUNCH describes a mix of completed works, an ongoing bridge and a foundation-laying. A Rogo–Bari–Falgore–Mahangi road approval for ₦13.35bn was already announced by the state in January 2025.",
+    caveat: "No itemised project-cost schedule or matched contract IDs were retrieved. The 2025 and 2026 road references may concern the same projects; verify identities, procurement, payments and completion before treating the package as new or delivered."
   }
 };
 
