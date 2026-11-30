@@ -18,7 +18,9 @@ const topics=[
  {key:"parties",label:"Parties"},
  {key:"candidates",label:"Candidates"},
  {key:"courts",label:"Courts"},
- {key:"services",label:"Health & education"}
+ {key:"services",label:"Health & education"},
+ {key:"governance",label:"Governance"},
+ {key:"economy",label:"Economy & public finance"}
 ];
 
 function dateLabel(value:string){
@@ -67,6 +69,8 @@ export default function SabiCheckDesk({spotlights,publishedChecks}:{spotlights:C
    )||(topic==="power"&&/electricity|power|energy/i.test(haystack)
    )||(topic==="courts"&&/court|certificate|eligibility/i.test(haystack)
    )||(topic==="services"&&/health|education|school/i.test(haystack)
+   )||(topic==="governance"&&/governor|state|project|budget|public|government|infrastructure/i.test(haystack)
+   )||(topic==="economy"&&/revenue|tax|finance|budget|debt|nrs|fiscal/i.test(haystack)
    )||(topic==="security"&&/violence|security|peace/i.test(haystack)
    )||(topic==="parties"&&/party|coalition|alliance/i.test(haystack)
    )||(topic==="candidates"&&/candidate|tinubu|obi|atiku/i.test(haystack))

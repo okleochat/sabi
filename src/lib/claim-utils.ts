@@ -42,7 +42,48 @@ const subjectAliases: Record<string, { key: string; label: string; type: string 
   "akpabio": { key: "godswill-akpabio", label: "Godswill Akpabio", type: "public-official" },
   "charles soludo": { key: "charles-soludo", label: "Chukwuma Charles Soludo", type: "elected-official" },
   "soludo": { key: "charles-soludo", label: "Chukwuma Charles Soludo", type: "elected-official" },
-  "chukwuma soludo": { key: "charles-soludo", label: "Chukwuma Charles Soludo", type: "elected-official" }
+  "chukwuma soludo": { key: "charles-soludo", label: "Chukwuma Charles Soludo", type: "elected-official" },
+  "plateau state government": { key: "plateau-state-government", label: "Plateau State Government", type: "public-agency" },
+  "plateau government": { key: "plateau-state-government", label: "Plateau State Government", type: "public-agency" },
+  "national peace committee": { key: "national-peace-committee", label: "National Peace Committee", type: "public-agency" },
+  "bishop matthew hassan kukah committee": { key: "national-peace-committee", label: "National Peace Committee", type: "public-agency" },
+  "ok movement": { key: "ok-movement", label: "OK Movement", type: "political-support-organisation" },
+  "obi kwankwaso movement": { key: "ok-movement", label: "OK Movement", type: "political-support-organisation" },
+  "nigeria democratic congress": { key: "nigeria-democratic-congress", label: "Nigeria Democratic Congress", type: "political-party" },
+  "jarrett tenebe": { key: "jarrett-tenebe", label: "Jarrett Tenebe", type: "party-official" },
+  "2023 ebonyi governorship election": { key: "2023-ebonyi-governorship-election", label: "2023 Ebonyi governorship election", type: "election" },
+  "ebonyi state": { key: "ebonyi-state", label: "Ebonyi State", type: "state" },
+  "francis nwifuru": { key: "francis-nwifuru", label: "Francis Nwifuru", type: "elected-official" },
+  "ifeanyi odii": { key: "ifeanyi-odii", label: "Ifeanyi Odii", type: "gubernatorial-candidate" },
+  "babajide sanwo-olu": { key: "babajide-sanwo-olu", label: "Babajide Sanwo-Olu", type: "elected-official" },
+  "caleb mutfwang": { key: "caleb-mutfwang", label: "Caleb Mutfwang", type: "elected-official" },
+  "federal government": { key: "federal-government", label: "Federal Government of Nigeria", type: "public-agency" },
+  "federal government of nigeria": { key: "federal-government", label: "Federal Government of Nigeria", type: "public-agency" },
+  "edo state police command": { key: "edo-state-police-command", label: "Edo State Police Command", type: "public-agency" },
+  "inec": { key: "inec", label: "Independent National Electoral Commission", type: "public-agency" },
+  "independent national electoral commission": { key: "inec", label: "Independent National Electoral Commission", type: "public-agency" },
+  "nedc": { key: "nedc", label: "North-East Development Commission", type: "public-agency" },
+  "north east development commission": { key: "nedc", label: "North-East Development Commission", type: "public-agency" },
+  "north-east development commission": { key: "nedc", label: "North-East Development Commission", type: "public-agency" },
+  "babagana zulum": { key: "babagana-zulum", label: "Babagana Umara Zulum", type: "elected-official" },
+  "babagana umara zulum": { key: "babagana-zulum", label: "Babagana Umara Zulum", type: "elected-official" },
+  "governor zulum": { key: "babagana-zulum", label: "Babagana Umara Zulum", type: "elected-official" },
+  "ademola adeleke": { key: "ademola-adeleke", label: "Ademola Adeleke", type: "elected-official" },
+  "governor adeleke": { key: "ademola-adeleke", label: "Ademola Adeleke", type: "elected-official" },
+  "osun state government": { key: "osun-state-government", label: "Osun State Government", type: "public-agency" },
+  "osun government": { key: "osun-state-government", label: "Osun State Government", type: "public-agency" },
+  "joash amupitan": { key: "joash-amupitan", label: "Joash Amupitan", type: "public-official" },
+  "inec chairman amupitan": { key: "joash-amupitan", label: "Joash Amupitan", type: "public-official" },
+  "yiaga africa": { key: "yiaga-africa", label: "Yiaga Africa", type: "civil-society-organisation" },
+  "coalition for democracy": { key: "opposition-coalition-2027", label: "Coalition for Democracy", type: "political-coalition" },
+  "peoples democratic party": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "people\u0027s democratic party": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "pdp": { key: "pdp", label: "Peoples Democratic Party", type: "political-party" },
+  "sunday steve karimi": { key: "sunday-steve-karimi", label: "Sunday Steve Karimi", type: "elected-official" },
+  "senator sunday karimi": { key: "sunday-steve-karimi", label: "Sunday Steve Karimi", type: "elected-official" },
+  "nscdc jigawa state command": { key: "nscdc-jigawa-state-command", label: "Nigeria Security and Civil Defence Corps, Jigawa State Command", type: "public-agency" },
+  "nigeria security and civil defence corps": { key: "nscdc", label: "Nigeria Security and Civil Defence Corps", type: "public-agency" },
+  "nscdc": { key: "nscdc", label: "Nigeria Security and Civil Defence Corps", type: "public-agency" }
 };
 
 export function resolveClaimSubject(value: unknown, preferredType = ""): { subject: string; subjectKey: string; subjectType: string } {
@@ -64,6 +105,7 @@ export function impactLabel(value: unknown): string {
     case "negative": return "Negative for subject";
     case "mixed": return "Mixed impact";
     case "neutral": return "Neutral / factual";
-    default: return "Not assessed";
+    case "unclear": return "Unclear impact";
+    default: return "Not classified";
   }
 }

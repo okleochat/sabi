@@ -1007,7 +1007,259 @@ import {stateFoodInsecurity2024,ndhsFoodInsecuritySource} from "@/data/ndhs-food
 import {stateUnderFiveMortality2024,ndhsChildMortalitySource} from "@/data/ndhs-child-mortality";
 import {statePopulation2023,statePopulation2023Source} from "@/data/state-population-2023";
 
-export function getTenureEvidence(person: { office: string; state?: string; termStart?: string }) {
+
+export type OfficeholderDossierUpdate = {
+  id:string;
+  subjectId:string;
+  date:string;
+  speaker:string;
+  wording:string;
+  context:string;
+  impact:"positive"|"negative"|"mixed"|"neutral"|"unclear";
+  status:string;
+  publisher:string;
+  title:string;
+  url:string;
+  supportingSources?:Array<{publisher:string;title:string;url:string}>;
+};
+
+export const officeholderDossierUpdates:OfficeholderDossierUpdate[] = [
+  {
+    id:"tinubu-northeast-peace-pledge-2026-11-25",
+    subjectId:"bola-ahmed-tinubu",
+    date:"2026-11-25",
+    speaker:"President Bola Tinubu, speaking in Maiduguri",
+    wording:"We will achieve that peace, the terrorism will go.",
+    context:"Tinubu urged insurgents to lay down their arms and surrender their weapons during a visit to Maiduguri. This is a public security pledge, not evidence that peace has been achieved; no delivery deadline or measurable target was stated in the report.",
+    impact:"positive",
+    status:"Attributed presidential pledge; outcome not assessable at statement date",
+    publisher:"Reuters",
+    title:"Nigeria's Tinubu promises peace in insurgency-hit region",
+    url:"https://www.reuters.com/world/africa/nigerias-tinubu-promises-peace-insurgency-hit-region-2026-11-25/"
+  },
+  {
+    id:"makinde-opposition-collaboration-2026-11-13",
+    subjectId:"seyi-makinde",
+    date:"2026-11-13",
+    speaker:"Seyi Makinde, Oyo governor and APM presidential candidate, in an Arise Television interview",
+    wording:"I've had engagement with former Vice-President Atiku Abubakar. I've had engagement with H.E. Peter Obi.",
+    context:"Makinde said discussions could lead to rivalry or collaboration depending on circumstances before the 2027 election. A summit involving opposition groups is scheduled for 30 Nov, but no common ticket, formal merger or completed pact had been announced by 27 Nov.",
+    impact:"neutral",
+    status:"Attributed political statement; negotiations pending",
+    publisher:"TheCable",
+    title:"Makinde: I'm open to collaboration with Atiku, Obi",
+    url:"https://www.thecable.ng/makinde-im-open-to-collaboration-with-atiku-obi-tinubu-broke-agreement-with-me/",
+    supportingSources:[{publisher:"TheCable",title:"Makinde denies stepping down for Atiku, says campaign organisation",url:"https://www.thecable.ng/makinde-denies-stepping-down-for-atiku-says-campaign-organisation/"}]
+  },
+  {
+    id:"sanwo-olu-sanitation-cancellation-2026-11-27",
+    subjectId:"babajide-sanwo-olu",
+    date:"2026-11-27",
+    speaker:"Gaji Omobolaji Tajudeen, Permanent Secretary, Office of Environmental Services, in an updated Lagos State Government statement",
+    wording:"The governor is keen on ensuring that the sanitation exercise, which is billed to end at 8:30 am, does not in any way affect the smooth commencement of the mock accreditation at 8:30 am.",
+    context:"Lagos cancelled the monthly environmental sanitation exercise scheduled for 28 Nov after a 26 Nov statement had said it would proceed. The reversal was made to avoid overlap with INEC's mock accreditation and result-upload exercise. This is an administrative coordination decision, not evidence of election quality or environmental outcomes.",
+    impact:"neutral",
+    status:"Official decision reported; original statement not separately retrieved",
+    publisher:"The Sun",
+    title:"Why Sanwo-Olu cancelled November sanitation exercise in Lagos",
+    url:"https://thesun.ng/why-sanwo-olu-cancelled-november-sanitation-exercise-in-lagos/"
+  },
+  {
+    id:"mutfwang-tafi-gana-response-2026-11-26",
+    subjectId:"caleb-mutfwang",
+    date:"2026-11-26",
+    speaker:"Joyce Lohya Ramnap, Plateau Commissioner for Information and Communication, speaking for the state government",
+    wording:"So far, relative calm has been established.",
+    context:"The government said Governor Mutfwang directed security operatives to take strategic measures after the Tafi-Gana attack. Channels later quoted police at 17 dead and four injured; The Guardian reported 19 deaths and Daily Post quoted a community youth leader at 22. No revised police tally or hospital register was located. The government's assessment of relative calm remains unverified.",
+    impact:"unclear",
+    status:"Attributed government statement; security outcome and final casualty count unresolved",
+    publisher:"Premium Times / Channels Television",
+    title:"Plateau condemns attack on community; casualty figures remain unresolved",
+    url:"https://www.premiumtimesng.com/news/top-news/928234-16-die-in-plateau-attacks-mutfwang-orders-security-measures.html",
+    supportingSources:[{publisher:"Channels Television",title:"16 killed as gunmen attack Plateau community",url:"https://www.channelstv.com/2026/11/26/16-killed-as-gunmen-attack-plateau-community/"},{publisher:"The Guardian",title:"Death toll rises to 19 in Plateau community attack",url:"https://guardian.ng/news/death-toll-rises-to-19-in-plateau-community-attack-four-injured/"},{publisher:"Daily Post",title:"Death toll in Plateau community attack rises to 22",url:"https://dailypost.ng/2026/11/27/death-toll-in-plateau-community-attack-rises-to-22/"}]
+  },
+  {
+    id:"nwifuru-opposition-poverty-budget-claim-2026-11-27",
+    subjectId:"francis-nwifuru",
+    date:"2026-11-26",
+    speaker:"Ifeanyi Chukwuma Odii, PDP Ebonyi governorship candidate, at the party's campaign flag-off",
+    wording:"Reported paraphrase: Odii said national assessments showed nearly eight in ten Ebonyi residents were multidimensionally poor and that agriculture received less than two per cent of the 2025 state budget.",
+    context:"The NBS 2022 MPI records 78.0% incidence for Ebonyi in its 2021/22 reference period. The original 2025 approved budget PDF gives agriculture N6.57202bn of N444.978bn (about 1.48%); a 2026 approved-budget historical table lists N5.67202bn (about 1.28%). Both are below 2%, but the exact allocation conflicts. These historical figures do not establish current 2026 poverty or prove the governor caused the outcome.",
+    impact:"negative",
+    status:"Attributed opposition criticism; historical poverty figure and less-than-2% budget threshold supported, exact budget allocation discrepant",
+    publisher:"The Sun / NBS / Ebonyi State Government",
+    title:"Odii challenges Ebonyi poverty and agriculture priorities",
+    url:"https://thesun.ng/2027-odii-vows-to-end-poverty-industrialise-ebonyi/",
+    supportingSources:[{publisher:"National Bureau of Statistics",title:"Nigeria Multidimensional Poverty Index Survey Results 2022",url:"https://www.nigerianstat.gov.ng/pdfuploads/NIGERIA%20MULTIDIMENSIONAL%20POVERTY%20INDEX%20SURVEY%20RESULTS%202022.pdf"},{publisher:"Ebonyi State Government",title:"2025 Approved Budget",url:"https://ebonyistate.gov.ng/storage/documents/min-1-ebsg-2025-approved-budgetpdf-1738259476.pdf"},{publisher:"Ebonyi State Government",title:"2026 Approved Budget (historical 2025 column)",url:"https://www.ebonyistate.gov.ng/storage/documents/min-1-2026-approved-budgetpdf-1769898846.pdf"}]
+  },
+  {
+    id:"nwifuru-2023-election-denial-allegation-2026-11-27",
+    subjectId:"francis-nwifuru",
+    date:"2026-11-26",
+    speaker:"Ifeanyi Chukwuma Odii, PDP Ebonyi governorship candidate, at the party's campaign flag-off",
+    wording:"Reported paraphrase: Odii alleged that he was denied victory despite winning the 2023 Ebonyi governorship poll.",
+    context:"INEC declared Francis Nwifuru winner with 199,131 votes; Odii received 80,191. The Ebonyi tribunal, Court of Appeal and Supreme Court upheld Nwifuru's return; the Supreme Court dismissed Odii's appeal in January 2024. The allegation is not supported by the official result or final court record, though the original 2026 speech and any specific evidence of irregularities have not been retrieved.",
+    impact:"negative",
+    status:"Attributed opposition allegation; official result and final court outcomes contradict the claim that Odii was the declared winner",
+    publisher:"The Sun / PUNCH / Vanguard",
+    title:"Odii alleges he was denied victory in 2023 Ebonyi election",
+    url:"https://thesun.ng/2027-odii-vows-to-end-poverty-industrialise-ebonyi/",
+    supportingSources:[{publisher:"PUNCH",title:"APC's Nwifuru declared winner of Ebonyi governorship election",url:"https://punchng.com/breaking-apcs-nwifuru-declared-winner-of-ebonyi-gov-election/"},{publisher:"Vanguard",title:"Supreme Court affirms Nwifuru as Ebonyi State Governor",url:"https://www.vanguardngr.com/2024/01/breaking-supreme-court-affirms-nwifuru-as-ebonyi-state-governor/"}]
+  },
+  {
+    "id": "mbah-enugu-declaration-apc-endorsement-2026-11-28",
+    "subjectId": "peter-mbah",
+    "date": "2026-11-28",
+    "speaker": "Peter Mbah, Governor of Enugu State, at the APC presidential campaign rally in Enugu",
+    "wording": "On 16th January 2027, we will come out and vote massively for APC! Vote the President. Vote our senators. Vote our House of Representatives members. And repeat the same on 6th February for the governors and members of the State Houses of Assembly. It will be APC all the way.",
+    "context": "Mbah unveiled what he called the Enugu Declaration and urged the South-East to support Tinubu and APC candidates. This is a political endorsement and prediction about future votes, not a poll.",
+    "impact": "positive",
+    "status": "Official state release and contemporaneous reporting confirm the endorsement; actual voter preference remains unknown",
+    "publisher": "Enugu State Government",
+    "title": "Gov Mbah Leads 'Enugu Declaration' as S'East Backs Tinubu's Re-election",
+    "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "PUNCH",
+        "title": "Mbah unveils 'Enugu Declaration', urges South-East to back Tinubu",
+        "url": "https://punchng.com/2027-mbah-unveils-enugu-declaration-urges-south-east-to-back-tinubu/"
+      }
+    ]
+  },
+  {
+    "id": "mbah-smart-schools-phcs-reform-attribution-2026-11-28",
+    "subjectId": "peter-mbah",
+    "date": "2026-11-28",
+    "speaker": "Peter Mbah, Governor of Enugu State, at the APC presidential campaign rally in Enugu",
+    "wording": "The State House reported that Mbah cited “268 Smart Green Schools, 260 Type-2 Primary Healthcare Centres and thousands of classrooms,” saying these investments were made possible by President Tinubu's reforms, including fuel-subsidy removal.",
+    "context": "The official release does not say every school and health centre is fully completed, equipped and operational. Earlier independent reporting found incomplete school works and reported only 30 of 260 PHCs complete in April 2026.",
+    "impact": "positive",
+    "status": "Government claim recorded; current completion, operational status and causal attribution require updated project-level evidence",
+    "publisher": "Enugu State Government / TheCable / Premium Times",
+    "title": "Enugu Declaration: Mbah cites school and PHC investments",
+    "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "TheCable",
+        "title": "Investigation: Enugu smart schools and work quality",
+        "url": "https://www.thecable.ng/investigation-in-enugu-smart-schools-get-all-attention-but-concerns-remain-over-work-quality-part-ii/"
+      },
+      {
+        "publisher": "Premium Times",
+        "title": "We're spending N24 billion for 260 new PHCs in Enugu — Official",
+        "url": "https://www.premiumtimesng.com/news/more-news/874607-were-spending-n24-billion-for-260-new-phcs-in-enugu-official.html"
+      }
+    ]
+  },
+  {
+    "id": "uzodimma-southeast-tinubu-endorsement-2026-11-28",
+    "subjectId": "hope-uzodimma",
+    "date": "2026-11-28",
+    "speaker": "Hope Uzodimma, Governor of Imo State and Chairman of the South-East Governors' Forum, at the Enugu APC rally",
+    "wording": "We have resolved that the entire South-East and indeed Ndigbo will vote massively for President Bola Ahmed Tinubu.",
+    "context": "Uzodimma presented the statement as a collective regional endorsement. PUNCH reports that Otti left before the rally after the airport reception; Otti had previously said Uzodimma could not speak for every governor.",
+    "impact": "positive",
+    "status": "Attributed endorsement confirmed; collective authority and scope unresolved, and not a measure of voter preference",
+    "publisher": "PUNCH",
+    "title": "Opposition parties no longer exist – Tinubu",
+    "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/",
+    "supportingSources": [
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      },
+      {
+        "publisher": "Vanguard",
+        "title": "Otti says Uzodimma cannot speak for every South-East governor",
+        "url": "https://www.vanguardngr.com/2026/07/why-uzodimma-cant-speak-for-every-s-east-gov-on-tinubus-re-election-by-otti/amp/"
+      }
+    ]
+  },
+  {
+    "id": "otti-response-to-regional-endorsement-2026-07-24",
+    "subjectId": "alex-otti",
+    "date": "2026-07-24",
+    "speaker": "Alex Otti, Governor of Abia State, responding to Hope Uzodimma's claim that all five South-East governors supported Tinubu's re-election",
+    "wording": "He cannot speak for everybody.",
+    "context": "Otti said Uzodimma could express his own view but could not speak for all South-East governors. On 28 November, Enugu State said Otti attended the airport reception; PUNCH reported he left before the rally. No new endorsement by Otti was located.",
+    "impact": "neutral",
+    "status": "Previous public counterstatement; current collective endorsement still requires a signed resolution or individual confirmations",
+    "publisher": "Vanguard",
+    "title": "Why Uzodimma can't speak for every S/East gov on Tinubu's re-election",
+    "url": "https://www.vanguardngr.com/2026/07/why-uzodimma-cant-speak-for-every-s-east-gov-on-tinubus-re-election-by-otti/amp/",
+    "supportingSources": [
+      {
+        "publisher": "PUNCH",
+        "title": "Tinubu's Enugu rally",
+        "url": "https://punchng.com/opposition-parties-no-longer-exist-tinubu/"
+      },
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      }
+    ]
+  },
+  {
+    "id": "nwifuru-tinubu-southeast-endorsement-2026-11-28",
+    "subjectId": "francis-nwifuru",
+    "date": "2026-11-28",
+    "speaker": "Francis Nwifuru, Governor of Ebonyi State, at the Enugu APC presidential campaign rally",
+    "wording": "He's the only man that believes that Ndigbo have everything to be in this country. He's the only man that has remembered the Igbo and believes that an Igbo man can be given a responsibility.",
+    "context": "Nwifuru publicly endorsed Tinubu and urged the South-East to reciprocate federal interventions with votes. This is political support and an evaluative claim, not a measured performance finding.",
+    "impact": "positive",
+    "status": "Attributed political endorsement; cited development record requires separate project-level assessment",
+    "publisher": "The Nation",
+    "title": "South-east governors unveil 'Enugu Declaration', back Tinubu's re-election",
+    "url": "https://thenationonlineng.net/2027-southeast-govs-unveil-enugu-declaration-back-tinubus-re-election/",
+    "supportingSources": [
+      {
+        "publisher": "Enugu State Government",
+        "title": "Enugu Declaration",
+        "url": "https://enugustate.gov.ng/2026/11/28/gov-mbah-leads-enugu-declaration-as-seast-backs-tinubus-re-election/"
+      }
+    ]
+  },
+  {
+    id:"nwifuru-amasiri-campaign-remarks-2026-11-27",
+    subjectId:"francis-nwifuru",
+    date:"2026-11-27",
+    speaker:"Francis Nwifuru, Governor of Ebonyi State, at an APC campaign rally in Amasiri, Afikpo North LGA",
+    wording:"Reported English translation: “If you don’t vote for APC, I will deal with you people. I will definitely win, and when I do, I will deal with you in the worst way possible.”",
+    context:"Daily Post and P.M. News reported this English rendering of remarks delivered in a local dialect at an APC campaign event. Amnesty International called for an investigation. The original unedited recording, an independent transcript/translation and the governor's full response were not located by 30 November 2026. This entry records the reported remark, not a legal finding or conclusion about intent.",
+    impact:"negative",
+    status:"Video-reported campaign remark; translation, full context and official response remain to be verified",
+    publisher:"P.M. News / Daily Post",
+    title:"Vote for me or face persecution – Ebonyi state governor tells residents",
+    url:"https://pmnewsnigeria.com/2026/11/28/vote-for-me-or-face-persecution-ebonyi-state-governor-tells-residents/",
+    supportingSources:[
+      {publisher:"Daily Post",title:"2027: 'I'll deal with you if you don’t vote APC’ – Nwifuru threatens Ebonyi community",url:"https://dailypost.ng/2026/11/28/2027-ill-deal-with-you-if-you-dont-vote-apc-nwifuru-threatens-ebonyi-community-video/"},
+      {publisher:"The Whistler",title:"Amnesty condemns Ebonyi governor over fresh threats against Amasiri residents",url:"https://thewhistler.ng/amnesty-condemns-ebonyi-governor-over-fresh-threats-against-amasiri-residents/"},
+      {publisher:"National Assembly",title:"Electoral Act, 2026, section 97",url:"https://nass.gov.ng/documents/download/11248"}
+    ]
+  },
+  {
+    id:"abba-yusuf-rogo-campaign-projects-2026-11-29",
+    subjectId:"abba-yusuf",
+    date:"2026-11-29",
+    speaker:"Sunusi Tofa, Kano Commissioner for Information and Internal Affairs, in a statement about Governor Abba Kabir Yusuf's Rogo visit",
+    wording:"Reported state-government claim: projects worth more than ₦30bn were inaugurated, inspected or launched during the governor's 29 November visit to Rogo LGA.",
+    context:"PUNCH reported a package including a five-kilometre road, the Rogo–Bari–Falgore–Mahangi road, a foundation-laying for a School of Health Science and Technology, and inspection of the ongoing Rogo–Gwangwan–Sundu Bridge. The reported total is not itemised and combines different project stages. Kano State Government had already announced a ₦13.35bn approval for the Rogo–Bari–Falgore–Mahangi road in January 2025 and said preliminary work had begun; its January 2025 statement also said a five-kilometre dualised road in Rogo was being reviewed for reassignment. The contract identities and current completion status have not been reconciled.",
+    impact:"positive",
+    status:"Attributed state-government project claim; value, project identity and completion status not independently verified",
+    publisher:"PUNCH / Kano State Government",
+    title:"Yusuf kicks off re-election campaign with N30bn projects",
+    url:"https://punchng.com/2027-yusuf-kicks-off-re-election-campaign-with-n30bn-projects/",
+    supportingSources:[
+      {publisher:"Kano State Government",title:"Governor Yusuf Approves N13.3bn Rogo-Mahangi Reconstruction to Ease Farm Produce Movement",url:"https://kanostate.gov.ng/governor-yusuf-approves-n13-3bn-rogo-mahangi-reconstruction-to-ease-farm-produce-movement/"},
+      {publisher:"Kano State Government",title:"Kano Governor Commissions 9km Road to Boost Market Linkages in Rogo",url:"https://kanostate.gov.ng/kano-governor-commissions-9km-road-to-boost-market-linkages-in-rogo/"}
+    ]
+  }
+
+];
+
+export function getTenureEvidence(person: { id?: string; name?: string; office: string; state?: string; termStart?: string }) {
   const scope = person.office === "President" ? "national" : "subnational";
   const sources = tenureEvidenceSources.filter(source =>
     source.officeScope === "both" || source.officeScope === scope ||
@@ -1197,5 +1449,5 @@ export function getTenureEvidence(person: { office: string; state?: string; term
       },
     );
   }
-  return { sources, observations, quarterlyLabourSeries: person.office === "President" ? quarterlyLabourSeries2022To2024 : [] };
+  return { sources, observations, quarterlyLabourSeries: person.office === "President" ? quarterlyLabourSeries2022To2024 : [], updates: officeholderDossierUpdates.filter(item => item.subjectId === person.id) };
 }
