@@ -2708,4 +2708,28 @@ export const starterResearchClaims: Array<Record<string, any>> = [
   origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
 }
 
+,
+{
+  id:"sabi-research-chatham-house-apc-official-miscaption-2026-11-30",
+  claim:"Online posts portrayed the man wearing an APC cap outside Chatham House during INEC Chairman Joash Amupitan's 12 November 2026 panel appearance as an INEC official accompanying the Commission, implying political alignment between INEC and the APC.",
+  claimType:"public-statement",assessmentType:"Political misinformation / miscaptioned image and institutional impartiality",
+  subject:"Independent National Electoral Commission",subjectKey:"inec",subjectType:"public-agency",impact:"negative",
+  status:"researching",reviewStatus:"researching",reviewPriority:"high",
+  claimSource:"Posts circulated on social media in mid-November 2026; Reuters Fact Check reported on 30 November 2026 that the photograph was miscaptioned.",
+  context:"Reuters identified the man as Tunde Doherty, chairman of the APC's UK branch, using APC UK video and footage from another party event. Doherty confirmed he attended as APC UK chair and wore the cap to show his political identity, not as an INEC official. Chatham House panel participant Cheta Nwanze said Doherty neither arrived with nor departed alongside the INEC delegation. Chatham House declined to disclose guest details and INEC did not respond to Reuters. The identity correction addresses this photograph and the specific allegation that the man was an INEC official; it does not independently establish INEC's broader neutrality or impartiality.",
+  sourceUrl:"https://www.reuters.com/fact-check/nigerian-ruling-party-official-misidentified-electoral-staff-2026-11-30/",
+  supportingUrls:["https://chxta1.substack.com/p/what-i-saw-at-chatham-house-vs-what","https://perma.cc/USE4-TVPF","https://perma.cc/HN2R-MH8Y"],
+  researchNotes:"Reuters published a fact-check rating the image claim miscaptioned on 30 November 2026. Reuters says it identified Tunde Doherty as APC UK's branch chairman and reports Doherty's confirmation and an eyewitness account from Chatham House panellist Cheta Nwanze. Preserve this as a reported paraphrase, not a fabricated verbatim quote. Before any Sabi Check verdict or publication, retrieve the original posts and complete archive snapshots, inspect the underlying original photograph and source video, and seek an INEC response. Keep two questions separate: (1) whether the pictured man was an INEC official (Reuters reports that he was not); and (2) whether INEC acted impartially at the event or in its broader work (not established by the photograph correction).",
+  reviewSummary:"Reuters identified the man in the photograph as APC UK chairman Tunde Doherty, not an INEC official, and reported eyewitness corroboration that he did not travel with the INEC delegation. The specific photo-based allegation is contradicted by Reuters' reporting; broader institutional impartiality remains a separate question.",
+  findings:"",verdict:"",
+  evidence:[
+    {title:"Nigerian ruling party official misidentified as electoral staff",publisher:"Reuters Fact Check, 30 November 2026",url:"https://www.reuters.com/fact-check/nigerian-ruling-party-official-misidentified-electoral-staff-2026-11-30/",sourceType:"independent-fact-check"},
+    {title:"What I saw at Chatham House vs what people are claiming",publisher:"Cheta Nwanze, 14 November 2026",url:"https://chxta1.substack.com/p/what-i-saw-at-chatham-house-vs-what",sourceType:"eyewitness-account"},
+    {title:"Archived APC UK response",publisher:"APC UK, archived post",url:"https://perma.cc/USE4-TVPF",sourceType:"party-response-archive"},
+    {title:"Archived original social-media posts",publisher:"Perma.cc archive",url:"https://perma.cc/HN2R-MH8Y",sourceType:"original-post-archive"}
+  ],
+  contact:"",state:"National",isTimeSensitive:true,createdAt:"2026-11-30T10:45:00.000Z",submittedAt:"2026-11-30T10:45:00.000Z",updatedAt:"2026-11-30T10:45:00.000Z",
+  origin:"sabi-research",originLabel:"Sabi newsroom research",alertStatus:"not_applicable",seedVersion:1
+}
+
 ];
