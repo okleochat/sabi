@@ -343,12 +343,11 @@ export const reviewedClaimResearch: Array<Record<string, any>> = [
     verdict: "Summit and cooperation resolutions confirmed; common ticket unresolved",
     evidence: [
       { title: "Opposition coalition to hold 2 unity rallies ahead of 2027 elections", publisher: "News Agency of Nigeria, 30 November 2026", url: "https://nannews.ng/rallies/", sourceType: "communique-as-reported" },
-      { title: "Opposition parties adopt three documents at Abuja summit", publisher: "Premium Times, 30 November 2026", url: "https://www.premiumtimesng.com/news/top-news/929144-inec-rejects-peter-obis-master-rigger-remark-against-amupitan.html", sourceType: "independent-reporting" },
-      { title: "2027 opposition summit: parties agree joint election protection committee, two rallies", publisher: "Premium Times, 1 December 2026", url: "https://www.premiumtimesng.com/news/top-news/929xxx-opposition-summit-outcome.html", sourceType: "independent-reporting" }
+      { title: "Opposition parties adopt three documents at Abuja summit", publisher: "Premium Times, 30 November 2026", url: "https://www.premiumtimesng.com/news/headlines/929088-mum-on-common-flagbearer-coalition-for-democracy-end-summit-without-detailed-cooperation-deals.html", sourceType: "independent-reporting" }
     ],
     context: "Abuja summit held 30 November 2026; status rechecked on 1 December 2026.",
     sourceUrl: "https://nannews.ng/rallies/",
-    supportingUrls: ["https://www.premiumtimesng.com/news/top-news/929144-inec-rejects-peter-obis-master-rigger-remark-against-amupitan.html"],
+    supportingUrls: ["https://www.premiumtimesng.com/news/headlines/929088-mum-on-common-flagbearer-coalition-for-democracy-end-summit-without-detailed-cooperation-deals.html"],
     contact: "", isTimeSensitive: true, createdAt: researchDate, submittedAt: researchDate, updatedAt: "2026-12-01T20:45:00.000Z",
     origin: "sabi-research", originLabel: "Sabi newsroom research", alertStatus: "not_applicable", verdictStatus: "approved"
   },
