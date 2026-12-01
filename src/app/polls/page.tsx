@@ -19,6 +19,7 @@ const categoryLabel:Record<string,string>={
  "election-risk-perception":"ELECTION-RISK PERCEPTION",
  "issue-priorities":"VOTER ISSUE PRIORITIES",
  "candidate-choice-criteria":"CANDIDATE CHOICE CRITERIA",
+ "election-information":"ELECTION INFORMATION / MISINFORMATION EXPOSURE",
 };
 
 export default function PollingDeskPage(){
