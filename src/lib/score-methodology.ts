@@ -5,7 +5,7 @@
  * a term is not, by that fact alone, attributable to the officeholder.
  */
 export const publicRecordMethodology = {
-  version: "3.2.0",
+  version: "3.3.0",
   scale: {
     minimum: 1,
     maximum: 10,
@@ -47,7 +47,13 @@ export const publicRecordMethodology = {
       health: "NDHS 2024 DPT3, measles second-dose and pneumococcal conjugate vaccine coverage are averaged equally against universal-coverage reference values.",
       infrastructure: "NDHS 2024 access to at least basic drinking water, at least basic sanitation and electricity are averaged equally against universal-access reference values.",
     },
-    exclusions: "National security remains unscored until the pre-tenure and current-period security series use compatible event definitions and source vintages. Integrity and promise delivery remain unscored until individual-level legal outcomes and a verified presidential commitment ledger are published. Do not fill these gaps with agency-wide enforcement totals or incomparable ACLED extracts.",
+    exclusions: "National security remains unscored until the pre-tenure and current-period security series use compatible event definitions and source vintages. Integrity and promise delivery remain unscored until officeholder-specific commitment registers and individually attributable, verified evidence are available. Impact remains unscored until tenure-aligned baseline/outcome data cover at least 3 of 5 dimensions and 60% of planned weight. Do not fill these gaps with agency-wide enforcement totals, allegations, or incomparable ACLED extracts.",
+  },
+  integrityImpactScoring: {
+    integrity: "Uses calculateIntegrityScore on the complete officeholder-specific commitment register. Each commitment needs attributable wording, a deadline, responsible government tier, predeclared weight and approved evidence status. A provisional numerical score requires at least one approved, assessable commitment; the catalogue is complete only when at least 60% of identifiable commitments are represented. Allegations, investigations and pending cases are not findings of guilt.",
+    impact: "Uses calculateImpactScore across five dimensions: living standards, health, education, economy/infrastructure, and safety/governance. A numerical score requires at least three approved, assessable dimensions and at least 60% of planned weight, with a tenure-aligned baseline and comparable outcome series. A current jurisdictional snapshot is not substituted for attributable impact.",
+    currentStatus: "No officeholder-specific integrity or impact score is currently published because the repository does not yet contain complete approved commitment registers or a qualifying tenure-aligned five-dimension outcome dataset. The UI displays NOT SCORED rather than zero.",
+    separation: "Integrity and impact scores are separate from the eight public-performance category indices and are not included in the Sabi Overall Score.",
   },
   categoryScoring: {
     commonRule: "Pre-register the category's indicators, direction of improvement, weights and benchmarks before calculating an officeholder's grade. Use the same indicator definitions and scoring transformations for every comparable officeholder. Weights reflect the indicator's substantive importance and measurement quality, not how many rows happen to be available.",
@@ -91,7 +97,7 @@ export const publicRecordMethodology = {
     },
     integrityCommitments: {
       indicators: "Use original election manifesto and attributable pledges; court filings and final judgments; audit findings; procurement disclosures; asset declarations where public; and independently verified implementation evidence.",
-      rule: "Track each commitment's wording, date, deadline, responsible tier of government, measurable output and delivery status. Distinguish allegations, investigations, charges, convictions and final appeals. Agency enforcement totals are not a personal integrity rating.",
+      rule: "Track each commitment's wording, date, deadline, responsible tier of government, measurable output and delivery status. Distinguish allegations, investigations, charges, convictions and final appeals; never infer guilt from an allegation or pending proceeding. Agency enforcement totals are not a personal integrity rating.",
     },
   },
   indexTypes: {
