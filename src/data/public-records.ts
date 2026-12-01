@@ -6,6 +6,7 @@
  */
 import { stateFoodInsecurity2024, ndhsFoodInsecuritySource } from "@/data/ndhs-food-insecurity";
 import { stateSecurity2024To2025, stateSecuritySource } from "@/data/security-state-2024-25";
+import { calculateImpactScore, calculateIntegrityScore } from "@/lib/score-engine";
 import { stateDhIs2Immunisation2023To2024 } from "@/data/dhis2-immunisation";
 import { statePopulation2023 } from "@/data/state-population-2023";
 import { stateLabourBaseline2023 } from "@/data/tenure-evidence";
@@ -187,13 +188,14 @@ const nationalIndicators: PublicIndicator[] = [
     note: "National consumer-price measure. The comparison shows a lower year-on-year inflation rate, not a fall in the overall price level. It cannot by itself isolate the effect of any one officeholder.",
   },
   {
-    id: "real-gdp-growth-2026-q2", category: "national-economy",
-    label: "Real GDP growth (year-on-year)", value: 4.43, unit: "%",
-    displayValue: "4.43%", period: "Q2 2026", sourceLabel: "Second Quarter 2026 Economic Report",
-    publisher: "Central Bank of Nigeria", sourceUrl: "https://www.cbn.gov.ng/Out/2026/RSD/Second%20Quarter%202026%20Economic%20Report.pdf",
-    publishedAt: "2026",
-    comparison: { displayValue: "4.23%", period: "Q2 2025", note: "Real GDP year-on-year growth in the corresponding quarter a year earlier." },
-    note: "National real GDP growth for the quarter. This is a macroeconomic observation, not a causal estimate of presidential contribution.",
+    id: "real-gdp-growth-2026-q3", category: "national-economy",
+    label: "Real GDP growth (year-on-year)", value: 4.99, unit: "%",
+    displayValue: "4.99%", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    comparison: { displayValue: "3.98%", period: "Q3 2025", note: "Real GDP year-on-year growth in the corresponding quarter a year earlier, as reported by NBS." },
+    note: "National real GDP growth for the quarter. The NBS catalogue lists the Q3 2026 report released 30 November; the downloadable ZIP was not directly readable in this review, so the 4.99% figure was cross-checked against multiple reports citing NBS. This is a macroeconomic observation, not a causal estimate of presidential contribution.",
   },
   {
     id: "food-inflation-2026-10", category: "national-economy",
@@ -240,11 +242,110 @@ const nationalIndicators: PublicIndicator[] = [
   },
   {
     id: "public-debt-2026-q2", category: "national-economy",
-    label: "Total public debt", value: 166.7, unit: "₦ trillion",
-    displayValue: "₦166.7tn", period: "Q2 2026", sourceLabel: "Nigeria Macro Dashboard",
-    publisher: "Federal Ministry of Finance", sourceUrl: "https://finance.gov.ng/?page_id=26",
-    publishedAt: "November 2026",
-    note: "National total public-debt stock as reported on the Finance Ministry dashboard. Read with the debt-to-GDP ratio, debt service, maturity profile and revenue capacity; the nominal stock alone does not establish debt sustainability.",
+    label: "Total public debt", value: 166.79, unit: "₦ trillion",
+    displayValue: "₦166.79tn", period: "Q2 2026 (30 June)", sourceLabel: "Nigeria's Total Public Debt as at June 30, 2026",
+    publisher: "Debt Management Office", sourceUrl: "https://www.dmo.gov.ng/debt-profile/total-public-debt",
+    secondarySourceUrl: "https://www.cbn.gov.ng/Out/2026/RSD/Second%20Quarter%202026%20Economic%20Report.pdf",
+    publishedAt: "25 September 2026",
+    note: "DMO reported total public debt of ₦166.79tn at 30 June 2026, including federal and subnational obligations. The previous rounded ₦166.7tn value is replaced with the DMO's published precision. Read with debt-to-GDP, debt service, maturity profile and revenue capacity; nominal stock alone does not establish debt sustainability.",
+  },
+  {
+    id: "industry-growth-2026-q3", category: "national-economy",
+    label: "Industry sector real growth (year-on-year)", value: 5.90, unit: "%",
+    displayValue: "5.90%", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    comparison: { displayValue: "3.77%", period: "Q3 2025", note: "Industry sector real growth in the corresponding quarter a year earlier." },
+    note: "Sectoral real growth; this is not a measure of employment, wages or household income.",
+  },
+  {
+    id: "services-growth-2026-q3", category: "national-economy",
+    label: "Services sector real growth (year-on-year)", value: 5.67, unit: "%",
+    displayValue: "5.67%", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    comparison: { displayValue: "4.15%", period: "Q3 2025", note: "Services sector real growth in the corresponding quarter a year earlier." },
+    note: "Sectoral real growth; it does not by itself show service quality, job quality or household affordability.",
+  },
+  {
+    id: "agriculture-growth-2026-q3", category: "national-economy",
+    label: "Agriculture sector real growth (year-on-year)", value: 3.38, unit: "%",
+    displayValue: "3.38%", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    comparison: { displayValue: "3.79%", period: "Q3 2025", note: "Agriculture sector real growth in the corresponding quarter a year earlier." },
+    note: "Sectoral real growth slowed year-on-year; it is not a direct measure of food output, food prices or farm household income.",
+  },
+  {
+    id: "nominal-gdp-2026-q3", category: "national-economy",
+    label: "Nominal GDP", value: 133.72, unit: "₦ trillion",
+    displayValue: "₦133.72tn", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    note: "Nominal GDP is measured at current prices and is not directly comparable to real GDP growth. NBS reported nominal year-on-year growth of 17.73%.",
+  },
+  {
+    id: "nominal-gdp-growth-2026-q3", category: "national-economy",
+    label: "Nominal GDP growth (year-on-year)", value: 17.73, unit: "%",
+    displayValue: "17.73%", period: "Q3 2026", sourceLabel: "Nigerian Gross Domestic Product Report Q3 2026",
+    publisher: "National Bureau of Statistics", sourceUrl: "https://microdata.nigerianstat.gov.ng/index.php/catalog/147/related-materials",
+    secondarySourceUrl: "https://www.tvcnews.tv/nigerias-gdp-growth-rises-to-4-99-in-q3-2026-nbs/",
+    publishedAt: "30 November 2026",
+    note: "Nominal growth includes price effects and must not be interpreted as real output growth.",
+  },
+  {
+    id: "electricity-metering-rate-2026-10", category: "infrastructure",
+    label: "National electricity customer metering rate", value: 64.69, unit: "%",
+    displayValue: "64.69%", period: "End October 2026", sourceLabel: "September & October 2026 Metering Status Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-september-october-2026-metering-factsheet/",
+    publishedAt: "26 November 2026",
+    comparison: { displayValue: "63.99%", period: "September 2026", note: "NERC reported the previous month's national metering rate." },
+    note: "NERC reported 8,352,714 metered customers out of 12,912,114 active customers. This is customer metering coverage, not household electricity access or hours of supply; it is not currently included in the NDHS-based infrastructure score.",
+  },
+  {
+    id: "electricity-generation-2026-10", category: "infrastructure",
+    label: "Average hourly grid-connected generation", value: 4047, unit: "MW",
+    displayValue: "4,047 MW", period: "October 2026", sourceLabel: "October 2026 Operational Performance Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-october-operational-performance-factsheet/",
+    publishedAt: "11 November 2026",
+    comparison: { displayValue: "4,744 MW", period: "October 2026 average available capacity", note: "Available capacity is a different measure from actual average hourly generation." },
+    note: "NERC reported 85% utilisation of average available capacity. Generation is not equivalent to electricity delivered to households, reliability, duration or affordability; it is not currently included in the NDHS-based infrastructure score.",
+  },
+  {
+    id: "electricity-billing-efficiency-2026-09", category: "infrastructure",
+    label: "Electricity billing efficiency", value: 79.31, unit: "%",
+    displayValue: "79.31%", period: "September 2026", sourceLabel: "September 2026 Commercial Performance Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-september-commercial-performance-factsheet/",
+    publishedAt: "27 November 2026",
+    note: "NERC reported ₦270.49bn billed from ₦341.05bn energy received. Billing efficiency is distinct from collection efficiency and metering coverage.",
+  },
+  {
+    id: "electricity-collection-efficiency-2026-09", category: "infrastructure",
+    label: "Electricity collection efficiency", value: 82.39, unit: "%",
+    displayValue: "82.39%", period: "September 2026", sourceLabel: "September 2026 Commercial Performance Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-september-commercial-performance-factsheet/",
+    publishedAt: "27 November 2026",
+    note: "NERC reported total revenue collection of ₦222.86bn. Collection efficiency is not the same as billing efficiency or technical supply reliability.",
+  },
+  {
+    id: "electricity-recovery-efficiency-2026-09", category: "infrastructure",
+    label: "Electricity revenue recovery efficiency", value: 79.66, unit: "%",
+    displayValue: "79.66%", period: "September 2026", sourceLabel: "September 2026 Commercial Performance Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-september-commercial-performance-factsheet/",
+    publishedAt: "27 November 2026",
+    note: "NERC reported overall recovery efficiency and a 2.03% increase from the previous month. This is a commercial-performance measure, not an electricity access measure.",
+  },
+  {
+    id: "electricity-revenue-collected-2026-09", category: "infrastructure",
+    label: "Electricity revenue collected", value: 222.86, unit: "₦ billion",
+    displayValue: "₦222.86bn", period: "September 2026", sourceLabel: "September 2026 Commercial Performance Factsheet",
+    publisher: "Nigerian Electricity Regulatory Commission", sourceUrl: "https://nerc.gov.ng/media/nerc-publishes-september-commercial-performance-factsheet/",
+    publishedAt: "27 November 2026",
+    note: "NERC reported the month's nominal collections. This is not a household affordability or service-quality measure.",
   },
   {
     id: "vaccination-national-ndhs-2023-24", category: "health",
@@ -488,7 +589,7 @@ const healthExecutionPeers = stateJurisdictions.map(state => stateData[state]?.h
 function getNationalSnapshotScores(): CategoryScore[] {
   const headline = nationalIndicators.find(item => item.id === "headline-inflation-2026-10");
   const food = nationalIndicators.find(item => item.id === "food-inflation-2026-10");
-  const gdp = nationalIndicators.find(item => item.id === "real-gdp-growth-2026-q2");
+  const gdp = nationalIndicators.find(item => item.id === "real-gdp-growth-2026-q3");
   const scores: CategoryScore[] = [];
 
   // CBN's stated medium-term objective is single-digit inflation. Use 9% as
@@ -520,7 +621,7 @@ function getNationalSnapshotScores(): CategoryScore[] {
       id: "economy-jobs", label: "Economy, employment & productivity",
       value: Math.max(1, Math.min(10, Number((10 * gdp.value / 5).toFixed(1)))),
       evidenceCount: 1, expectedEvidence: 1,
-      evidenceLabel: "CBN real GDP growth · historical national-plan benchmark",
+      evidenceLabel: "NBS real GDP growth · historical national-plan benchmark",
       period: gdp.period, comparisonGroup: "5% average real-GDP growth objective in NDP 2021–2025",
       scope: "national-snapshot", provisional: true,
       benchmarkSourceUrl: "https://nigeriareposit.nln.gov.ng/items/1e1972a6-84c2-4465-949d-7ce24834e0b2/full",
@@ -717,10 +818,34 @@ export function getPublicRecordScores(person: { name: string; office: string; st
   const scoredIds = new Set(categories.map(item => item.id));
   const notScored = tenureAssessmentCategories.filter(item => !scoredIds.has(item.id)).map(item => ({ ...item }));
   const overallScore = average(categories.map(item => item.value));
+  const integrityEngine = calculateIntegrityScore([], { cataloguedCommitments: 0, identifiableCommitments: null });
+  const impactEngine = calculateImpactScore([
+    { id: "living-standards", score: null, plannedWeight: 20, assessable: false, approved: false },
+    { id: "health", score: null, plannedWeight: 20, assessable: false, approved: false },
+    { id: "education", score: null, plannedWeight: 20, assessable: false, approved: false },
+    { id: "economy-infrastructure", score: null, plannedWeight: 20, assessable: false, approved: false },
+    { id: "safety-governance", score: null, plannedWeight: 20, assessable: false, approved: false },
+  ]);
+  const integrityReadiness = {
+    score: integrityEngine.score,
+    status: integrityEngine.scoreStatus,
+    catalogueCoverage: integrityEngine.catalogueCoverage,
+    assessedCommitments: integrityEngine.assessedCommitments,
+    reason: "Not scored: no complete, independently sourced officeholder-specific commitment register is currently available. Missing commitments are unavailable, not zero or evidence of failure.",
+  };
+  const impactReadiness = {
+    score: impactEngine.score,
+    status: impactEngine.scoreStatus,
+    assessableDimensions: impactEngine.assessableDimensions,
+    evidenceCoverage: impactEngine.evidenceCoverage,
+    reason: "Not scored: no approved, tenure-aligned baseline/outcome dataset currently meets the minimum 3 of 5 dimensions and 60% of planned weight. Snapshot indicators are not substituted for attributable impact.",
+  };
   return {
     categories,
     notScored,
     overallScore,
+    integrityReadiness,
+    impactReadiness,
     scoredCategoryCount: categories.length,
     totalAssessmentCategories: tenureAssessmentCategories.length,
     overallCoverage: Number((categories.length / tenureAssessmentCategories.length * 100).toFixed(1)),
@@ -733,7 +858,7 @@ export function getPublicRecordScores(person: { name: string; office: string; st
 export function describePublicRecord(person: { name: string; office: string; state?: string }) {
   const record = getPublicRecordIndicators(person);
   if (person.office === "President") {
-    return "The national record reports headline inflation of 14.06%, food inflation of 19.13% and core inflation of 10.78% year-on-year in October 2026, alongside a composite PMI of 53.2 and real GDP growth of 4.43% in Q2 2026. Headline inflation was 14.63% in September 2026. The Monetary Policy Rate was retained at 23% at the 23–24 November 2026 MPC meeting. Gross external reserves were US$54.02bn on 17 November 2026, with 10.26 months of import cover, while total public debt was ₦166.7tn in Q2 2026. The NDHS 2023–24 survey reported that 39% of children aged 12–23 months nationally had received all basic antigens. These figures measure different parts of public life and do not, by themselves, establish how much change was caused by the President. Each is linked to its source and period.";
+    return "The national record reports headline inflation of 14.06%, food inflation of 19.13% and core inflation of 10.78% year-on-year in October 2026, alongside a composite PMI of 53.2 and real GDP growth of 4.99% in Q3 2026. The NBS reported industry growth of 5.90%, services growth of 5.67% and agriculture growth of 3.38% in that quarter. The Monetary Policy Rate was retained at 23% at the 23–24 November 2026 MPC meeting. Gross external reserves were US$54.02bn on 17 November 2026, while DMO public debt was ₦166.79tn at end-June 2026. NERC reported a 64.69% metering rate at end-October and average hourly grid generation of 4,047 MW during October. The NDHS 2023–24 survey reported that 39% of children aged 12–23 months nationally had received all basic antigens. These figures measure different parts of public life and do not, by themselves, establish how much change was caused by the President. Each is linked to its source and period.";
   }
   const area = person.state || "the relevant jurisdiction";
   const facts = record.indicators.map(item => `${item.label.toLowerCase()}: ${item.displayValue} (${item.period})`);
