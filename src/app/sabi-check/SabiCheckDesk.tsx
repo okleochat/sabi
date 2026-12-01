@@ -7,7 +7,7 @@ import type {ClaimSpotlight} from "@/data/claim-discovery";
 type Tab="trending"|"latest"|"top"|"published";
 type PublishedRecord={
  id:string;slug?:string;title?:string;claim?:string;summary?:string;verdict?:string;publishedAt?:string;
- subject?:string;impact?:string;origin?:string;
+ subject?:string;subjectKey?:string;impact?:string;origin?:string;
 };
 
 const topics=[
@@ -58,12 +58,12 @@ export default function SabiCheckDesk({spotlights,publishedChecks}:{spotlights:C
  },[activeTab,spotlights]);
 
  const visibleSpotlights=useMemo(()=>ordered.filter(item=>{
-  const haystack=[item.title,item.claim,item.summary,item.topic,item.subject,item.sourcePublisher,item.researchUpdate?.label,item.researchUpdate?.summary,item.researchUpdate?.caveat].join(" ").toLowerCase();
+  const haystack=[item.title,item.claim,item.summary,item.topic,item.subject,item.subjectKey,item.impact,item.impactNote,item.sourcePublisher,item.researchUpdate?.label,item.researchUpdate?.summary,item.researchUpdate?.caveat].join(" ").toLowerCase();
   return (topic==="all"||item.topicKey===topic)&&(!query||haystack.includes(query.toLowerCase()));
  }),[ordered,topic,query]);
 
  const visiblePublished=useMemo(()=>publishedChecks.filter(item=>{
-  const haystack=[item.title,item.claim,item.summary,item.subject,item.verdict].join(" ").toLowerCase();
+  const haystack=[item.title,item.claim,item.summary,item.subject,item.subjectKey,item.impact,item.verdict].join(" ").toLowerCase();
   return (topic==="all"||(
     topic==="elections"&&/inec|election|voter|atiku|obi|tinubu|candidate|party/i.test(haystack)
    )||(topic==="power"&&/electricity|power|energy/i.test(haystack)
@@ -138,7 +138,7 @@ export default function SabiCheckDesk({spotlights,publishedChecks}:{spotlights:C
      <div className="sabi-check-published-date">{dateLabel(item.publishedAt||"")}</div>
      <h3>{item.title||item.claim||"Published fact-check"}</h3>
      <p>{item.summary||"Open the report to read the findings and evidence."}</p>
-     <div className="sabi-check-card-subject">{item.subject||"SUBJECT NOT CLASSIFIED"} · {sourceOrigin(item.origin||"")}</div>
+     <div className="sabi-check-card-subject">SUBJECT / {item.subject||"NOT CLASSIFIED"} · KEY / {item.subjectKey||"NOT CLASSIFIED"} · IMPACT / {(item.impact||"unclear").toUpperCase()} · {sourceOrigin(item.origin||"")}</div>
      <Link href={"/fact-check/"+(item.slug||item.id)}>READ THE EVIDENCE <b>↗</b></Link>
     </article>)}</div>:<div className="sabi-check-empty"><strong>NO MATCHING PUBLISHED CHECKS.</strong><p>Try a broader search or remove one of the topic filters.</p></div>}
    </>:<>
@@ -155,6 +155,7 @@ export default function SabiCheckDesk({spotlights,publishedChecks}:{spotlights:C
      <blockquote>{item.claim}</blockquote>
      <p>{item.summary}</p>
      {item.researchUpdate?<div className="sabi-check-claim-context sabi-check-research-update"><strong>{item.researchUpdate.publishedSlug?"EDITORIAL FINDING":"RESEARCH UPDATE"}</strong><span><b>{item.researchUpdate.label}</b><br/>{item.researchUpdate.summary}<br/><small>{item.researchUpdate.caveat}</small>{item.researchUpdate.assessmentType?<small>ASSESSMENT TYPE / {item.researchUpdate.assessmentType}</small>:null}<small>{item.researchUpdate.publishedSlug?"PUBLISHED SABI CHECK · OWNER/EDITOR APPROVED":"PRELIMINARY NEWSROOM RESEARCH · NOT A PUBLISHED SABI VERDICT"}</small></span></div>:null}
+     <div className="sabi-check-claim-context"><strong>SUBJECT / IMPACT</strong><span>{item.subject} · {item.subjectKey} · {item.impact.toUpperCase()}<br/>{item.impactNote}{item.relatedSubjectKeys?.length?<br/>RELATED SUBJECTS / {item.relatedSubjectKeys.join(", ")}:null}</span></div>
      <div className="sabi-check-claim-context"><strong>WHY IT MATTERS</strong><span>{item.priorityReason}</span></div>
      <div className="sabi-check-source-line"><span>{item.sourcePublisher} · {item.sourceDate}</span><a href={item.sourceUrl} target="_blank" rel="noreferrer">SOURCE ↗</a></div>
      {item.supportingSources?.length?<div className="sabi-check-more-sources">{item.supportingSources.slice(0,2).map(source=><a href={source.url} target="_blank" rel="noreferrer" key={source.url}>{source.publisher} ↗</a>)}</div>:null}
