@@ -68,7 +68,7 @@ export default async function PoliticianIndexProfile({params}:{params:Promise<{i
      {label:"Published indicators",value:String(record.indicators.length)},
      {label:"Reporting periods",value:periods.join(", ")||"Not yet available"},
      {label:"Data gaps disclosed",value:String(record.missing.length)}
-    ]} assessmentDate="Public source snapshot: 27 November 2026" source={p.sourceLabel} path={"/integrity-impact/"+p.id}/>
+    ]} assessmentDate="Public source snapshot: 1 December 2026" source={p.sourceLabel} path={"/integrity-impact/"+p.id}/>
    </div>
   </section>
 
@@ -97,6 +97,21 @@ export default async function PoliticianIndexProfile({params}:{params:Promise<{i
      <p>{category.interpretation}</p>
      {category.benchmarkSourceUrl?<div className="source-note"><a href={category.benchmarkSourceUrl} target="_blank" rel="noreferrer">OPEN {category.benchmarkSourceLabel||"BENCHMARK SOURCE"} ↗</a></div>:null}
     </article>)}
+   </div>
+   <div className="not-scored-panel">
+    <div className="eyebrow">INTEGRITY & IMPACT / EVIDENCE GATES</div>
+    <div className="not-scored-grid">
+     <article>
+      <strong>Integrity score — {scorecard.integrityReadiness.score===null?"NOT SCORED":scorecard.integrityReadiness.score+"/100"}</strong>
+      <p>{scorecard.integrityReadiness.reason}</p>
+      <p>Approved commitment assessments: {scorecard.integrityReadiness.assessedCommitments}. Catalogue coverage: {scorecard.integrityReadiness.catalogueCoverage===null?"unavailable":scorecard.integrityReadiness.catalogueCoverage+"%"}.</p>
+     </article>
+     <article>
+      <strong>Impact score — {scorecard.impactReadiness.score===null?"NOT SCORED":scorecard.impactReadiness.score+"/100"}</strong>
+      <p>{scorecard.impactReadiness.reason}</p>
+      <p>Approved, assessable dimensions: {scorecard.impactReadiness.assessableDimensions}/5. Evidence coverage: {scorecard.impactReadiness.evidenceCoverage}%.</p>
+     </article>
+    </div>
    </div>
    <div className="not-scored-panel">
     <div className="eyebrow">OTHER CATEGORIES / EVIDENCE REGISTER</div>
