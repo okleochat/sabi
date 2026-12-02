@@ -1,4 +1,4 @@
-export type PollCategory = "party-preference" | "party-affinity" | "candidate-vote-intention" | "candidate-favourability" | "turnout-confidence" | "election-confidence" | "government-approval" | "economic-perception" | "election-risk-perception" | "issue-priorities" | "candidate-choice-stability" | "candidate-choice-criteria";
+export type PollCategory = "party-preference" | "party-affinity" | "candidate-vote-intention" | "candidate-favourability" | "turnout-confidence" | "election-confidence" | "government-approval" | "economic-perception" | "election-risk-perception" | "issue-priorities" | "candidate-choice-stability" | "candidate-choice-criteria" | "political-freedom" | "electoral-inducement-attitude" | "institutional-trust" | "election-information-environment";
 export type PollResult = {label:string; value:number; unit:"percent"; note?:string};
 export type CandidateSentimentResult = {candidate:string; measure:"net-favourability"; value:number; unit:"points"; note?:string};
 export type PollRecord = {
@@ -28,13 +28,13 @@ export type PollRecord = {
   eligibleForCandidateAverage:boolean;
 };
 
-export const pollingResearchCutoff = "2026-11-30";
+export const pollingResearchCutoff = "2026-12-02";
 export const pollingCatalogueSource = {
   publisher:"OpenPolls Africa",
   title:"Nigeria 2027 opinion-poll catalogue",
   lastUpdated:"2026-11-15",
   url:"https://openpolls.africa/polls",
-  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. It was last updated 15 November 2026; no newer qualifying national candidate-vote-intention poll was located by the 30 November review.",
+  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. It was last updated 15 November 2026; no newer qualifying national candidate-vote-intention poll was located by the 2 December review. CAPPA and Afrobarometer public-mood releases are listed separately and are not eligible for a candidate-vote average.",
 };
 
 export const polls:PollRecord[] = [
@@ -975,7 +975,298 @@ export const polls:PollRecord[] = [
  sourceUrl:"https://www.vanguardngr.com/2026/09/tinubu-must-go-poll-puts-atiku-ahead-of-obi-others-for-2027/",
  methodologyUrl:"https://openpolls.africa/polls"
 }
+,
 
+  {
+    id:"cappa-2027-turnout-intention-2026-11-30",
+    title:"CAPPA — intention to vote in the 2027 general election",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"turnout-confidence",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report summarises respondents' stated intention to vote in 2027; the exact questionnaire wording is not reproduced in the executive summary.",
+    results:[
+      {label:"Definitely or probably intend to vote",value:76.0,unit:"percent",note:"218 of 287 respondents; not a national turnout forecast."},
+      {label:"Definitely intend to vote",value:57.8,unit:"percent",note:"166 of 287 respondents."},
+      {label:"Probably intend to vote",value:18.1,unit:"percent",note:"52 of 287 respondents."}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","No weighting or margin of error is reported.","Turnout intention is not actual turnout and is not a candidate vote-intention measure."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"cappa-2027-election-confidence-2026-11-30",
+    title:"CAPPA — confidence in the credibility of the 2027 elections",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"election-confidence",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report asks about confidence in the credibility of the 2027 elections; the exact questionnaire wording is not reproduced in the executive summary.",
+    results:[
+      {label:"Very or somewhat confident",value:36.9,unit:"percent",note:"106 of 287 respondents."},
+      {label:"No or little confidence",value:32.1,unit:"percent",note:"92 of 287 respondents: 72 had no confidence at all and 20 had little confidence."},
+      {label:"Neutral",value:20.9,unit:"percent",note:"60 respondents."},
+      {label:"Unsure",value:8.0,unit:"percent",note:"23 respondents."},
+      {label:"No answer",value:2.1,unit:"percent",note:"6 respondents."}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","No weighting or margin of error is reported.","Election-confidence is distinct from party preference, candidate vote intention and turnout intention."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"cappa-2027-electoral-violence-concern-2026-11-30",
+    title:"CAPPA — concern about electoral violence and intimidation",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"election-risk-perception",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report summarises respondents' concern about safety during the elections and experience of violence or intimidation in 2023; exact item wording is not reproduced in the executive summary.",
+    results:[
+      {label:"Concerned about electoral violence or intimidation",value:87.8,unit:"percent"},
+      {label:"Very concerned",value:74.6,unit:"percent"},
+      {label:"Witnessed or directly experienced violence or intimidation in 2023",value:23.0,unit:"percent",note:"Retrospective self-report, not an independently counted incident total."}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","Perceived concern and retrospective experience are not measured crime or incident rates.","No weighting or margin of error is reported."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"cappa-2027-vote-buying-perception-2026-11-30",
+    title:"CAPPA — perceived prevalence of vote-buying",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"election-risk-perception",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report asks how common respondents consider vote-buying in their communities; exact questionnaire wording is not reproduced in the executive summary.",
+    results:[
+      {label:"Very or somewhat common",value:79.4,unit:"percent",note:"228 of 287 respondents; this is a perception measure, not an observed vote-buying rate."},
+      {label:"Very common",value:58.9,unit:"percent",note:"169 respondents."},
+      {label:"Somewhat common",value:20.6,unit:"percent",note:"59 respondents."}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","This is respondents' perception of how common vote-buying is, not a count of actual incidents or proven offences.","No weighting or margin of error is reported."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"cappa-2027-issue-priorities-2026-11-30",
+    title:"CAPPA — issues respondents say will influence their 2027 choices",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"issue-priorities",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report asks which issues are likely to influence respondents' electoral choices in 2027; multiple responses were allowed.",
+    results:[
+      {label:"Personal security",value:64.5,unit:"percent"},
+      {label:"Cost of living",value:57.5,unit:"percent"},
+      {label:"Systemic corruption",value:42.2,unit:"percent"}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","Multiple responses were allowed; percentages do not sum to 100%.","No weighting or margin of error is reported."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"cappa-2027-election-information-environment-2026-11-30",
+    title:"CAPPA — sources of election information",
+    pollster:"Corporate Accountability and Public Participation Africa (CAPPA)",
+    category:"election-information-environment",
+    fieldwork:"25 August–25 September 2026",
+    publishedAt:"2026-11-30",
+    sampleSize:287,
+    population:"287 voluntary survey respondents; the report says young and working-age, educated and urban respondents formed the majority.",
+    geography:"29 states and the Federal Capital Territory",
+    mode:"Online questionnaire administered through Google Forms",
+    samplingMethod:"Voluntary questionnaire circulated through platforms, networks and personal contacts. Self-selected convenience sample; no probability selection or weighting is reported.",
+    marginOfError:"Not applicable; no probability-sample margin of error is reported.",
+    sponsor:"CAPPA; no external funding sponsor is identified in the report.",
+    question:"The report summarises sources from which respondents obtain electoral news; multiple responses were allowed.",
+    results:[
+      {label:"At least one social-media or messaging platform",value:60.6,unit:"percent"},
+      {label:"Online news platforms",value:61.7,unit:"percent"},
+      {label:"Television",value:51.2,unit:"percent"},
+      {label:"INEC official channels",value:22.3,unit:"percent",note:"The report identifies a smaller reach for direct institutional communication."}
+    ],
+    sourceUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    methodologyUrl:"https://cappaafrica.org/wp-content/uploads/2026/11/Our-Fears-Our-Expectation-bookdraft-2nd-edit.pdf",
+    limitations:["Small voluntary online convenience sample, not a probability sample.","The report explicitly says the findings cannot be generalised to the entire Nigerian electorate.","Multiple responses were allowed; percentages do not sum to 100%.","No weighting or margin of error is reported."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:true,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"afrobarometer-nigeria-party-affinity-2026-11-27",
+    title:"Afrobarometer — party identification / affinity (technical details incomplete)",
+    pollster:"Afrobarometer; Nigeria fieldwork partner not identified in the release",
+    category:"party-affinity",
+    fieldwork:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    publishedAt:"2026-11-27",
+    sampleSize:null,
+    population:"Nigerians; eligible age and population definition are not stated in the release.",
+    geography:"Nigeria; geographic coverage and sampling strata are not stated in the release.",
+    mode:"Not stated in the 27 November 2026 release.",
+    samplingMethod:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    marginOfError:"Not stated; cannot be calculated from the available release.",
+    sponsor:"Afrobarometer; specific funding sponsor not stated in the release.",
+    question:"The release reports whether respondents feel close to a political party; exact questionnaire wording is not reproduced.",
+    results:[
+      {label:"Do not feel close to any political party",value:66,unit:"percent"},
+      {label:"Identify with a political party",value:33,unit:"percent"}
+    ],
+    sourceUrl:"https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+    methodologyUrl:"https://www.afrobarometer.org/countries/nigeria/",
+    limitations:["The release does not state Nigeria fieldwork dates, sample size, mode, sampling design, weighting, margin of error or exact questionnaire wording.","No Nigeria-specific technical information form or downloadable data file was located for this release.","Do not assume the sample size or the June–July 2024 fieldwork line in a separate 11 November release applies to this 27 November release.","This is party affinity, not party preference or candidate vote intention; it is not eligible for any candidate-vote average."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"afrobarometer-nigeria-political-freedom-2026-11-27",
+    title:"Afrobarometer — perceived political freedoms (technical details incomplete)",
+    pollster:"Afrobarometer; Nigeria fieldwork partner not identified in the release",
+    category:"political-freedom",
+    fieldwork:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    publishedAt:"2026-11-27",
+    sampleSize:null,
+    population:"Nigerians; eligible age and population definition are not stated in the release.",
+    geography:"Nigeria; geographic coverage and sampling strata are not stated in the release.",
+    mode:"Not stated in the 27 November 2026 release.",
+    samplingMethod:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    marginOfError:"Not stated; cannot be calculated from the available release.",
+    sponsor:"Afrobarometer; specific funding sponsor not stated in the release.",
+    question:"The release summarises perceived freedom to choose whom to vote for, join political organisations and express opinions; exact wording is not reproduced.",
+    results:[
+      {label:"Feel free to choose whom to vote for without pressure",value:88,unit:"percent"},
+      {label:"Feel completely free to choose whom to vote for",value:69,unit:"percent"},
+      {label:"Feel free to join any political organisation",value:80,unit:"percent"},
+      {label:"Feel free to say what they think",value:56,unit:"percent"}
+    ],
+    sourceUrl:"https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+    methodologyUrl:"https://www.afrobarometer.org/countries/nigeria/",
+    limitations:["The release does not state Nigeria fieldwork dates, sample size, mode, sampling design, weighting, margin of error or exact questionnaire wording.","No Nigeria-specific technical information form or downloadable data file was located for this release.","These are perceived freedoms, not a measure of actual coercion or a candidate preference.","Not eligible for any candidate-vote average."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"afrobarometer-nigeria-electoral-inducement-2026-11-27",
+    title:"Afrobarometer — stated response to an offer of money or gifts for votes",
+    pollster:"Afrobarometer; Nigeria fieldwork partner not identified in the release",
+    category:"electoral-inducement-attitude",
+    fieldwork:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    publishedAt:"2026-11-27",
+    sampleSize:null,
+    population:"Respondents who said they were somewhat or very likely to vote in the upcoming presidential election; the underlying base count is not stated in the release.",
+    geography:"Nigeria; geographic coverage and sampling strata are not stated in the release.",
+    mode:"Not stated in the 27 November 2026 release.",
+    samplingMethod:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    marginOfError:"Not stated; cannot be calculated from the available release.",
+    sponsor:"Afrobarometer; specific funding sponsor not stated in the release.",
+    question:"The release paraphrases a hypothetical offer of money or a gift in exchange for a vote; exact questionnaire wording is not reproduced.",
+    results:[
+      {label:"Would accept the inducement but vote for preferred candidate",value:52,unit:"percent",note:"Denominator is respondents who said they were somewhat or very likely to vote, not the full sample."},
+      {label:"Would reject the inducement outright",value:39,unit:"percent",note:"Denominator is respondents who said they were somewhat or very likely to vote."}
+    ],
+    sourceUrl:"https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+    methodologyUrl:"https://www.afrobarometer.org/countries/nigeria/",
+    limitations:["The release does not state Nigeria fieldwork dates, sample size, mode, sampling design, weighting, margin of error or exact questionnaire wording.","The denominator is the 64% who said they were somewhat or very likely to vote; it is not the full sample.","This is a hypothetical stated attitude, not observed vote-buying behaviour or proof of an offence.","Not eligible for any candidate-vote average."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  },
+  {
+    id:"afrobarometer-nigeria-inec-trust-2026-11-27",
+    title:"Afrobarometer — trust in INEC (technical details incomplete)",
+    pollster:"Afrobarometer; Nigeria fieldwork partner not identified in the release",
+    category:"institutional-trust",
+    fieldwork:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    publishedAt:"2026-11-27",
+    sampleSize:null,
+    population:"Nigerians; eligible age and population definition are not stated in the release.",
+    geography:"Nigeria; geographic coverage and sampling strata are not stated in the release.",
+    mode:"Not stated in the 27 November 2026 release.",
+    samplingMethod:"Not stated in the 27 November 2026 release; no Nigeria-specific technical information form was located.",
+    marginOfError:"Not stated; cannot be calculated from the available release.",
+    sponsor:"Afrobarometer; specific funding sponsor not stated in the release.",
+    question:"The release summarises trust in the Independent National Electoral Commission; exact questionnaire wording and response categories are not reproduced.",
+    results:[
+      {label:"Trust INEC",value:20,unit:"percent",note:"Approximate interpretation of the release's wording 'one in five'; not a full response distribution."}
+    ],
+    sourceUrl:"https://www.afrobarometer.org/articles/run-up-to-nigerias-elections-marked-by-political-detachment-distrust-of-electoral-commission-afrobarometer-survey-shows/",
+    methodologyUrl:"https://www.afrobarometer.org/countries/nigeria/",
+    limitations:["The release does not state Nigeria fieldwork dates, sample size, mode, sampling design, weighting, margin of error or exact questionnaire wording.","The 20% value is a rounded rendering of 'one in five' in the release.","Institutional trust is not the same as confidence in the credibility of the 2027 election.","Not eligible for any candidate-vote average."],
+    finalBallotMatched:false,
+    probabilitySample:false,
+    methodologyPublished:false,
+    nationalScope:false,
+    eligibleForCandidateAverage:false
+  }
 ];
 
 export type CandidateVotePoll = PollRecord & {
