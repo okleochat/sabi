@@ -19,6 +19,10 @@ const categoryLabel:Record<string,string>={
  "election-risk-perception":"ELECTION-RISK PERCEPTION",
  "issue-priorities":"VOTER ISSUE PRIORITIES",
  "candidate-choice-criteria":"CANDIDATE CHOICE CRITERIA",
+ "political-freedom":"PERCEIVED POLITICAL FREEDOMS",
+ "electoral-inducement-attitude":"ELECTORAL INDUCEMENT ATTITUDES",
+ "institutional-trust":"INSTITUTIONAL TRUST",
+ "election-information-environment":"ELECTION INFORMATION SOURCES",
 };
 
 export default function PollingDeskPage(){
@@ -42,7 +46,7 @@ export default function PollingDeskPage(){
     <div>
      <div className="eyebrow">NATIONAL CANDIDATE VOTE-INTENTION ESTIMATE</div>
      <div className="poll-status-value">{average?"POLLING AVERAGE AVAILABLE":"NOT YET CALCULATED"}</div>
-     <p>{average?average.note:"As of 30 November 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Two self-selected online ticket exercises are shown separately as context only; neither meets the sampling, question-transparency and final-ballot requirements. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
+     <p>{average?average.note:"As of 2 December 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Two self-selected online ticket exercises are shown separately as context only; neither meets the sampling, question-transparency and final-ballot requirements. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
     </div>
     <div className="poll-status-meta">
      <div className="eyebrow">WHEN THE AVERAGE CAN APPEAR</div>
