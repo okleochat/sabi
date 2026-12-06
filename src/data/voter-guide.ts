@@ -5,7 +5,7 @@ export const pvcCollectionNotice={
   lgaCollectionStart:"2026-12-14",
   lgaCollectionEnd:"2026-12-31",
   dailyHours:"9:00 a.m. to 3:00 p.m.",
-  sourceUrl:"https://www.inecnigeria.org/press",
+  sourceUrl:"https://www.inecnigeria.org/press/devolution-of-permanent-voter-card-pvc-collection-to-registration-areas-wards-na",
   sourceTitle:"INEC: Devolution of PVC collection to Registration Areas (Wards) nationwide and close of PVC collection",
   sourceDate:"2026-12-06",
   note:"Ward collection is available for one week. From 14–31 December, collection returns to INEC LGA offices nationwide and FCT Area Council offices, excluding public holidays."
