@@ -1003,7 +1003,7 @@ export type PollingAverage = {
  */
 export function calculatePollingAverage(
   sourcePolls:PollRecord[] = polls,
-  asOf = new Date("2026-11-29T00:00:00Z"),
+  asOf = new Date("2026-12-06T00:00:00Z"),
 ):PollingAverage|null {
   const eligible=sourcePolls.filter((poll):poll is CandidateVotePoll =>
     poll.category==="candidate-vote-intention" &&
