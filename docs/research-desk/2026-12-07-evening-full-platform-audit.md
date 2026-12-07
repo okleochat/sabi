@@ -134,3 +134,23 @@ These updates are directly rendered by the Sabi Live page; they are not unused s
 - Successful workflow/build validation for the new head and browser checks.
 
 Editorial disposition: research leads remain private. No public Sabi fact-check verdict, poll result, candidate legal status, portrait replacement, score or forecast was created in this pass.
+
+## 7. Additional candidate-status development — Idiat Adebule / Lagos West
+
+A further review of current candidate-status reporting identified a material change after INEC's 31 October candidate list:
+
+- The State House published an official condolence statement on 28 November confirming the death of Senator Idiat Oluranti Adebule, incumbent Lagos West senator and former Lagos Deputy Governor.
+- INEC's 31 October Lagos senatorial candidate list names Adebule as the APC Lagos West candidate; that dated list is now stale for this nomination.
+- Section 33 of the Electoral Act 2026 (text reproduced in the PLAC-hosted Act) provides that where a nominated candidate dies, the party must hold another primary and submit a replacement within 14 days. Multiple reports calculate 12 December 2026 as the APC deadline following the reported 28 November death.
+- The new candidate has not been confirmed in the INEC press index checked on 7 December. Do not insert a speculative successor or treat the original list as a live valid ticket without a replacement-status annotation.
+- The vacancy in the current 10th Senate is legally distinct from selecting the APC's candidate for the 11th National Assembly. Do not conflate the current-seat vacancy process with the 2027 nomination.
+
+Primary/official source: State House condolence statement, 28 Nov 2026 — https://statehouse.gov.ng/president-tinubu-mourns-former-lagos-deputy-governor-sen-idiat-adebule/
+
+Official historical candidate-list source: INEC Lagos senatorial list, 31 Oct 2026 — https://www.inecnigeria.org/documents/uploads/2026/10/9b209609-1e9e-428c-ae67-26b2b7973cec-final-list-lagos-senatorial-districts.pdf
+
+Statutory text: Electoral Act 2026, section 33 — https://placng.org/i/wp-content/uploads/2026/12/Electoral-Act-2026-Including-INEC-Regulations-and-Guidelines-for-the-Conduct-of-Elections-2026.pdf
+
+Independent reporting on the 12 Dec deadline: TheCable — https://www.thecable.ng/lagos-west-the-14-day-deadline-the-political-heavyweights-and-race-to-succeed-adebule/ ; Punch — https://punchng.com/adebules-death-how-senate-seat-2027-ticket-will-be-filled/
+
+This is why the 31 October list must remain a historical source snapshot, not a live guarantee of each nominee's current status. Sabi Live now includes the dated death notice and the statutory replacement-process caveat. The underlying candidate dataset was not edited in this pass because its all-state candidate schema and the subsequent INEC replacement notice were not verified; the legal-status change remains explicitly pending confirmation.
