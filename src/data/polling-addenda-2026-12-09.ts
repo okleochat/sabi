@@ -16,7 +16,7 @@ export const additionalPolls:PollRecord[]=[
   sampleSize:1135,
   population:"Registered voters who agreed to be interviewed",
   geography:"14 states; the six geopolitical zones are represented in the published regional breakdown. The accessible report does not establish a nationally representative sample.",
-  mode:"Face-to-face, according to the published secondary account",
+  mode:"Not stated in the accessible secondary account; original report not retrieved",
   samplingMethod:"Unweighted sample. SBM says it was not adjusted by state, age, gender or education and was not benchmarked against INEC registration data or historical turnout. Recruitment in markets and public places may favour people willing to stop and discuss politics.",
   marginOfError:"Not applicable as a conventional probability-sample margin of error; sampling is unweighted/non-probability as described in the accessible account.",
   sponsor:"SBM Intelligence (publisher/pollster); external commissioning sponsor not stated in the accessible account.",
