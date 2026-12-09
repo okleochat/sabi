@@ -24,7 +24,7 @@ The six reported categories sum to 98.2%, leaving 1.8 percentage points unexplai
 
 The same account says the sample is unweighted, not adjusted for state, age, gender or education, and not benchmarked against INEC registration data or historical turnout. SBM cautions that public-place recruitment may favour people willing to stop and discuss politics and that the results are not a national projection. Therefore this is catalogued as a non-probability candidate-vote-intention snapshot, not a national estimate. It is excluded from the estimator and from any ranking, forecast or probability calculation.
 
-The original Wave 3 report/questionnaire was not retrievable. Exact wording, response options, response rate, state allocations, full recruitment protocol and external sponsor remain unverified. The accessible account paraphrases the question as asking who respondents would vote for if the election were held tomorrow; this is not represented as verbatim questionnaire wording.
+The original Wave 3 report/questionnaire was not retrievable. Exact wording, response options, response rate, state allocations, full recruitment protocol and external sponsor remain unverified. The accessible account does not specify interview mode and paraphrases the question as asking who respondents would vote for if the election were held tomorrow; this is not represented as verbatim questionnaire wording.
 
 Sources:
 - Nairametrics, 9 Dec 2026: https://nairametrics.com/2026/12/09/peter-obi-gets-49-1-vote-intention-atiku-and-tinubu-trail-in-sbm-survey/
