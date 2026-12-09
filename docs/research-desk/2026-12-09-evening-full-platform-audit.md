@@ -34,7 +34,7 @@ Sources:
 
 INEC's press archive lists an 8 December 2026 notice, “Get Your Downloadable PVC”. It says voters who previously applied for transfer, information update or replacement through the CVR Portal can download their PVC; those who did not apply themselves should visit the nearest INEC office for printing. The existing Sabi Live timeline had not yet recorded this notice.
 
-Source: https://www.inecnigeria.org/press
+Source: https://www.inecnigeria.org/press/get-your-downloadable-pvc
 
 INEC's 6 December ward-collection notice remains in force for 7–13 December, 9:00 a.m.–3:00 p.m.; LGA/FCT collection is scheduled for 14–31 December, excluding public holidays.
 Source: https://www.inecnigeria.org/press/devolution-of-permanent-voter-card-pvc-collection-to-registration-areas-wards-na
@@ -69,7 +69,7 @@ Afrobarometer's November fieldwork-date discrepancy remains unresolved; no silen
 ## Repository changes
 
 - Added `src/data/polling-addenda-2026-12-09.ts` with the SBM Wave 3 record.
-- Updated `src/app/polls/page.tsx` to render the addendum alongside existing poll records. The existing national-average function still consumes only the original eligibility-filtered dataset; Wave 3 is explicitly ineligible and cannot enter the average.
+- Updated `src/app/polls/page.tsx` to render the addendum alongside existing poll records. The existing national-average function still consumes only the original eligibility-filtered dataset; Wave 3 is explicitly ineligible and cannot enter the average. Its descriptive `asOf` reference is set to 9 December rather than the previous hard-coded 6 December date.
 - Updated `src/app/live/page.tsx` with INEC's 8 December downloadable-PVC notice and a 9 December desk-check label.
 - Added this report at `docs/research-desk/2026-12-09-evening-full-platform-audit.md`.
 
