@@ -26,7 +26,7 @@ const categoryLabel:Record<string,string>={
 };
 
 export default function PollingDeskPage(){
- const average=calculatePollingAverage();
+ const average=calculatePollingAverage(polls,new Date("2026-12-09T00:00:00Z"));
  const partyPolls=currentPolls.filter(p=>p.category==="party-preference");
  const candidateVoteSnapshots=currentPolls.filter(p=>p.category==="candidate-vote-intention");
  const publicMood=currentPolls.filter(p=>p.category!=="party-preference"&&p.category!=="candidate-vote-intention");
