@@ -20,7 +20,7 @@ The original report states:
 - Nine respondents said they were not registered and were excluded, leaving 1,135 registered-voter responses.
 - All interviews were face to face. In Rivers and Cross River, poor mobile-data coverage meant responses were recorded on paper and entered later.
 - The report repeatedly calls the 1,135 analytical sample unweighted, says it was not adjusted to match the electorate by state, age, gender, education or another parameter, and says it was not benchmarked against INEC registration data or historical turnout.
-- The profile is skewed: 58.9% male, 82.3% urban, and 66.4% with a university degree or postgraduate qualification. The report itself flags that these skews may affect findings.
+- The profile is skewed: 58.9% male, 82.3% urban, and 48.8% with a university degree or postgraduate qualification (73.5% including OND/polytechnic/NCE). The report itself flags that these skews may affect findings.
 - The report gives a design-adjusted national margin of error of ±2.9 points at 95% confidence, assuming maximum variance. This is difficult to reconcile with the repeated statement that the sample is unweighted and not population-adjusted. The inconsistency is preserved as an unresolved methodological issue; the margin is not presented as a conventional probability-sample guarantee.
 - The national presidential table gives Obi 49.1%, Atiku 21.8%, Tinubu 17.3%, other 5.7%, unsure 2.4%, and no vote 1.9%. These total 98.2%, leaving 1.8 percentage points unexplained. No normalisation or imputation is performed.
 - The report explicitly says the data describe the interviewed respondents, not the Nigerian electorate, and are not a forecast.
