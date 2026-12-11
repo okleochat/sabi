@@ -1,7 +1,11 @@
 import type {Metadata} from "next";
 import Link from "next/link";
 import ShareCard from "@/app/components/ShareCard";
-import {calculatePollingAverage,polls,pollingCatalogueSource,pollingResearchCutoff,pollingEstimatorRules} from "@/data/polling-data";
+import {calculatePollingAverage,polls,pollingCatalogueSource,pollingEstimatorRules} from "@/data/polling-data";
+import {additionalPolls} from "@/data/polling-addenda-2026-12-09";
+
+const currentPolls=[...polls,...additionalPolls];
+const deskResearchCutoff="2026-12-09";
 
 export const metadata:Metadata={title:"2027 Polling Desk — surveys, methods & public mood"};
 export const dynamic="force-static";
@@ -22,10 +26,10 @@ const categoryLabel:Record<string,string>={
 };
 
 export default function PollingDeskPage(){
- const average=calculatePollingAverage();
- const partyPolls=polls.filter(p=>p.category==="party-preference");
- const candidateVoteSnapshots=polls.filter(p=>p.category==="candidate-vote-intention");
- const publicMood=polls.filter(p=>p.category!=="party-preference"&&p.category!=="candidate-vote-intention");
+ const average=calculatePollingAverage(polls,new Date("2026-12-09T00:00:00Z"));
+ const partyPolls=currentPolls.filter(p=>p.category==="party-preference");
+ const candidateVoteSnapshots=currentPolls.filter(p=>p.category==="candidate-vote-intention");
+ const publicMood=currentPolls.filter(p=>p.category!=="party-preference"&&p.category!=="candidate-vote-intention");
  return <div className="page-shell">
   <section className="page-intro">
    <div className="eyebrow"><span/>SABI POLLING DESK / NIGERIA 2027</div>
@@ -37,12 +41,12 @@ export default function PollingDeskPage(){
    </div>
   </section>
   <section className="page-section">
-   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(polls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"6 Dec 2026"}]} path="/polls"/>
+   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(currentPolls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"9 Dec 2026"}]} path="/polls"/>
    <div className="poll-status-panel">
     <div>
      <div className="eyebrow">NATIONAL CANDIDATE VOTE-INTENTION ESTIMATE</div>
      <div className="poll-status-value">{average?"POLLING AVERAGE AVAILABLE":"NOT YET CALCULATED"}</div>
-     <p>{average?average.note:"As of 6 December 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Two self-selected online ticket exercises are shown separately as context only; neither meets the sampling, question-transparency and final-ballot requirements. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
+     <p>{average?average.note:"As of 9 December 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Self-selected online exercises and the non-probability SBM Wave 3 respondent snapshot are displayed separately; none meets the national probability-sample requirements for an average. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
     </div>
     <div className="poll-status-meta">
      <div className="eyebrow">WHEN THE AVERAGE CAN APPEAR</div>
@@ -150,7 +154,7 @@ export default function PollingDeskPage(){
    <h2>NO GUESSWORK.<br/>NO MADE-UP ODDS.</h2>
    <p className="notice">Sabi's estimator is a transparent aggregation of eligible polling measurements. It is not an election forecast and will not publish a candidate's probability of winning.</p>
    <div className="poll-rules-list">{pollingEstimatorRules.map((rule,i)=><div key={rule}><b>{String(i+1).padStart(2,"0")}</b><p>{rule}</p></div>)}</div>
-   <div className="source-note">Polling catalogue checked {pollingResearchCutoff}. Discovery cross-check: {pollingCatalogueSource.publisher}, last updated {pollingCatalogueSource.lastUpdated}. <a href={pollingCatalogueSource.url} target="_blank" rel="noreferrer">OPEN POLL CATALOGUE ↗</a>. Sabi preserves contradictory methodology details instead of silently resolving them.</div>
+   <div className="source-note">Sabi desk review checked {deskResearchCutoff}. Discovery cross-check: {pollingCatalogueSource.publisher}, last updated {pollingCatalogueSource.lastUpdated}. <a href={pollingCatalogueSource.url} target="_blank" rel="noreferrer">OPEN POLL CATALOGUE ↗</a>. Sabi preserves contradictory methodology details instead of silently resolving them.</div>
   </section>
   <section className="page-section"><div className="eyebrow"><span/>SEND A POLL OR CORRECTION</div><h2>GOT A POLL?<br/>SHOW US THE METHOD.</h2><p>Send the original release, questionnaire, fieldwork dates and sample design to the Sabi newsroom. We will list it only when its scope and limitations can be checked.</p><Link className="btn black" href="/sabi-check">SUBMIT A CLAIM OR SOURCE ↗</Link></section>
  </div>;
