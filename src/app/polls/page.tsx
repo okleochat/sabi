@@ -5,7 +5,7 @@ import {calculatePollingAverage,polls,pollingCatalogueSource,pollingEstimatorRul
 import {additionalPolls} from "@/data/polling-addenda-2026-12-09";
 
 const currentPolls=[...polls,...additionalPolls];
-const deskResearchCutoff="2026-12-13";
+const deskResearchCutoff="2026-12-16";
 
 export const metadata:Metadata={title:"2027 Polling Desk — surveys, methods & public mood"};
 export const dynamic="force-static";
