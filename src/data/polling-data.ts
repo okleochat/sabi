@@ -28,13 +28,13 @@ export type PollRecord = {
   eligibleForCandidateAverage:boolean;
 };
 
-export const pollingResearchCutoff = "2026-12-16";
+export const pollingResearchCutoff = "2026-12-17";
 export const pollingCatalogueSource = {
   publisher:"OpenPolls Africa",
   title:"Nigeria 2027 opinion-poll catalogue",
   lastUpdated:"2026-11-15",
   url:"https://openpolls.africa/polls",
-  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. The catalogue itself still says it was last updated 15 November 2026. Sabi rechecked it and additional source leads on 16 December 2026. The catalogue remains dated 15 November 2026; this is the catalogue publisher’s date, not Sabi’s desk-check date. This does not mean no online or non-probability exercises exist.",
+  note:"Sabi uses this as a discovery and cross-check index, not as a polling authority. The catalogue itself still says it was last updated 15 November 2026. Sabi rechecked it and additional source leads on 17 December 2026. The catalogue remains dated 15 November 2026; this is the catalogue publisher’s date, not Sabi’s desk-check date. This does not mean no online or non-probability exercises exist.",
 };
 
 export const polls:PollRecord[] = [
