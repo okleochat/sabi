@@ -5,7 +5,7 @@ import {calculatePollingAverage,polls,pollingCatalogueSource,pollingEstimatorRul
 import {additionalPolls} from "@/data/polling-addenda-2026-12-09";
 
 const currentPolls=[...polls,...additionalPolls];
-const deskResearchCutoff="2026-12-17";
+const deskResearchCutoff="2026-12-18";
 
 export const metadata:Metadata={title:"2027 Polling Desk — surveys, methods & public mood"};
 export const dynamic="force-static";
@@ -26,7 +26,7 @@ const categoryLabel:Record<string,string>={
 };
 
 export default function PollingDeskPage(){
- const average=calculatePollingAverage(polls,new Date("2026-12-17T00:00:00Z"));
+ const average=calculatePollingAverage(polls,new Date("2026-12-18T00:00:00Z"));
  const partyPolls=currentPolls.filter(p=>p.category==="party-preference");
  const candidateVoteSnapshots=currentPolls.filter(p=>p.category==="candidate-vote-intention");
  const publicMood=currentPolls.filter(p=>p.category!=="party-preference"&&p.category!=="candidate-vote-intention");
@@ -41,12 +41,12 @@ export default function PollingDeskPage(){
    </div>
   </section>
   <section className="page-section">
-   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(currentPolls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"13 Dec 2026"}]} path="/polls"/>
+   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(currentPolls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"18 Dec 2026"}]} path="/polls"/>
    <div className="poll-status-panel">
     <div>
      <div className="eyebrow">NATIONAL CANDIDATE VOTE-INTENTION ESTIMATE</div>
      <div className="poll-status-value">{average?"POLLING AVERAGE AVAILABLE":"NOT YET CALCULATED"}</div>
-     <p>{average?average.note:"As of 17 December 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Self-selected online exercises and the non-probability SBM Wave 3 respondent snapshot are displayed separately; none meets the national probability-sample requirements for an average. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
+     <p>{average?average.note:"As of 18 December 2026, no published survey meets Sabi's entry rules for a final-ballot, national probability-sample average. Self-selected online exercises and the non-probability SBM Wave 3 respondent snapshot are displayed separately; none meets the national probability-sample requirements for an average. Party preference, candidate favourability, turnout intention, government approval, economic perception and election-confidence measures remain separate; none is converted into candidate vote intention."}</p>
     </div>
     <div className="poll-status-meta">
      <div className="eyebrow">WHEN THE AVERAGE CAN APPEAR</div>
