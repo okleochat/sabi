@@ -5,7 +5,7 @@ import {calculatePollingAverage,polls,pollingCatalogueSource,pollingEstimatorRul
 import {additionalPolls} from "@/data/polling-addenda-2026-12-09";
 
 const currentPolls=[...polls,...additionalPolls];
-const deskResearchCutoff="2026-12-18";
+const deskResearchCutoff="2026-12-19";
 
 export const metadata:Metadata={title:"2027 Polling Desk — surveys, methods & public mood"};
 export const dynamic="force-static";
@@ -26,7 +26,7 @@ const categoryLabel:Record<string,string>={
 };
 
 export default function PollingDeskPage(){
- const average=calculatePollingAverage(polls,new Date("2026-12-18T00:00:00Z"));
+ const average=calculatePollingAverage(polls,new Date("2026-12-19T00:00:00Z"));
  const partyPolls=currentPolls.filter(p=>p.category==="party-preference");
  const candidateVoteSnapshots=currentPolls.filter(p=>p.category==="candidate-vote-intention");
  const publicMood=currentPolls.filter(p=>p.category!=="party-preference"&&p.category!=="candidate-vote-intention");
@@ -41,7 +41,7 @@ export default function PollingDeskPage(){
    </div>
   </section>
   <section className="page-section">
-   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(currentPolls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"18 Dec 2026"}]} path="/polls"/>
+   <ShareCard kind="SABI POLLING DESK" kicker="NIGERIA / 2027" title="Polls, with the methods attached." summary="Track what has actually been measured, who was interviewed, how they were selected and what the survey can legitimately tell us." details={[{label:"Published survey records",value:String(currentPolls.length)},{label:"Candidate vote averages",value:average?"Available":"Withheld"},{label:"Research checked",value:"19 Dec 2026"}]} path="/polls"/>
    <div className="poll-status-panel">
     <div>
      <div className="eyebrow">NATIONAL CANDIDATE VOTE-INTENTION ESTIMATE</div>
